@@ -320,6 +320,8 @@ In eighteen experiments on up to 60,101 timed births, none of 58 pre-specified t
 
 **Use of AI tools.** The analysis code, the protocols and the text of this manuscript were produced with an AI system (Claude Fable 5.2, Anthropic, model identifier claude-fable-5-2, used through the Claude Code tool in December 2026), working at the author's direction. The extraction of events from Wikipedia was done by a second model (Claude Opus 5.5, Anthropic, model identifier claude-opus-5-5). The author chose the questions and the systems to test, obtained the data and takes responsibility for the content. The list of rules for the Vedic experiments was additionally put, once, on 17 December 2026, to two other AI assistants through their web interfaces: Gemini (Google; the model selector of the saved conversation shows "Helium") and ChatGPT (OpenAI; the selector shows "6.2 Sol", reasoning level "High"). Their answers were used only to check the list against the tradition before the protocol was written; they produced no code, data or text of this manuscript. No human statistician reviewed the code.
 
+**Author contributions (CRediT).** E. B.: conceptualization, data curation, funding acquisition, investigation, project administration, resources, supervision, validation, writing (review and editing). Software, formal analysis, visualization and the original draft were produced with the AI systems named above under the author's direction; the author is responsible for them.
+
 **Ethics.** The study used published biographical data about public figures and involved no contact with any person. No ethics approval was sought. Only aggregate statistics are reported. Some ADB categories used in the exploratory scans concern health, addiction and crime; no individual is identified, and no prediction about any person was made or published.
 
 **Funding.** The work was funded by the author. No external funding was received.
@@ -333,6 +335,7 @@ In eighteen experiments on up to 60,101 timed births, none of 58 pre-specified t
 - **Figure 1** (`fig1_forest`). Observed minus expected share for the 58 confirmatory tests, with 95% intervals from the permutation standard deviation (binomial approximation for experiments 1–8, 10 and 11).
 - **Figure 2** (`fig2_gauquelin`). Share in key sectors, observed minus expected, in Gauquelin's series and in independent Astro-Databank groups.
 - **Figure 3** (`fig3_scan_z`). Distribution of 22,080 z-scores of the natal scan against the standard normal density.
+- **Supplementary table 2** (`supplement_registered_tests.csv`). The 21 preregistered tests of experiments 21 to 23 with sample size, observed and expected share, p-value, threshold and registration.
 - **Supplementary table** (`supplement_tests.csv`). All 58 confirmatory tests with sample size, observed and expected share, standard deviation and its source, 95% interval, relative rate, p-value and threshold.
 
 ## References
@@ -344,10 +347,10 @@ In eighteen experiments on up to 60,101 timed births, none of 58 pre-specified t
 - Ertel, S., and Irving, K. (1996). *The Tenacious Mars Effect*. London: Urania Trust.
 - Gauquelin, M. (1955). *L'influence des astres: étude critique et expérimentale*. Paris: Éditions du Dauphin.
 - Graff, T. (n.d.). Open Gauquelin Database. https://opengauquelin.org
-- Hartmann, P., Reuter, M., and Nyborg, H. (2006). The relationship between date of birth and individual differences in personality and general intelligence: A large-scale study. *Personality and Individual Differences*, 40(7), 1349–1362.
+- Hartmann, P., Reuter, M., and Nyborg, H. (2006). The relationship between date of birth and individual differences in personality and general intelligence: A large-scale study. *Personality and Individual Differences*, 40(7), 1349–1362. https://doi.org/10.1016/j.paid.2005.11.017
 - Helgertz, J., and Scott, K. (2020). The validity of astrological predictions on marriage and divorce: a longitudinal analysis of Swedish register data. *Genus*, 76, 34. https://doi.org/10.1186/s41118-020-00103-5
 - Kurtz, P., Nienhuys, J. W., and Sandhu, R. (1997). Is the "Mars effect" genuine? *Journal of Scientific Exploration*, 11(1), 19–39.
-- Musch, J., and Grondin, S. (2001). Unequal competition as an impediment to personal development: A review of the relative age effect in sport. *Developmental Review*, 21(2), 147–167.
+- Musch, J., and Grondin, S. (2001). Unequal competition as an impediment to personal development: A review of the relative age effect in sport. *Developmental Review*, 21(2), 147–167. https://doi.org/10.1006/drev.2000.0516
 - Narlikar, J. V., Kunte, S., Dabholkar, N., and Ghatpande, P. (2009). A statistical test of astrology. *Current Science*, 96(5), 641–643.
 - Nienhuys, J. W. (1997). The Mars effect in retrospect. *Skeptical Inquirer*, 21(6), 24–29.
 - Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences*, 115(11), 2600–2606. https://doi.org/10.1073/pnas.1708274114
