@@ -44,3 +44,25 @@ def six_harmony(branch):
 def clash(branch):
     """Ветвь, противостоящая данной (чун)."""
     return (branch + 6) % 12
+
+
+def month_and_luck(jd_ut, year_stem, male):
+    """Столп месяца и столпы удачи для одного рождения.
+
+    Месяц начинается в «цзе» (долгота Солнца 315 + 30k градусов); первый месяц — инь (ветвь 2).
+    Ствол первого месяца: (ствол года mod 5) * 2 + 2.
+    Направление: мужчина в янский год и женщина в иньский — вперёд, иначе назад.
+    Возраст начала первого столпа удачи: дни до следующего (вперёд) или прошлого (назад) цзе;
+    три дня считаются за год.
+    Возвращает (номер столпа месяца 0..59, направление +1 или -1, возраст начала в днях).
+    """
+    lon = swe.calc_ut(jd_ut, swe.SUN, swe.FLG_MOSEPH)[0][0]
+    m = int(((lon - 315) % 360) // 30)
+    stem, branch = ((year_stem % 5) * 2 + 2 + m) % 10, (2 + m) % 12
+    index = (6 * stem - 5 * branch) % 60
+    forward = (year_stem % 2 == 0) == bool(male)
+    if forward:
+        days = swe.solcross_ut((315 + 30 * (m + 1)) % 360, jd_ut, swe.FLG_MOSEPH) - jd_ut
+    else:
+        days = jd_ut - swe.solcross_ut((315 + 30 * m) % 360, jd_ut - 32, swe.FLG_MOSEPH)
+    return index, (1 if forward else -1), days / 3 * 365.25

@@ -1,16 +1,20 @@
-# Pre-registered permutation tests of Vedic astrological timing rules, natal chart features and the Gauquelin sector effect on 85,000 timed births
+# Pre-registered permutation tests of Vedic astrology, the Gauquelin sector effect, Chinese Four Pillars and numerology on 85,000 timed births
 
-*Draft, 18 December 2026. Author list and affiliation to be added.*
+**Evgeniya Bautina**
+
+*Draft, 18 December 2026.*
 
 ## Abstract
 
-We tested whether rules of Vedic astrology (Jyotish) and the Gauquelin planetary sector effect predict dated life events or occupation better than chance. Two sources of timed births were used: the Open Gauquelin Database (24,539 records) and a licensed export of Astro-Databank (73,034 public figures, 61,554 with birth times rated AA or A). Life events came from Astro-Databank, Wikidata and Wikipedia; events from Wikipedia were extracted with a language model and spot-checked by hand. Every rule and its hit criterion were written down before computation. Timing rules were tested by reassigning each person's set of event ages to another person's chart; natal features were tested by exchanging birth dates within an occupational group while keeping each person's time of day and place. Fourteen experiments covered the Vimshottari period rules for death, career, marriage and children, the Jupiter–Saturn double transit, divisional charts, Venus periods, Sade Sati, a free scan of 792 timing features, a free scan of 22,080 group-by-feature combinations, and the six classical Gauquelin claims. No rule passed its pre-registered threshold. The Gauquelin Mars effect was reproduced in Gauquelin's own series of sports champions (20.7% in key sectors against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). One marriage rule showed a pooled excess of 0.8 percentage points with an interval that includes zero.
+We tested whether four divinatory systems predict dated life events or occupation better than chance: Vedic astrology (Jyotish), the Gauquelin planetary sector effect, the Chinese Four Pillars (BaZi) and Pythagorean numerology. Two sources of timed births were used: the Open Gauquelin Database (24,539 records) and a licensed export of Astro-Databank (73,034 public figures, 61,554 with birth times rated AA or A). Life events came from Astro-Databank, Wikidata and Wikipedia; events from Wikipedia were extracted with a language model and spot-checked by hand. Every rule and its hit criterion were written down before computation. Timing rules were tested by reassigning each person's set of event ages to another person's chart; natal features were tested by exchanging birth dates within an occupational group. Seventeen experiments covered the Vimshottari period rules for death, career, marriage and children, the Jupiter–Saturn double transit, divisional charts, Venus periods, Sade Sati, a free scan of 792 timing features, a free scan of 22,080 group-by-feature combinations, the six classical Gauquelin claims, BaZi annual and ten-year luck pillars, and the numerological personal year and life path number. No rule passed its pre-registered threshold. The Gauquelin Mars effect was reproduced in Gauquelin's own series of sports champions (20.7% in key sectors against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). Samples were large enough to exclude effects of about one percentage point for death and two for marriage.
 
 ## 1. Introduction
 
 Astrological traditions make two kinds of testable claims. Timing claims state that a class of event is more likely while a specified planetary period or transit is running. Natal claims state that people of a given kind are born more often under a specified configuration. Earlier controlled work has mostly been negative (Carlson, 1985; Dean and Kelly, 2003). The principal exception in the literature is the claim of Michel Gauquelin that eminent professionals are born more often with a characteristic planet shortly after its rise or upper culmination, most famously Mars for sports champions.
 
 Vedic timing rules have rarely been tested on large samples with a control that respects the age structure of life events. Planetary periods differ in length and people marry, are appointed and die at characteristic ages, so raw frequencies of events by period reflect arithmetic and demography. This study uses permutation controls that hold those factors fixed.
+
+The same data and controls were then applied to two unrelated systems that also derive predictions from the birth moment: the Chinese Four Pillars, which use the sexagenary calendar, and Pythagorean numerology, which uses digit sums of the birth date. They serve both as tests in their own right and as a check that the null results for astrology are not peculiar to one tradition.
 
 ## 2. Data
 
@@ -34,17 +38,25 @@ OGDB people: dated events from Wikidata (39,402) and from Wikipedia articles (51
 
 Positions were computed with the Swiss Ephemeris, Lahiri ayanamsa, true lunar node and whole-sign houses. Vimshottari periods were computed from the Moon's longitude with a 365.25-day year. For 20,000 ADB records the tropical Sun sign and ascendant sign computed here were compared with those published by the source; both agreed in all 20,000.
 
-### 3.2 Pre-registration
+### 3.2 Four Pillars and numerology
+
+**Four Pillars.** The day pillar is the position of the birth day in the sexagenary cycle, with the day starting at 23:00 local mean solar time. Years start at Lichun (solar longitude 315°) and months at the twelve solar terms at 315° + 30°k. The day master is the element of the day stem. The spouse star is the element the day master controls (men) or the element that controls it (women); the spouse palace is the day branch. Luck pillars proceed from the month pillar, forward for men born in yang years and women born in yin years and backward otherwise; the first begins at an age equal to one year per three days between birth and the next (forward) or previous (backward) solar term, and each lasts ten years. Calendar formulas were checked against known pillars (1 January 2000: day Wu-Wu, month Bing-Zi; February 2024: year Jia-Chen, month Bing-Yin).
+
+**Numerology.** The life path number is the digit sum of the Gregorian birth day, month and year reduced to 1–9. The personal year is the digit sum of the birth day, birth month and the calendar year of the event, reduced to 1–9. Master numbers were not treated separately.
+
+### 3.3 Pre-registration
 
 For each experiment a protocol was written before any outcome was computed. It fixed the rule, the hit criterion, the sample, the number of permutations, the random seed, the multiple-testing correction and the threshold. Only counts of people and events were inspected beforehand. Deviations are listed in Section 5.
 
-### 3.3 Controls
+### 3.4 Controls
 
 **Timing rules.** The statistic is the share of events that fall while the rule's condition holds. The null distribution is obtained by assigning each person's complete set of event ages to another person's chart, so that the event date becomes the new owner's birth date plus the original age. This preserves the set of charts, the ages at events and the dependence among events of one person. Tests are one-sided in the direction the tradition predicts, with 5,000 or 10,000 permutations.
 
 **Natal features.** Within each group, a person's birth date is replaced by that of another member born in the same 20-year interval, while the time of day and the place are kept. This preserves the group's distributions of clock time, season and birth year. Charts under permutation were computed from a daily ephemeris table with linear interpolation and a closed-form ascendant; this reproduced the exact ascendant sign in 3,000 of 3,000 test cases and the planetary sign in 23,996 of 24,000.
 
-### 3.4 Selection and holdout
+**Four Pillars and numerology.** Timing rules used the same reassignment of event ages; for luck pillars the reassignment was restricted to people of the same sex, because sex determines both the direction of the pillars and the spouse star. For the life path number, each group member kept the birth year and received the day and month of another member of the same group, which preserves the group's distributions of birth year and season.
+
+### 3.5 Selection and holdout
 
 Where a variant was chosen from several, 30% of people were set aside by a hash of the record key. Variants were compared on the remaining 70%, and only the chosen variant was tested once on the held-out part. Where hypotheses were fixed in advance and nothing was selected, the whole sample was used with a Bonferroni correction.
 
@@ -104,15 +116,54 @@ The independent sample excludes entries collected by Gauquelin and people found 
 
 The method therefore detects the effect where Gauquelin reported it and finds none outside his series. The data do not show why his series differ; selection of subjects is the explanation most often proposed in the literature.
 
+### 4.6 Four Pillars
+
+Rules were tested on 52,928 ADB people (52,808 with recorded sex for luck pillars). Six tests per experiment, threshold 0.0083.
+
+**Table 3. Four Pillars: share of events falling in a year or a ten-year luck pillar with the stated relation to the day pillar.**
+
+| Rule | Events | Annual pillar: observed | Expected | p | Luck pillar: observed | Expected | p |
+|---|---|---|---|---|---|---|---|
+| Marriage, pillar carries the spouse star | 4,336 | 0.3526 | 0.3642 | 0.9494 | 0.3510 | 0.3572 | 0.8645 |
+| Marriage, branch combines with the day branch | 4,336 | 0.0879 | 0.0834 | 0.1522 | 0.0833 | 0.0856 | 0.7506 |
+| Marriage, branch clashes with the day branch | 4,336 | 0.0846 | 0.0834 | 0.4000 | 0.0754 | 0.0809 | 0.9456 |
+| Hardship, branch clashes with the day branch | 6,073 | 0.0879 | 0.0833 | 0.1236 | 0.0824 | 0.0828 | 0.5249 |
+| Death, branch clashes with the day branch | 23,556 | 0.0810 | 0.0833 | 0.9007 | 0.0847 | 0.0834 | 0.2308 |
+| Hardship or death, stem and branch both clash | 29,579 | 0.0163 | 0.0166 | 0.6863 | 0.0175 | 0.0164 | 0.1124 |
+
+Event counts are those of the annual-pillar experiment; the luck-pillar experiment used 3 to 12 fewer events per row. None of the twelve tests passed.
+
+### 4.7 Numerology
+
+**Table 4. Numerology: personal year at the event and life path number by occupation.**
+
+| Test | n | Observed | Expected | p |
+|---|---|---|---|---|
+| Marriage in personal year 2 or 6 | 4,322 events | 0.2323 | 0.2222 | 0.0592 |
+| Death in personal year 9 | 23,445 events | 0.1129 | 0.1110 | 0.1835 |
+| Hardship in personal year 9 | 6,050 events | 0.1096 | 0.1111 | 0.6284 |
+| New job or rise in status in personal year 1 or 8 | 1,673 events | 0.2194 | 0.2218 | 0.6040 |
+| Prize in personal year 8 | 1,494 events | 0.0897 | 0.1111 | 0.9967 |
+| Childbirth in personal year 3 or 6 | 1,695 events | 0.2106 | 0.2224 | 0.8898 |
+| Politicians with life path 1 | 8,062 people | 0.1123 | 0.1111 | 0.3710 |
+| Actors with life path 3 | 8,596 people | 0.1104 | 0.1111 | 0.5863 |
+| Scientists with life path 7 | 2,921 people | 0.1099 | 0.1109 | 0.5799 |
+| Business people with life path 8 | 4,778 people | 0.1116 | 0.1110 | 0.4603 |
+
+None of the ten tests passed the threshold of 0.005. Prizes were least frequent in personal year 8, the year numerology associates with recognition. An exploratory scan of 219 categories by nine life path numbers (1,971 combinations) gave 5 values with |z| > 3 against 5.3 expected and 51 with |z| > 2 against 89.7 expected; the shortfall of moderate deviations was not explained. The largest value was |z| = 4.01, which has probability 0.113 of arising by chance among 1,971 tests.
+
 ## 5. Deviations from protocol
 
 1. Experiment 8: the first run stopped with an error before printing any result, because some ADB event dates imply ages above 110 years. A rule discarding such events was added and recorded before results were obtained.
 2. Experiment 13: the analysis of athletes born before 1950 was added after the main result and is reported as exploratory.
 3. Experiment 11: p-values for the three earlier samples were recomputed with a different seed and differ from the original reports in the third decimal place.
+4. Experiment 17: the protocol stated 184 categories for the exploratory scan, a figure taken from the training part of experiment 12. Applied to all people, the 300-member minimum gave 219 categories.
 
 ## 6. Limitations
 
 - Only simple forms of the rules were tested. Planetary strength, yogas, aspects, counting from the Moon, the third level of periods and combinations of conditions were not.
+- For the Four Pillars, the strength of the day master, the useful element, hidden stems and the hour pillar were not used, and schools differ on when luck pillars begin. For numerology, name numbers and master numbers were not tested, and the personal year was counted from 1 January.
+- The Four Pillars tradition developed in East Asia; the subjects here are mostly European and American.
 - Subjects are well-known people, mostly European and American, born in the 19th and 20th centuries. Career events are concentrated among politicians and military officers.
 - ADB categories and events were assigned by its editors. Categories are broader than Gauquelin's criterion of eminence.
 - The held-out parts were reused for different hypotheses in later experiments; each reuse is stated in the corresponding protocol.
@@ -122,7 +173,7 @@ The method therefore detects the effect where Gauquelin reported it and finds no
 
 ## 7. Conclusion
 
-Across fourteen pre-registered experiments on up to 60,101 timed births, no Vedic timing rule, natal house feature or Gauquelin claim predicted life events or occupation above chance at its pre-registered threshold. Samples were large enough to exclude effects of about one percentage point for death and two for marriage. The Gauquelin effect is present in his published series and absent in independent data of larger size.
+Across seventeen pre-registered experiments on up to 60,101 timed births, no rule of Vedic astrology, no Gauquelin claim, no Four Pillars relation and no numerological rule predicted life events or occupation above chance at its pre-registered threshold. Samples were large enough to exclude effects of about one percentage point for death and two for marriage. The Gauquelin effect is present in his published series and absent in independent data of larger size. Four systems built on different calendars and different arithmetic gave the same result, which is the pattern expected if the birth moment carries no information about the events tested.
 
 ## Data and code availability
 

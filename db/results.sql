@@ -98,3 +98,23 @@ insert into experiment_results values
 ('2026-12-18_bazi_annual','Z5','Ба-цзы: смерть в год противостояния ветви дня','new',23556,23556,0.0810,0.0833,0.9007,0.0083,false),
 ('2026-12-18_bazi_annual','Z6','Ба-цзы: беды и смерть в год «небо подавляет, земля противостоит»','new',25505,29579,0.0163,0.0166,0.6863,0.0083,false)
 on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_bazi_luck_pillars','L1','Ба-цзы: брак в столпе удачи со звездой супруга','new',3729,4336,0.3510,0.3572,0.8645,0.0083,false),
+('2026-12-18_bazi_luck_pillars','L2','Ба-цзы: брак в столпе удачи, сливающемся с ветвью дня','new',3729,4336,0.0833,0.0856,0.7506,0.0083,false),
+('2026-12-18_bazi_luck_pillars','L3','Ба-цзы: брак в столпе удачи, противостоящем ветви дня','new',3729,4336,0.0754,0.0809,0.9456,0.0083,false),
+('2026-12-18_bazi_luck_pillars','L4','Ба-цзы: тяжёлые события в столпе удачи, противостоящем ветви дня','new',3990,6070,0.0824,0.0828,0.5249,0.0083,false),
+('2026-12-18_bazi_luck_pillars','L5','Ба-цзы: смерть в столпе удачи, противостоящем ветви дня','new',23551,23551,0.0847,0.0834,0.2308,0.0083,false),
+('2026-12-18_bazi_luck_pillars','L6','Ба-цзы: беды и смерть в столпе удачи «небо подавляет, земля противостоит»','new',25496,29567,0.0175,0.0164,0.1124,0.0083,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_numerology','N1','Нумерология: брак в личный год 2 или 6','new',3715,4322,0.2323,0.2222,0.0592,0.005,false),
+('2026-12-18_numerology','N2','Нумерология: смерть в личный год 9','new',23445,23445,0.1129,0.1110,0.1835,0.005,false),
+('2026-12-18_numerology','N3','Нумерология: тяжёлые события в личный год 9','new',3976,6050,0.1096,0.1111,0.6284,0.005,false),
+('2026-12-18_numerology','N4','Нумерология: работа и положение в личный год 1 или 8','new',1324,1673,0.2194,0.2218,0.6040,0.005,false),
+('2026-12-18_numerology','N5','Нумерология: премия в личный год 8','new',1216,1494,0.0897,0.1111,0.9967,0.005,false),
+('2026-12-18_numerology','N6','Нумерология: ребёнок в личный год 3 или 6','new',1084,1695,0.2106,0.2224,0.8898,0.005,false),
+('2026-12-18_numerology','P1','Нумерология: число жизненного пути 1 у политиков','new',8062,null,0.1123,0.1111,0.3710,0.005,false),
+('2026-12-18_numerology','P2','Нумерология: число жизненного пути 3 у актёров','new',8596,null,0.1104,0.1111,0.5863,0.005,false),
+('2026-12-18_numerology','P3','Нумерология: число жизненного пути 7 у учёных','new',2921,null,0.1099,0.1109,0.5799,0.005,false),
+('2026-12-18_numerology','P4','Нумерология: число жизненного пути 8 у предпринимателей','new',4778,null,0.1116,0.1110,0.4603,0.005,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
