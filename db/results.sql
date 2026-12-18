@@ -136,3 +136,7 @@ insert into experiment_results values
 ('2026-12-18_western','H3','Западная астрология: Юпитер в доме 1 или 10 у политиков','new',8062,null,0.1693,0.1681,0.3905,0.0056,false),
 ('2026-12-18_western','H4','Западная астрология: Сатурн в доме 1 или 10 у учёных','new',2921,null,0.1630,0.1672,0.7401,0.0056,false)
 on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_birth_month_control','C1','Положительный контроль: футболисты с 1960 года, рождение в январе-марте','new',778,null,0.2416,0.2424,0.5338,0.025,false),
+('2026-12-18_birth_month_control','C2','Положительный контроль: хоккеисты с 1960 года, рождение в январе-марте','new',175,null,0.2971,0.2449,0.0609,0.025,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people;
