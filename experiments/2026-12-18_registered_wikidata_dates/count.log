@@ -1,0 +1,18 @@
+COUNTS ONLY
+death: fetched: 2130548; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 203780; excluded: more than one birth date: 34424; excluded: born on 1 January (placeholder dates): 13554; excluded: matched to OGDB by identifier: 11569; people kept: 1867221
+marriage: fetched: 169992; excluded: more than one birth date: 2947; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 9395; excluded: matched to OGDB by identifier: 678; excluded: born on 1 January (placeholder dates): 558; people kept: 156414
+child: fetched: 267922; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 14299; excluded: more than one birth date: 5180; excluded: born on 1 January (placeholder dates): 1193; excluded: matched to OGDB by identifier: 1605; people kept: 245645
+award: fetched: 293464; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 24144; excluded: more than one birth date: 6000; excluded: born on 1 January (placeholder dates): 3246; excluded: matched to OGDB by identifier: 3137; people kept: 256937
+test | people | events
+W1 death: personal year 9 | 1854883 | 1854883
+W2 marriage: personal year 2 or 6 | 156283 | 175593
+W3 childbirth: personal year 3 or 6 | 245139 | 467503
+W4 marriage: year branch in six-harmony with day branch | 104051 | 113445
+W5 death: year branch clashes with day branch | 1707327 | 1707327
+W6 marriage: nine palaces, palace 4 or 7 | 104051 | 113445
+W7 death: nine palaces, palace 1 or 5 | 1707327 | 1707327
+W8 award: nine palaces, palace 9 | 64908 | 98322
+W9 death: Sade Sati | 151539 | 151539
+W10 death: Saturn in hard aspect to natal Sun | 1707327 | 1707327
+W11 marriage: Jupiter within 8 deg of natal Venus | 104051 | 113445
+W12 award: Jupiter within 8 deg of natal Sun | 64908 | 98322

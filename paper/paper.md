@@ -2,7 +2,7 @@
 
 **Evgeniya Bautina**
 
-Independent researcher. Correspondence: *[to be added by the author]*
+Independent researcher. ORCID: 0009-0004-3897-2259. Correspondence: *[to be added by the author]*
 
 *Manuscript draft, 18 December 2026.*
 
