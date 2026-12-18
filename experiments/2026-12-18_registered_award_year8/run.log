@@ -1,0 +1,11 @@
+REGISTERED ANALYSIS on Wikidata people
+fetched: 293464
+excluded: same birth date and family name as an ADB or OGDB record, or no English label: 24283
+excluded: more than one birth date: 6000
+excluded: matched to OGDB by identifier: 3151
+excluded: no award year in range: 4134
+people analysed: 255896
+events analysed: 456977
+test | people | events | observed | expected | difference | sd | 95% interval | p (one-sided)
+A1 award, personal year 8 (confirmatory) | 255896 | 456977 | 0.1109 | 0.1111 | -0.0002 | 0.0004 | -0.0011 to +0.0006 | 0.6870
+A1s same, reassignment within 20-year birth cohorts (secondary) | 255896 | 456977 | 0.1109 | 0.1111 | -0.0002 | 0.0004 | -0.0011 to +0.0007 | 0.6886

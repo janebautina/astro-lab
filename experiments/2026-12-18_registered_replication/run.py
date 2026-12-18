@@ -77,7 +77,7 @@ def load():
                 people.append(("adb", born, ev))
         e.clear()
     if not CHECK:
-        local = {r["OGID"]: r["DATE"][:10] for r in csv.DictReader(
+        local = {r["OGID"]: (r["DATE"] or r["DATE-UT"])[:10] for r in csv.DictReader(
             open(os.path.join(ROOT, "data/raw/ogdb/ogdb-time.csv"), encoding="utf-8"), delimiter=";")}
         for part in ("train", "holdout"):
             d = engine.Data(part)

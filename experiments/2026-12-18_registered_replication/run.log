@@ -1,0 +1,7 @@
+REGISTERED ANALYSIS: people with events 15331 (ADB 5058, OGDB 10273)
+test | people | events | observed | expected | difference | sd | 95% interval | p (one-sided)
+R1 marriage, personal year 2 or 6 | 2213 | 2680 | 0.2082 | 0.2218 | -0.0136 | 0.0082 | -0.0297 to +0.0025 | 0.9531
+R2 death, personal year 9 | 13676 | 13676 | 0.1132 | 0.1111 | +0.0021 | 0.0027 | -0.0032 to +0.0074 | 0.2205
+R3 prize or award, personal year 8 | 2235 | 5081 | 0.1238 | 0.1111 | +0.0127 | 0.0048 | +0.0033 to +0.0222 | 0.0045
+R4 death, year branch clashes with day branch | 13676 | 13676 | 0.0852 | 0.0834 | +0.0018 | 0.0024 | -0.0029 to +0.0065 | 0.2342
+R5 death, Saturn in hard aspect to natal Sun | 13676 | 13676 | 0.1099 | 0.1111 | -0.0012 | 0.0027 | -0.0066 to +0.0041 | 0.6720

@@ -1,0 +1,9 @@
+COUNTS ONLY
+fetched: 293464
+excluded: same birth date and family name as an ADB or OGDB record, or no English label: 24283
+excluded: more than one birth date: 6000
+excluded: matched to OGDB by identifier: 3151
+excluded: no award year in range: 4134
+people analysed: 255896
+events analysed: 456977
+people by half-century of birth: [(1800, 10378), (1850, 35007), (1900, 128799), (1950, 80858), (2000, 854)]

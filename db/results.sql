@@ -140,3 +140,28 @@ insert into experiment_results values
 ('2026-12-18_birth_month_control','C1','Положительный контроль: футболисты с 1960 года, рождение в январе-марте','new',778,null,0.2416,0.2424,0.5338,0.025,false),
 ('2026-12-18_birth_month_control','C2','Положительный контроль: хоккеисты с 1960 года, рождение в январе-марте','new',175,null,0.2971,0.2449,0.0609,0.025,false)
 on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people;
+insert into experiment_results values
+('2026-12-18_registered_replication','R1','Зарегистрировано на OSF. Нумерология: брак в личный год 2 или 6','new',2213,2680,0.2082,0.2218,0.9531,0.0100,false),
+('2026-12-18_registered_replication','R2','Зарегистрировано на OSF. Нумерология: смерть в личный год 9','new',13676,13676,0.1132,0.1111,0.2205,0.0100,false),
+('2026-12-18_registered_replication','R3','Зарегистрировано на OSF. Нумерология: награда в личный год 8','new',2235,5081,0.1238,0.1111,0.0045,0.0100,true),
+('2026-12-18_registered_replication','R4','Зарегистрировано на OSF. Ба-цзы: смерть в год столкновения ветви года с ветвью дня','new',13676,13676,0.0852,0.0834,0.2342,0.0100,false),
+('2026-12-18_registered_replication','R5','Зарегистрировано на OSF. Западная астрология: смерть при напряжённом аспекте Сатурна к Солнцу','new',13676,13676,0.1099,0.1111,0.6720,0.0100,false),
+('2026-12-18_registered_grid_ogdb','G1','Зарегистрировано на OSF. Сади-сати: смерть','new',9153,9153,0.2489,0.2503,0.6291,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G2','Зарегистрировано на OSF. Сади-сати: беды','new',700,1043,0.2454,0.2527,0.6824,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G3','Зарегистрировано на OSF. Ба-цзы: брак в год слияния ветви года с ветвью дня','new',1294,1619,0.0852,0.0834,0.4131,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G4','Зарегистрировано на OSF. Ба-цзы: беды в год столкновения ветвей','new',700,1043,0.0901,0.0837,0.2513,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G5','Зарегистрировано на OSF. Западная астрология: брак при транзите Юпитера у Венеры или десцендента','new',1294,1619,0.0939,0.0867,0.1672,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G6','Зарегистрировано на OSF. Западная астрология: беды при напряжённом аспекте Сатурна к Солнцу или Луне','new',700,1043,0.2186,0.2121,0.3192,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G7','Зарегистрировано на OSF. Западная астрология: назначение при транзите Юпитера у MC или Солнца','new',2887,14873,0.0860,0.0871,0.6722,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G8','Зарегистрировано на OSF. Западная астрология: награда при транзите Юпитера у MC или Солнца','new',2021,4785,0.0834,0.0868,0.7868,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G9','Зарегистрировано на OSF. Нумерология: рождение ребёнка в личный год 3 или 6','new',1437,2183,0.2199,0.2226,0.6277,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G10','Зарегистрировано на OSF. Нумерология: назначение в личный год 1 или 8','new',2887,14873,0.2259,0.2222,0.1488,0.0033,false),
+('2026-12-18_registered_grid_ogdb','G11','Зарегистрировано на OSF. Нумерология: беды в личный год 9','new',700,1043,0.0930,0.1120,0.9721,0.0033,false),
+('2026-12-18_registered_grid_ogdb','C1','Зарегистрировано на OSF. Нумерология: число пути 1 у политиков','new',2136,null,0.1081,0.1110,0.6755,0.0033,false),
+('2026-12-18_registered_grid_ogdb','C2','Зарегистрировано на OSF. Нумерология: число пути 3 у актёров','new',1825,null,0.1041,0.1110,0.8391,0.0033,false),
+('2026-12-18_registered_grid_ogdb','C3','Зарегистрировано на OSF. Нумерология: число пути 7 у учёных','new',1207,null,0.1077,0.1109,0.6523,0.0033,false),
+('2026-12-18_registered_grid_ogdb','C4','Зарегистрировано на OSF. Нумерология: число пути 8 у руководителей','new',687,null,0.1208,0.1112,0.2246,0.0033,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_registered_award_year8','A1','Зарегистрировано на OSF. Нумерология: награда в личный год 8, третья выборка (Wikidata)','new',255896,456977,0.1109,0.1111,0.6870,0.01,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;

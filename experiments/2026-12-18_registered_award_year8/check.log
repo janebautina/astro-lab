@@ -1,0 +1,6 @@
+CODE CHECK on already analysed Astro-Databank people
+people analysed: 1220
+events analysed: 1423
+test | people | events | observed | expected | difference | sd | 95% interval | p (one-sided)
+A1 award, personal year 8 (confirmatory) | 1220 | 1423 | 0.0892 | 0.1110 | -0.0218 | 0.0083 | -0.0381 to -0.0055 | 0.9976
+A1s same, reassignment within 20-year birth cohorts (secondary) | 1220 | 1423 | 0.0892 | 0.1113 | -0.0220 | 0.0082 | -0.0380 to -0.0060 | 0.9983

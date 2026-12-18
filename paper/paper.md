@@ -12,11 +12,11 @@ Independent researcher. Correspondence: *[to be added by the author]*
 
 **Background.** Systems that derive predictions from the moment of birth make testable claims about when life events occur and about who enters which occupation.
 
-**Methods.** We used the Open Gauquelin Database (24,539 timed births) and a licensed export of Astro-Databank (61,554 public figures with birth times rated AA or A), with dated events from Astro-Databank, Wikidata and Wikipedia. Each rule and its hit criterion were written down before computation; the protocols were not deposited in a public registry. Timing rules were tested by reassigning each person's set of event ages to another person's chart; natal rules by exchanging birth dates within an occupational group. Eighteen experiments covered Vedic periods and transits, Gauquelin sectors, Western transits and houses, Four Pillars relations and numerology.
+**Methods.** We used the Open Gauquelin Database (24,539 timed births) and a licensed export of Astro-Databank (61,554 public figures with birth times rated AA or A), with dated events from Astro-Databank, Wikidata and Wikipedia. Each rule and its hit criterion were written down before computation; the protocols of the eighteen main experiments were not deposited in a public registry; three follow-up studies were preregistered. Timing rules were tested by reassigning each person's set of event ages to another person's chart; natal rules by exchanging birth dates within an occupational group. Eighteen experiments covered Vedic periods and transits, Gauquelin sectors, Western transits and houses, Four Pillars relations and numerology.
 
-**Results.** None of 58 confirmatory tests passed its threshold. Standardized differences had mean −0.02 and standard deviation 0.98, and the p-values were consistent with a uniform distribution. Gauquelin's planetary effect appeared in his own series (Mars in key sectors for athletes: 20.7% against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). Planted effects of about 1.0 percentage point for death and 1.5 for marriage were detected by the same procedure. An attempted positive control, the relative age effect in sport, was not confirmed.
+**Results.** None of 58 confirmatory tests in the main experiments passed its threshold. Standardized differences had mean −0.02 and standard deviation 0.98, and the p-values were consistent with a uniform distribution. Gauquelin's planetary effect appeared in his own series (Mars in key sectors for athletes: 20.7% against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). Planted effects of about 1.0 percentage point for death and 1.5 for marriage were detected by the same procedure. An attempted positive control, the relative age effect in sport, was not confirmed. Of twenty preregistered follow-up tests on records not analysed before, one passed its threshold: awards in numerological personal year 8 (12.4% against 11.1%, p = 0.0045). A further preregistered test of that rule on 456,977 award years of 255,896 Wikidata people did not replicate it (11.09% against 11.11%, p = 0.69).
 
-**Conclusions.** The simple, widely taught forms of these rules did not predict events or occupations above chance. Effects larger than about one percentage point for death and two for marriage are unlikely; smaller effects and compound rules remain untested.
+**Conclusions.** The simple, widely taught forms of these rules did not predict events or occupations above chance. Effects larger than about one percentage point for death and two for marriage are unlikely; smaller effects and compound rules remain untested. The single positive result did not replicate.
 
 ## 1. Introduction
 
@@ -73,6 +73,8 @@ Positions were computed with the Swiss Ephemeris (pyswisseph 2.10.3.2, built-in 
 For each experiment a protocol was written before any outcome was computed. It fixed the rule, the hit criterion, the sample, the number of permutations, the random seed, the multiple-testing correction and the threshold. Only counts of people and events were inspected beforehand.
 
 These protocols were not deposited in a public registry and carry no independent time stamp: in the project's version history each protocol was committed together with its result. The claim that they preceded the computation therefore rests on the author's account. Furthermore, the protocols of later experiments were written with knowledge of earlier results on the same people. We accordingly describe the tests as pre-specified and do not claim preregistration in the sense of Nosek, Ebersole, DeHaven and Mellor (2018).
+
+Three follow-up studies (experiments 21 to 23, Section 4.12) were preregistered on OSF on 18 December 2026, before computation, with the analysis script attached and identified by its SHA-256 checksum: osf.io/v4q32 (DOI 10.17605/OSF.IO/V4Q32), osf.io/8bwyt (DOI 10.17605/OSF.IO/8BWYT) and osf.io/2gjfq (DOI 10.17605/OSF.IO/2GJFQ). The data already existed and were in the author's possession; before registration only counts of people and events were inspected, and the code was run in full only on people analysed earlier. This cannot be verified by a third party.
 
 ### 3.4 Controls
 
@@ -239,6 +241,50 @@ Descriptively, soccer players born from 1960 showed a deficit of births in Octob
 
 **Stratified reassignment.** Repeating four tests with reassignment restricted to people of the same sex and the same 20-year birth interval changed nothing of substance: hardship in Sade Sati 0.2597 against 0.2505 (p = 0.1128), death in Sade Sati 0.2476 against 0.2499 (p = 0.7900), marriage in a year carrying the spouse star 0.3526 against 0.3653 (p = 0.9620), and death under a hard Saturn aspect 0.2122 against 0.2098 (p = 0.1744).
 
+### 4.12 Preregistered replications
+
+After the eighteen experiments were complete, three follow-up studies were registered on OSF before computation (Section 3.3) and run on records on which the rules concerned had never been computed.
+
+**Experiment 21 (registration osf.io/v4q32).** Five rules that need only the birth date were tested on 15,331 people: 5,058 ADB public figures not used earlier (ratings B, C, DD, X and XX, and AA/A records excluded earlier) and 10,273 OGDB people. The threshold was 0.01. Four rules were not confirmed. One passed its threshold: prizes and awards fell in numerological personal year 8 in 12.38% of cases against 11.11% expected (p = 0.0045; Table 7).
+
+**Table 7. Experiment 21: preregistered replication of five birth-date rules (10,000 permutations, threshold 0.01).**
+
+| Code | Rule | Events or people | Observed | Expected | Difference | 95% interval | p |
+|---|---|---|---|---|---|---|---|
+| R1 | Marriage, personal year 2 or 6 | 2,680 | 0.2082 | 0.2218 | −0.0136 | −0.0297 to +0.0025 | 0.9531 |
+| R2 | Death, personal year 9 | 13,676 | 0.1132 | 0.1111 | +0.0021 | −0.0032 to +0.0074 | 0.2205 |
+| R3 | Prize or award, personal year 8 | 5,081 | 0.1238 | 0.1111 | +0.0127 | +0.0033 to +0.0222 | 0.0045 |
+| R4 | Death, year branch clashes with day branch | 13,676 | 0.0852 | 0.0834 | +0.0018 | −0.0029 to +0.0065 | 0.2342 |
+| R5 | Death, Saturn in hard aspect to natal Sun | 13,676 | 0.1099 | 0.1111 | −0.0012 | −0.0066 to +0.0041 | 0.6720 |
+
+The earlier test of the same rule (Table 4) had given a difference in the opposite direction, 0.0895 against 0.1115 (p = 0.9930, 1,498 events). The inverse-variance pooled difference of the two samples, specified in the registration as a secondary analysis, was +0.0053 (standard deviation 0.0043, z = +1.24). The pooled differences for the other repeated rules were +0.0007 (marriage), +0.0019 (death in personal year 9) and −0.0013 (branch clash). In the new sample the observed share for awards was 0.1197 in ADB (309 events) and 0.1241 in OGDB (4,772 events). The two samples contradict each other, so the rule was tested once more on a third sample (experiment 23).
+
+**Experiment 22 (registration osf.io/8bwyt).** Fifteen rules were tested on 10,736 OGDB people: Sade Sati, Four Pillars year-branch relations, Western transits, numerological personal years, and life path numbers by occupation. The threshold was 0.0033. None was confirmed; the smallest p-value was 0.1488 (Table 8). The tests of marriage and misfortune rest on about a thousand events each and exclude only differences of several percentage points.
+
+**Table 8. Experiment 22: preregistered tests on Open Gauquelin Database people (10,000 permutations, threshold 0.0033).**
+
+| Code | Rule | Events or people | Observed | Expected | Difference | 95% interval | p |
+|---|---|---|---|---|---|---|---|
+| G1 | Death, Sade Sati | 9,153 | 0.2489 | 0.2503 | −0.0014 | −0.0103 to +0.0075 | 0.6291 |
+| G2 | Misfortune, Sade Sati | 1,043 | 0.2454 | 0.2527 | −0.0072 | −0.0385 to +0.0241 | 0.6824 |
+| G3 | Marriage, year branch in harmony with day branch | 1,619 | 0.0852 | 0.0834 | +0.0018 | −0.0119 to +0.0156 | 0.4131 |
+| G4 | Misfortune, year branch clashes with day branch | 1,043 | 0.0901 | 0.0837 | +0.0065 | −0.0112 to +0.0241 | 0.2513 |
+| G5 | Marriage, Jupiter within 8° of natal Venus or descendant | 1,619 | 0.0939 | 0.0867 | +0.0072 | −0.0068 to +0.0212 | 0.1672 |
+| G6 | Misfortune, Saturn in hard aspect to natal Sun or Moon | 1,043 | 0.2186 | 0.2121 | +0.0065 | −0.0191 to +0.0321 | 0.3192 |
+| G7 | Appointment, Jupiter within 8° of natal midheaven or Sun | 14,873 | 0.0860 | 0.0871 | −0.0011 | −0.0060 to +0.0038 | 0.6722 |
+| G8 | Award, Jupiter within 8° of natal midheaven or Sun | 4,785 | 0.0834 | 0.0868 | −0.0034 | −0.0120 to +0.0052 | 0.7868 |
+| G9 | Birth of a child, personal year 3 or 6 | 2,183 | 0.2199 | 0.2226 | −0.0027 | −0.0199 to +0.0145 | 0.6277 |
+| G10 | Appointment, personal year 1 or 8 | 14,873 | 0.2259 | 0.2222 | +0.0037 | −0.0031 to +0.0105 | 0.1488 |
+| G11 | Misfortune, personal year 9 | 1,043 | 0.0930 | 0.1120 | −0.0190 | −0.0393 to +0.0013 | 0.9721 |
+| C1 | Politicians, life path 1 | 2,136 | 0.1081 | 0.1110 | −0.0028 | −0.0161 to +0.0105 | 0.6755 |
+| C2 | Actors, life path 3 | 1,825 | 0.1041 | 0.1110 | −0.0069 | −0.0212 to +0.0074 | 0.8391 |
+| C3 | Scientists, life path 7 | 1,207 | 0.1077 | 0.1109 | −0.0032 | −0.0206 to +0.0143 | 0.6523 |
+| C4 | Executives, life path 8 | 687 | 0.1208 | 0.1112 | +0.0096 | −0.0139 to +0.0331 | 0.2246 |
+
+**Experiment 23 (registration osf.io/2gjfq).** The award rule was tested on Wikidata: all people born 1800–2005 with a day-precise birth date and at least one award carrying a date, excluding people matched to OGDB by identifier and people sharing a birth date and a family name with any ADB or OGDB record. Events were distinct calendar years with an award. This left 255,896 people and 456,977 events. The registration fixed the interpretation in advance: the earlier result would count as replicated only if p < 0.01 and the difference reached +0.0033, the lower limit of the interval in experiment 21. The observed share was 0.1109 against 0.1111 expected (difference −0.0002, 95% interval −0.0011 to +0.0006, p = 0.6870). With reassignment restricted to 20-year birth cohorts the result was the same (p = 0.6886). The result of experiment 21 was therefore not replicated and is attributed to chance.
+
+Across the twenty-one registered tests, one passed its threshold and failed to replicate in a sample ninety times larger.
+
 ## 5. Deviations from protocol
 
 1. Experiment 8: the first run stopped with an error before printing any result, because some ADB event dates imply ages above 110 years. A rule discarding such events was added and recorded before results were obtained.
@@ -247,13 +293,15 @@ Descriptively, soccer players born from 1960 showed a deficit of births in Octob
 4. Experiment 13: the analyses of athletes born before 1950 and of athletes linked to Gauquelin were added after the main result. The use of the Gauquelin series as a validation was decided after the result.
 5. Experiment 15: people without a recorded male sex were assigned the women's rule; this was not stated in the protocol.
 6. Experiment 17: the protocol stated 184 categories for the exploratory scan, a figure taken from the training part of experiment 12; applied to all people, the 300-member minimum gave 219. The timing tests used 52,635 of 52,928 people.
-7. The planted-effect analysis, the stratified reassignment, the calibration of the numerology scan and the summary across tests (Section 4.11) were added during preparation of the manuscript.
+7. Experiment 21: the registered script stopped with a data-loading error before computing any statistic, because 6,853 of 24,539 OGDB records have an empty local date field. One line was changed so that the date part of the universal time is used for these records; the change was filed as an update to the registration and accepted before the analysis was run. For these records the birth date can differ from the civil date by one day.
+8. Experiment 22: before registration the data-loading part was run on OGDB records and each rule function was called once on 50 events, the values being discarded; this is stated in the registration.
+9. The planted-effect analysis, the stratified reassignment, the calibration of the numerology scan and the summary across tests (Section 4.11) were added during preparation of the manuscript.
 
 ## 6. Limitations
 
 - **Simple rules only.** Planetary strength, yogas, natal aspects, counting from the Moon, the third level of Vedic periods, progressions, solar returns, house rulers, the outer planets, the strength of the day master, the useful element, hidden stems, the hour pillar, name numbers and combinations of conditions were not tested. Practitioners hold that judgement rests on such combinations; this study does not address that claim.
 - **Source of the rules.** The rules were not verified against primary texts and no practitioner reviewed them.
-- **Pre-specification without registration.** See Section 3.3.
+- **Pre-specification without registration.** See Section 3.3. Only experiments 21 to 23 were preregistered, and on data the author already held.
 - **Selected subjects.** Subjects are well-known people, mostly European and American, born in the 19th and 20th centuries. Career events are concentrated among politicians and military officers. The Four Pillars tradition developed in East Asia.
 - **Editorial data.** ADB categories and events were assigned by its editors, and categories are broader than Gauquelin's criterion of eminence. Events from Wikipedia were extracted by a language model and checked only on a pilot sample.
 - **Sensitivity of the natal samples.** The external positive control failed (Section 4.10), and the Gauquelin excess, although visible in ADB records of his subjects, may itself be an artefact of selection.
@@ -264,7 +312,7 @@ Descriptively, soccer players born from 1960 showed a deficit of births in Octob
 
 ## 7. Conclusion
 
-In eighteen experiments on up to 60,101 timed births, none of 58 pre-specified tests of Vedic and Western astrology, Gauquelin sectors, the Four Pillars and numerology passed its threshold, and the distribution of the results matched that expected by chance. The Gauquelin excess is present among his own subjects and absent among 7,591 independent athletes and five other independent groups. Planted effects of about one percentage point for death and one and a half for marriage were detected by the same procedure, so effects of that size or larger in the simple rules tested are unlikely. Smaller effects, compound rules and the judgement of practitioners were not tested, and the claim of prior specification rests on unregistered protocols.
+In eighteen experiments on up to 60,101 timed births, none of 58 pre-specified tests of Vedic and Western astrology, Gauquelin sectors, the Four Pillars and numerology passed its threshold, and the distribution of the results matched that expected by chance. The Gauquelin excess is present among his own subjects and absent among 7,591 independent athletes and five other independent groups. Planted effects of about one percentage point for death and one and a half for marriage were detected by the same procedure, so effects of that size or larger in the simple rules tested are unlikely. In two preregistered follow-ups with twenty tests, nineteen were not confirmed and one passed its threshold: awards in numerological personal year 8. A third preregistered study tested that rule on 456,977 award years of Wikidata people and found no difference (−0.0002, 95% interval −0.0011 to +0.0006), so the positive result is attributed to chance. Smaller effects, compound rules and the judgement of practitioners were not tested, and for the eighteen main experiments the claim of prior specification rests on unregistered protocols.
 
 ## Statements
 
