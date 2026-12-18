@@ -1,6 +1,6 @@
-"""Категории и связи между людьми из выгрузки Astro-Databank (только публичные люди, уже загруженные).
+"""Categories and relationships between people from an Astro-Databank export (public people only, already loaded).
 
-Запуск:  python scripts/load_adb_extra.py data/raw/adb/unz/adb_export_261214_0930.xml
+Run:  python scripts/load_adb_extra.py data/raw/adb/unz/adb_export_261214_0930.xml
 """
 import os
 import sys

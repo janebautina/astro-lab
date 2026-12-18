@@ -1,7 +1,7 @@
-"""Загрузка в Supabase событий, извлечённых из Википедии (scripts/extract_events.py).
+"""Loading into Supabase the events extracted from Wikipedia (scripts/extract_events.py).
 
-Запуск: python scripts/load_extracted.py data/interim/extracted/<пакет>.jsonl
-Повторный запуск безопасен: событие определяется человеком, видом, датой и хэшем цитаты.
+Run: python scripts/load_extracted.py data/interim/extracted/<batch>.jsonl
+Re-running is safe: an event is identified by person, kind, date and hash of the quote.
 """
 import datetime
 import hashlib

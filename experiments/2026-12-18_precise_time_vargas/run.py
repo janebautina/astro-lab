@@ -1,4 +1,4 @@
-"""Опыт 9: дробные карты на записях с точным временем. Определения и порядок: PREREG.md."""
+"""Experiment 9: divisional charts on records with a precise time. Definitions and procedure: PREREG.md."""
 import os
 import sys
 

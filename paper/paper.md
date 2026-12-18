@@ -44,7 +44,7 @@ Among 7,639 OGDB people with a recorded civil time and dated events, 68.1% of ti
 
 ### 2.3 Life events
 
-**OGDB people.** Dated events came from Wikidata (39,402 events, 26,329 with day precision) and from Wikipedia articles (51,020 events). The Wikipedia events were extracted by a large language model (Claude Opus 5.5, Anthropic), which returned for each event a date, a category and a supporting quotation. The quotation was found verbatim in the article text for 51,163 of 51,213 extracted events. On a pilot sample of 100 events, each event was compared with its source paragraph by the AI assistant used in this project (see the statement on AI use): 97 were judged correct, 3 doubtful and none wrong. This check was not repeated by a human reader and was not repeated on the full extraction.
+**OGDB people.** Dated events came from Wikidata (39,402 events, 26,329 with day precision) and from Wikipedia articles (51,020 events). The Wikipedia events were extracted by a large language model (Claude Opus 5.5, Anthropic, model identifier claude-opus-5-5, through the Message Batches API), which returned for each event a date, a category and a supporting quotation. The quotation was found verbatim in the article text for 51,163 of 51,213 extracted events. On a pilot sample of 100 events, each event was compared with its source paragraph by the AI assistant used in this project (see the statement on AI use): 97 were judged correct, 3 doubtful and none wrong. This check was not repeated by a human reader and was not repeated on the full extraction.
 
 **ADB people.** 104,079 events entered by ADB editors, 64,333 with day precision.
 
@@ -75,6 +75,8 @@ For each experiment a protocol was written before any outcome was computed. It f
 These protocols were not deposited in a public registry and carry no independent time stamp: in the project's version history each protocol was committed together with its result. The claim that they preceded the computation therefore rests on the author's account. Furthermore, the protocols of later experiments were written with knowledge of earlier results on the same people. We accordingly describe the tests as pre-specified and do not claim preregistration in the sense of Nosek, Ebersole, DeHaven and Mellor (2018).
 
 Three follow-up studies (experiments 21 to 23, Section 4.12) were preregistered on OSF on 18 December 2026, before computation, with the analysis script attached and identified by its SHA-256 checksum: osf.io/v4q32 (DOI 10.17605/OSF.IO/V4Q32), osf.io/8bwyt (DOI 10.17605/OSF.IO/8BWYT) and osf.io/2gjfq (DOI 10.17605/OSF.IO/2GJFQ). The data already existed and were in the author's possession; before registration only counts of people and events were inspected, and the code was run in full only on people analysed earlier. This cannot be verified by a third party.
+
+**Use of AI in the analysis.** All analysis code and protocols were written by an AI system at the author's direction, and no part of the code was written or independently checked by a human programmer; details and model versions are given under Statements.
 
 ### 3.4 Controls
 
@@ -316,7 +318,7 @@ In eighteen experiments on up to 60,101 timed births, none of 58 pre-specified t
 
 ## Statements
 
-**Use of AI tools.** The analysis code, the protocols, the event extraction and the text of this manuscript were produced with an AI system (Claude, Anthropic), working at the author's direction. The author chose the questions and the systems to test, obtained the data and takes responsibility for the content. Rules for the Vedic experiments were additionally discussed with two other AI assistants (Gemini, Google; ChatGPT, OpenAI). No human statistician reviewed the code.
+**Use of AI tools.** The analysis code, the protocols and the text of this manuscript were produced with an AI system (Claude Fable 5.2, Anthropic, model identifier claude-fable-5-2, used through the Claude Code tool in December 2026), working at the author's direction. The extraction of events from Wikipedia was done by a second model (Claude Opus 5.5, Anthropic, model identifier claude-opus-5-5). The author chose the questions and the systems to test, obtained the data and takes responsibility for the content. Rules for the Vedic experiments were additionally discussed with two other AI assistants (Gemini, Google; ChatGPT, OpenAI). No human statistician reviewed the code.
 
 **Ethics.** The study used published biographical data about public figures and involved no contact with any person. No ethics approval was sought. Only aggregate statistics are reported. Some ADB categories used in the exploratory scans concern health, addiction and crime; no individual is identified, and no prediction about any person was made or published.
 

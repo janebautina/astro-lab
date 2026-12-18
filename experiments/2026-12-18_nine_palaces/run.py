@@ -1,4 +1,4 @@
-"""Опыт 18: метод девяти дворцов. Определения и порядок: PREREG.md."""
+"""Experiment 18: the nine palaces method. Definitions and procedure: PREREG.md."""
 import os
 import sys
 

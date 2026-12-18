@@ -1,7 +1,7 @@
-"""Опыт 5: поиск закономерностей. Определения и порядок: PREREG.md в этой папке.
+"""Experiment 5: pattern search. Definitions and procedure: PREREG.md in this folder.
 
-Запуск:  python experiments/2026-12-17_pattern_scan/run.py train
-         python experiments/2026-12-17_pattern_scan/run.py holdout   (один раз; читает top5.json)
+Run:  python experiments/2026-12-17_pattern_scan/run.py train
+      python experiments/2026-12-17_pattern_scan/run.py holdout   (once; reads top5.json)
 """
 import json
 import os
@@ -24,10 +24,10 @@ def make_stat(d):
     def stat(chart, age):
         md, ad, jup, sat, rahu = d.primitives(chart, age)
         out = []
-        for lord in (ad, md):                                   # семейства 1–2
+        for lord in (ad, md):                                   # families 1–2
             mask = d.rules_mask[chart, lord]
             out.append([((mask >> h) & 1).sum() for h in range(12)])
-        for lord in (ad, md):                                   # семейства 3–4
+        for lord in (ad, md):                                   # families 3–4
             out.append(np.bincount(d.house[chart, lord], minlength=12))
         lagna, moon, sun = d.lagna[chart], d.sign[chart, MOON], d.sign[chart, SUN]
         for tr, ref in ((jup, lagna), (sat, lagna), (jup, moon), (sat, moon), (jup, sun), (sat, sun), (rahu, lagna)):

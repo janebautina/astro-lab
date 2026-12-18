@@ -1,27 +1,29 @@
-# Опыт 7. Проверка точности времени рождения
+# Experiment 7. Check of birth time accuracy
 
-Записано 17.12.2026, до расчёта. Это не проверка правила, а проверка качества данных.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Вопрос
+Written on 17.12.2026, before the calculation. This is not a test of a rule but a check of data quality.
 
-Могли ли правила, зависящие от лагны, сработать на наших данных, если время рождения записано неточно?
+## Question
 
-## Данные
+Could rules that depend on the lagna (ascendant) have worked on our data if the birth time is recorded inaccurately?
 
-10 736 человек из опытов 1–5 (обучающая и отложенная части вместе). Время рождения берётся из файла Open Gauquelin Database: столбец DATE (гражданское время), а если он пуст, DATE-UT.
+## Data
 
-## Что считается
+10,736 people from experiments 1–5 (training and holdout parts together). The birth time is taken from the Open Gauquelin Database file: the DATE column (civil time), and if it is empty, DATE-UT.
 
-**A. Как записаны минуты.** Доля записей со временем ровно в час (:00), в полчаса (:30), в четверть (:15, :45), кратным 5 минутам, и с прочими минутами. Если время записано точно, на :00 должно приходиться около 1/60 записей (0,017). То же по столетиям рождения.
+## What is calculated
 
-**B. Чувствительность карты к сдвигу времени.** Время рождения каждого человека сдвигается на −60, −30, −15, −5, +5, +15, +30, +60 минут. Для каждого сдвига считается доля людей, у которых изменились: знак лагны, лагна D10, лагна D7, знак Луны; и доля назначений, у которых изменился управитель махадаши или антардаши.
+**A. How the minutes are recorded.** The proportion of records with a time exactly on the hour (:00), on the half hour (:30), on the quarter hour (:15, :45), a multiple of 5 minutes, and with other minutes. If the time is recorded accurately, about 1/60 of the records (0.017) should fall on :00. The same by century of birth.
 
-**C. Ожидаемая доля ошибочных карт при одном лишь округлении.** Допущение: запись «ровно в час» означает настоящее время в пределах ±30 минут, «в полчаса» и «в четверть» — в пределах ±15 минут, прочие минуты — в пределах ±2,5 минуты; ошибка равномерна. Для каждого человека берётся 20 случайных сдвигов (зерно 20261217), считается доля случаев с изменившимся признаком. Это нижняя оценка: систематическая задержка записи и ошибки свидетелей в неё не входят.
+**B. Sensitivity of the chart to a time shift.** The birth time of each person is shifted by −60, −30, −15, −5, +5, +15, +30, +60 minutes. For each shift, the proportion of people is calculated for whom the following changed: the lagna sign, the D10 lagna, the D7 lagna, the Moon sign; and the proportion of appointments for which the mahadasha lord or the antardasha lord changed.
 
-**D. Сравнение семейств признаков опыта 5** (по уже сохранённому `train_all.json`, новых проверок нет). Четыре семейства, не зависящие от лагны (Юпитер и Сатурн от Луны и от Солнца; 288 проверок), сравниваются с семью, зависящими от лагны (504 проверки): число признаков с |z| > 2 и наибольшее |z|. Без всякой связи ожидается доля 0,0455.
+**C. Expected proportion of erroneous charts from rounding alone.** Assumption: a record "exactly on the hour" means a true time within ±30 minutes, "on the half hour" and "on the quarter hour" within ±15 minutes, other minutes within ±2.5 minutes; the error is uniform. For each person 20 random shifts are taken (seed 20261217), and the proportion of cases with a changed feature is calculated. This is a lower bound: systematic delay in recording and witness errors are not included in it.
 
-## Как читать
+**D. Comparison of the feature families of experiment 5** (from the already saved `train_all.json`; there are no new tests). Four families that do not depend on the lagna (Jupiter and Saturn from the Moon and from the Sun; 288 tests) are compared with seven that depend on the lagna (504 tests): the number of features with |z| > 2 and the largest |z|. With no association at all, a proportion of 0.0455 is expected.
 
-- Если при округлении ошибочна малая доля лагн, отрицательные результаты опытов 1–6 по правилам со знаком лагны остаются в силе.
-- Если лагна D10 и D7 меняется у большинства людей, варианты C3 и B3 опытов 2–4 на этих данных проверить было нельзя, и это будет записано.
-- Часть D описательная: вывода о значимости из неё не делается.
+## How to read
+
+- If rounding makes a small proportion of lagnas erroneous, the negative results of experiments 1–6 for rules with the lagna sign remain valid.
+- If the D10 and D7 lagna changes for most people, variants C3 and B3 of experiments 2–4 could not be tested on these data, and this will be recorded.
+- Part D is descriptive: no conclusion about significance is drawn from it.

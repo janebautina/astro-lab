@@ -1,37 +1,39 @@
-# Опыт 6. Назначения при транзите Юпитера по знаку лагны: результат
+# Experiment 6. Appointments during the transit of Jupiter through the lagna sign: result
 
-Расчёт выполнен 17.12.2026 по `PREREG.md` без отступлений. Код: `run.py`.
+*English translation of the Russian original, `RESULT.ru.md`. The Russian text is the record written at the time.*
 
-## Вывод
+The calculation was carried out on 17.12.2026 according to `PREREG.md` without deviations. Code: `run.py`.
 
-Кандидат не подтвердился. На независимой выборке разность мала и неотличима от случайной.
+## Conclusion
 
-## Результат
+The candidate was not confirmed. On the independent sample the difference is small and indistinguishable from chance.
 
-| Показатель | Значение |
+## Result
+
+| Measure | Value |
 |---|---|
-| Людей | 403 |
-| Назначений | 1 709 |
-| Наблюдаемая доля | 0,0866 |
-| Доля при перестановках | 0,0844 |
-| Разность | +0,0022 |
-| Стандартное отклонение при перестановках | 0,0071 |
-| p (одностороннее) | 0,3879 |
+| People | 403 |
+| Appointments | 1,709 |
+| Observed proportion | 0.0866 |
+| Proportion under permutations | 0.0844 |
+| Difference | +0.0022 |
+| Standard deviation under permutations | 0.0071 |
+| p (one-sided) | 0.3879 |
 
-Порог p < 0,05 не пройден.
+The threshold p < 0.05 was not passed.
 
-## Три выборки рядом
+## Three samples side by side
 
-| Выборка | Назначений | Наблюдаемая доля | При перестановках | Разность |
+| Sample | Appointments | Observed proportion | Under permutations | Difference |
 |---|---|---|---|---|
-| Обучающая (опыт 5, признак выбран здесь) | 10 356 | 0,0954 | 0,0848 | +0,0106 |
-| Отложенная (опыт 5) | 4 517 | 0,0928 | 0,0851 | +0,0077 |
-| Независимая (этот опыт) | 1 709 | 0,0866 | 0,0844 | +0,0022 |
+| Training (experiment 5, the feature was selected here) | 10,356 | 0.0954 | 0.0848 | +0.0106 |
+| Holdout (experiment 5) | 4,517 | 0.0928 | 0.0851 | +0.0077 |
+| Independent (this experiment) | 1,709 | 0.0866 | 0.0844 | +0.0022 |
 
-Разность убывает от выборки к выборке. Так обычно ведёт себя признак, отобранный за самое большое значение из многих: первая оценка завышена отбором.
+The difference decreases from sample to sample. This is how a feature selected for having the largest value among many usually behaves: the first estimate is inflated by the selection.
 
-## Как это читать
+## How to read this
 
-- Как и записано в протоколе, мощность этой проверки была низкой (30–45 %), поэтому результат гипотезу не опровергает, а оставляет без подтверждения.
-- Разность +0,0022 при стандартном отклонении 0,0071 совместима и с нулём, и с малой настоящей связью около 0,008.
-- Чтобы различить эти два случая, нужно в несколько раз больше людей с назначениями, не участвовавших в опытах 1–6. В нашей базе таких больше нет.
+- As recorded in the protocol, the power of this test was low (30–45%), so the result does not refute the hypothesis but leaves it unconfirmed.
+- A difference of +0.0022 with a standard deviation of 0.0071 is compatible both with zero and with a small real association of about 0.008.
+- To distinguish these two cases, several times more people with appointments who did not take part in experiments 1–6 are needed. There are no more such people in our database.

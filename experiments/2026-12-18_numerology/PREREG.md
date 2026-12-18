@@ -1,55 +1,57 @@
-# Опыт 17. Нумерология: число жизненного пути и личный год
+# Experiment 17. Numerology: life path number and personal year
 
-Записано 18.12.2026, до расчёта. До этого момента считалось только число людей по группам.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Что проверяется
+Written on 18.12.2026, before the calculation. Up to this point only the number of people by group had been counted.
 
-Западная («пифагорейская») нумерология. Два её главных утверждения:
+## What is tested
 
-1. **Число жизненного пути** (по дате рождения) определяет склонности и род занятий.
-2. **Личный год** (по дню и месяцу рождения и календарному году) определяет, какие события в этот год случаются.
+Western ("Pythagorean") numerology. Its two main claims:
 
-## Определения
+1. **The life path number** (from the date of birth) determines inclinations and occupation.
+2. **The personal year** (from the day and month of birth and the calendar year) determines which events happen in that year.
 
-- Число жизненного пути: сумма цифр дня, месяца и года рождения, сведённая к одной цифре от 1 до 9. Мастер-числа 11 и 22 сводятся к 2 и 4.
-- Личный год: сумма цифр дня рождения, месяца рождения и календарного года события, сведённая к цифре от 1 до 9. Год считается с 1 января.
-- Даты по григорианскому календарю.
+## Definitions
 
-## Проверки: личный год и события
+- Life path number: the sum of the digits of the day, month and year of birth, reduced to a single digit from 1 to 9. The master numbers 11 and 22 are reduced to 2 and 4.
+- Personal year: the sum of the digits of the day of birth, the month of birth and the calendar year of the event, reduced to a digit from 1 to 9. The year is counted from 1 January.
+- Dates are in the Gregorian calendar.
 
-| Код | Событие | Попадание (личный год) | Что говорит нумерология |
+## Tests: personal year and events
+
+| Code | Event | Hit (personal year) | What numerology says |
 |---|---|---|---|
-| N1 | Брак | 2 или 6 | 2 — союз, 6 — любовь, семья |
-| N2 | Собственная смерть | 9 | 9 — завершение |
-| N3 | Тяжёлые события при жизни | 9 | 9 — потери и расставания |
-| N4 | Новая работа, рост положения | 1 или 8 | 1 — начало, 8 — власть и успех |
-| N5 | Премия | 8 | 8 — признание, награда |
-| N6 | Рождение ребёнка | 3 или 6 | 3 — плодовитость, 6 — семья |
+| N1 | Marriage | 2 or 6 | 2 is union, 6 is love, family |
+| N2 | Own death | 9 | 9 is completion |
+| N3 | Severe events during life | 9 | 9 is losses and partings |
+| N4 | New job, rise in position | 1 or 8 | 1 is beginning, 8 is power and success |
+| N5 | Prize | 8 | 8 is recognition, award |
+| N6 | Birth of a child | 3 or 6 | 3 is fertility, 6 is family |
 
-Данные: Astro-Databank, люди и события опыта 14. Контроль: набор возрастов событий человека переносится на другого человека (другой день рождения и другой год); 10 000 перестановок, зерно 20261218.
+Data: Astro-Databank, the people and events of experiment 14. Control: a person's set of event ages is transferred to another person (a different birthday and a different year); 10,000 permutations, seed 20261218.
 
-## Проверки: число жизненного пути и род занятий
+## Tests: life path number and occupation
 
-| Код | Группа (категория Astro-Databank) | Число | Что говорит нумерология |
+| Code | Group (Astro-Databank category) | Number | What numerology says |
 |---|---|---|---|
-| P1 | Vocation : Politics | 1 | лидер |
-| P2 | Vocation : Entertainment : Actor/ Actress | 3 | самовыражение, сцена |
-| P3 | Vocation : Science | 7 | исследователь, мыслитель |
-| P4 | Vocation : Business | 8 | деньги, власть, дело |
+| P1 | Vocation : Politics | 1 | leader |
+| P2 | Vocation : Entertainment : Actor/ Actress | 3 | self-expression, the stage |
+| P3 | Vocation : Science | 7 | researcher, thinker |
+| P4 | Vocation : Business | 8 | money, power, enterprise |
 
-Данные: 60 101 человек опыта 12. Контроль: год рождения у каждого свой, а день и месяц берутся от другого человека той же группы. Так сохраняются распределение группы по годам и по временам года. 10 000 перестановок.
+Data: the 60,101 people of experiment 12. Control: each person keeps their own year of birth, while the day and month are taken from another person of the same group. This preserves the distribution of the group over years and over seasons. 10,000 permutations.
 
-## Порог
+## Threshold
 
-Десять проверок, порог с поправкой Бонферрони p < 0,005, p одностороннее.
+Ten tests, Bonferroni-corrected threshold p < 0.005, p one-sided.
 
-## Описательно, без порога
+## Descriptive, without a threshold
 
-- Доли всех девяти личных лет для каждого вида событий.
-- Свободный перебор: 184 группы × 9 чисел жизненного пути, число сочетаний с |z| > 2 и |z| > 3 в сравнении с ожидаемым при отсутствии связи (z по 1 000 перестановок).
+- The proportions of all nine personal years for each type of event.
+- Free scan: 184 groups × 9 life path numbers, the number of combinations with |z| > 2 and |z| > 3 compared with the number expected in the absence of a link (z from 1,000 permutations).
 
-## Ограничения
+## Limitations
 
-- Время рождения для нумерологии не нужно, но выборка взята та же, что в прошлых опытах.
-- Число имени (по буквам) не проверяется: имена знаменитостей часто псевдонимы, и системы букв расходятся.
-- Отрицательный результат записывается так же, как положительный.
+- The time of birth is not needed for numerology, but the sample taken is the same as in the previous experiments.
+- The name number (from the letters) is not tested: the names of celebrities are often pseudonyms, and the letter systems differ.
+- A negative result is recorded in the same way as a positive one.

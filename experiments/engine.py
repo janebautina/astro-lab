@@ -1,9 +1,9 @@
-"""Общий расчёт для опытов: люди, события, периоды, транзиты и перестановочный контроль.
+"""Shared calculation for the experiments: people, events, periods, transits and the permutation control.
 
-Контроль во всех опытах один: набор возрастов событий одного человека целиком переносится
-на карту другого человека (перестановка на уровне людей). Дата события при этом равна
-«рождение владельца карты плюс возраст». Сохраняются набор карт, возрасты событий и связь
-событий одного человека между собой; разрушается только связь карты с собственной биографией.
+The control is the same in all experiments: the whole set of event ages of one person is moved
+onto the chart of another person (permutation at the level of people). The event date then equals
+"birth of the chart owner plus age". The set of charts, the event ages and the link between
+events of one person are preserved; only the link between a chart and its own biography is broken.
 """
 import collections
 import csv
@@ -26,7 +26,7 @@ NAK = 360 / 27
 BIG = 1_000_000.0
 SLOTS = 14 * 9
 
-# Виды событий: (виды из Википедии, виды из Wikidata)
+# Event kinds: (kinds from Wikipedia, kinds from Wikidata)
 EVENT_TYPES = {
     "appointment": ({"appointment"}, {"position_start"}),
     "award": ({"award"}, {"award"}),
@@ -45,7 +45,7 @@ def split_of(ogid):
 
 
 def varga_sign(lon, parts, even_shift):
-    """Знак в дробной карте: для нечётных знаков счёт от самого знака, для чётных со сдвигом."""
+    """Sign in a divisional chart: for odd signs the count starts from the sign itself, for even signs with a shift."""
     sign = int(lon // 30)
     part = int((lon % 30) // (30 / parts))
     return (sign + part + (even_shift if sign % 2 else 0)) % 12
@@ -78,10 +78,10 @@ def _adb_coord(text):
 
 
 def load_adb(part):
-    """Публичные люди Astro-Databank с оценкой AA или A, не найденные в базе Гоклена.
+    """Public Astro-Databank people rated AA or A who were not found in the Gauquelin database.
 
-    Деление на части: по хэшу ключа 'adb:<номер>', 30 % в отложенную, как в базе данных.
-    Возвращает (ключи, карты, события)."""
+    Split into parts: by the hash of the key 'adb:<number>', 30 % go to the holdout, as in the database.
+    Returns (keys, charts, events)."""
     known = {r["ADB_ID"] for r in csv.DictReader(
         open(os.path.join(ROOT, "data/interim/adb_ogdb.csv"), encoding="utf-8"), delimiter=";")}
     ids, rows, events = [], [], collections.defaultdict(set)
@@ -94,7 +94,7 @@ def load_adb(part):
         t = bd.find("sbtime") if bd is not None else None
         place = bd.find("place") if bd is not None else None
         holdout = int(hashlib.sha256(key.encode()).hexdigest(), 16) % 100 < 30
-        if part == "precise":   # обе части вместе, только время, записанное с точностью до минуты
+        if part == "precise":   # both parts together, only times recorded to the minute
             minute = re.match(r"\d\d:(\d\d)", (t.text or "") if t is not None else "")
             holdout = False if minute and int(minute[1]) % 5 else None
         if (pub.find("datatype").get("sdatatype") == "Public Figure" and pub.findtext("roddenrating") in ("AA", "A")
@@ -129,8 +129,8 @@ def load_adb(part):
 
 class Data:
     def __init__(self, part):
-        """part: 'train' или 'holdout' (основная выборка), 'new' (независимая выборка, charts_new.jsonl),
-        'adb-train' или 'adb-holdout' (люди Astro-Databank, которых нет в базе Гоклена)."""
+        """part: 'train' or 'holdout' (main sample), 'new' (independent sample, charts_new.jsonl),
+        'adb-train' or 'adb-holdout' (Astro-Databank people who are not in the Gauquelin database)."""
         if part.startswith("adb-"):
             self.qids, rows, self._adb_events = load_adb(part[4:])
             self.ogid_qid = []
@@ -157,7 +157,7 @@ class Data:
         self._finish(rows, part)
 
     def _finish(self, rows, part):
-        # В Astro-Databank встречаются ошибочные даты событий: возраст больше 110 лет отбрасываем.
+        # Astro-Databank contains erroneous event dates: ages above 110 years are dropped.
         self.max_age_days = 110 * 365.25 if part.startswith("adb-") else float("inf")
         n = len(rows)
         self.index = {q: i for i, q in enumerate(self.qids)}
@@ -170,19 +170,19 @@ class Data:
         self.geo_lon = np.array([c.get("geo_lon", np.nan) for c in rows])
         self.venus_retro = np.array([bool(c.get("venus_retro", False)) for c in rows])
         self.lagna = (lagna_lon // 30).astype(int)
-        self.sign = (lon // 30).astype(int)                                  # знак каждой грахи
-        self.house = (self.sign - self.lagna[:, None]) % 12                   # дом грахи, 0..11
+        self.sign = (lon // 30).astype(int)                                  # sign of each graha
+        self.house = (self.sign - self.lagna[:, None]) % 12                   # house of the graha, 0..11
         self.lord_of_house = LORD_OF_SIGN[(self.lagna[:, None] + np.arange(12)) % 12]
-        self.lord_sign = np.take_along_axis(self.sign, self.lord_of_house, axis=1)  # знак управителя дома
-        # какие дома управляет граха: 12-битная маска
+        self.lord_sign = np.take_along_axis(self.sign, self.lord_of_house, axis=1)  # sign of the house ruler
+        # which houses the graha rules: 12-bit mask
         self.rules_mask = np.zeros((n, 9), dtype=np.int64)
         for h in range(12):
             np.add.at(self.rules_mask, (np.arange(n), self.lord_of_house[:, h]), 1 << h)
-        # дашамша D10 (чётные знаки: счёт от 9-го) и саптамша D7 (чётные знаки: счёт от 7-го)
+        # dashamsha D10 (even signs: count from the 9th) and saptamsha D7 (even signs: count from the 7th)
         self.d10_lagna = np.array([varga_sign(x, 10, 8) for x in lagna_lon])
         self.d7_lagna = np.array([varga_sign(x, 7, 6) for x in lagna_lon])
 
-        # вимшоттари: концы антардаш в сутках от рождения и управители
+        # Vimshottari: ends of the antardashas in days from birth, and their rulers
         ends = np.zeros((n, SLOTS))
         self.md_lord = np.zeros((n, SLOTS), dtype=int)
         self.ad_lord = np.zeros((n, SLOTS), dtype=int)
@@ -201,7 +201,7 @@ class Data:
         self._ends_flat = (ends + np.arange(n)[:, None] * BIG).ravel()
         self._md_flat, self._ad_flat = self.md_lord.ravel(), self.ad_lord.ravel()
 
-        # транзиты: знак Юпитера, Сатурна и Раху на каждый день
+        # transits: sign of Jupiter, Saturn and Rahu for each day
         self._jd0 = swe.julday(1550, 1, 1, 12.0)
         days = int(swe.julday(2160, 1, 1, 12.0) - self._jd0)
         self._tr = np.zeros((3, days), dtype=np.int8)
@@ -211,7 +211,7 @@ class Data:
         self._events = self._adb_events if part.startswith("adb-") else self._load_events()
 
     def _load_events(self):
-        raw = collections.defaultdict(set)   # (тип, qid) -> даты
+        raw = collections.defaultdict(set)   # (type, qid) -> dates
         wd_kind = {k: t for t, (_, wd) in EVENT_TYPES.items() for k in wd}
         wp_kind = {k: t for t, (wp, _) in EVENT_TYPES.items() for k in wp}
         for r in csv.DictReader(open(os.path.join(ROOT, "data/interim/events.csv"), encoding="utf-8"), delimiter=";"):
@@ -227,7 +227,7 @@ class Data:
         return raw
 
     def events(self, etype):
-        """Возвращает (номера людей с событиями, номер человека для каждого события, возраст в сутках)."""
+        """Returns (indices of people with events, person index for each event, age in days)."""
         owner, age = [], []
         for (t, qid), dates in self._events.items():
             if t != etype or (etype == "death" and len(dates) != 1):
@@ -244,16 +244,16 @@ class Data:
         return people, owner, age
 
     def primitives(self, chart, age):
-        """Для пары (карта, возраст): управители махадаши и антардаши, знаки Юпитера, Сатурна, Раху."""
+        """For a (chart, age) pair: mahadasha and antardasha rulers, signs of Jupiter, Saturn, Rahu."""
         slot = np.searchsorted(self._ends_flat, age + chart * BIG, side="right")
         day = np.floor(self.jd[chart] + age - self._jd0).astype(int)
         return self._md_flat[slot], self._ad_flat[slot], self._tr[0, day], self._tr[1, day], self._tr[2, day]
 
 
 def permutation_test(data, etype, stat, permutations, seed):
-    """stat(chart, age) -> вектор чисел (счётчики попаданий). Возвращает наблюдаемое и матрицу перестановок."""
+    """stat(chart, age) -> vector of numbers (hit counts). Returns the observed value and the permutation matrix."""
     people, owner, age = data.events(etype)
-    pos = np.searchsorted(people, owner)          # позиция владельца события среди людей
+    pos = np.searchsorted(people, owner)          # position of the event owner among the people
     observed = stat(owner, age)
     rng = np.random.default_rng(seed)
     null = np.zeros((permutations, len(observed)))

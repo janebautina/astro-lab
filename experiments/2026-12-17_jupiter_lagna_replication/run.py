@@ -1,4 +1,4 @@
-"""Опыт 6: назначения при транзите Юпитера по знаку лагны, независимая выборка. См. PREREG.md."""
+"""Experiment 6: appointments during Jupiter's transit through the lagna sign, independent sample. See PREREG.md."""
 import os
 import sys
 

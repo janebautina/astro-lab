@@ -1,5 +1,5 @@
-"""Загрузка в Supabase остатка файлов: кэш Wikidata, сырые ответы извлечения,
-записи образца Astro-Databank в исходном виде, протоколы и результаты опытов."""
+"""Loading the remaining files into Supabase: the Wikidata cache, raw extraction responses,
+Astro-Databank sample records in their original form, experiment protocols and results."""
 import glob
 import json
 import os
@@ -14,7 +14,7 @@ from load_supabase import ROOT, post  # noqa: E402
 
 
 def send(table, batch, key):
-    """Отправка с повтором: соединение иногда обрывается на больших пакетах."""
+    """Sending with retry: the connection sometimes drops on large batches."""
     for attempt in range(5):
         try:
             return post(table, batch, key)

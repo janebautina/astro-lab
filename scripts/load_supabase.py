@@ -1,10 +1,10 @@
-"""Загрузка собранных данных в Supabase (проект astro-lab).
+"""Loading the collected data into Supabase (project astro-lab).
 
-Читает ключи из .env. Загружает: источники, людей и данные рождения из OGDB,
-события из Wikidata. Повторный запуск безопасен: строки обновляются по уникальным ключам.
+Reads keys from .env. Loads: sources, people and birth data from OGDB,
+events from Wikidata. Re-running is safe: rows are updated by unique keys.
 
-Деление на части: 30 % людей попадают в отложенную часть ('holdout') по хэшу ключа записи.
-Оно зависит только от ключа, поэтому при повторной загрузке не меняется.
+Split into parts: 30 % of people go to the holdout part ('holdout') by the hash of the record key.
+It depends only on the key, so it does not change on reload.
 """
 import csv
 import datetime
@@ -56,11 +56,11 @@ def parse_moment(text):
     m = re.match(r"(\d{4}-\d\d-\d\d)(?: (\d\d)[:,.](\d\d)(?::(\d\d))?)?", text)
     if not m:
         return None, None
-    try:  # в источнике встречаются невозможные даты вроде 1893-12-47
+    try:  # the source contains impossible dates such as 1893-12-47
         datetime.date.fromisoformat(m[1])
     except ValueError:
         return None, None
-    # Время вне суток (например, 24:35) в источнике встречается: считаем его неизвестным.
+    # Times outside the day (for example, 24:35) occur in the source: treated as unknown.
     valid = m[2] and int(m[2]) < 24 and int(m[3]) < 60 and int(m[4] or 0) < 60
     time = f"{m[2]}:{m[3]}:{m[4] or '00'}" if valid else None
     return m[1], time
@@ -84,7 +84,7 @@ def main():
     qid_uses = {}
     for m in matches:
         qid_uses[m["QID"]] = qid_uses.get(m["QID"], 0) + 1
-    # QID, доставшийся нескольким записям OGDB, не присваиваем никому: связь ненадёжна.
+    # A QID assigned to several OGDB records is given to none of them: the link is unreliable.
     qid_of = {m["OGID"]: m["QID"] for m in matches if qid_uses[m["QID"]] == 1}
 
     cards = {}

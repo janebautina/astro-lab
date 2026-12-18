@@ -1,7 +1,7 @@
-"""Опыт 8: правила о смерти и браке на людях Astro-Databank. Определения и порядок: PREREG.md.
+"""Experiment 8: rules about death and marriage on Astro-Databank people. Definitions and procedure: PREREG.md.
 
-Запуск:  python experiments/2026-12-18_adb_replication/run.py train
-         python experiments/2026-12-18_adb_replication/run.py holdout D-MD M2   (один раз)
+Run:  python experiments/2026-12-18_adb_replication/run.py train
+      python experiments/2026-12-18_adb_replication/run.py holdout D-MD M2   (once)
 """
 import os
 import sys
@@ -13,14 +13,14 @@ import engine  # noqa: E402
 
 PERMUTATIONS = 5000
 SEED = 20261218
-J_INFL = np.isin(np.arange(12), [0, 4, 6, 8])   # знак цели минус знак Юпитера
-S_INFL = np.isin(np.arange(12), [0, 2, 6, 9])   # знак цели минус знак Сатурна
+J_INFL = np.isin(np.arange(12), [0, 4, 6, 8])   # target sign minus Jupiter sign
+S_INFL = np.isin(np.arange(12), [0, 2, 6, 9])   # target sign minus Saturn sign
 TRINE = np.isin(np.arange(12), [0, 4, 8])
 NAMES = {"death": ["D-AD", "D-MD", "D-BOTH"], "marriage": ["M1-MD", "M1-AD", "M2", "M3"]}
 
 
 def house_mask(d, houses):
-    """9-битная маска грах: управители указанных домов и грахи, стоящие в них."""
+    """9-bit graha mask: rulers of the given houses and grahas placed in them."""
     mask = np.zeros(len(d.qids), dtype=np.int64)
     for h in houses:
         mask |= 1 << d.lord_of_house[:, h - 1]

@@ -1,41 +1,43 @@
-# Опыт 9. Дробные карты на записях с точным временем рождения
+# Experiment 9. Divisional charts on records with a precise birth time
 
-Записано 18.12.2026, до расчёта. До этого момента считалось только число людей и событий.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Зачем
+Written on 18.12.2026, before the calculation. Up to this point only the number of people and events had been counted.
 
-Правила с лагной дробных карт (варианты C3 и B3 опытов 2–4) на базе Гоклена проверить было нельзя: время там округлено до часа, а лагна D10 и D7 меняется каждые 12–17 минут (опыт 7). Здесь те же правила и правило навамши для брака проверяются на записях, где время записано с точностью до минуты.
+## Why
 
-## Данные
+Rules that use the lagna (ascendant) of divisional charts (variants C3 and B3 of experiments 2–4) could not be tested on the Open Gauquelin Database (OGDB): the time there is rounded to the hour, while the D10 and D7 lagna changes every 12–17 minutes (experiment 7). Here the same rules, and the navamsha rule for marriage, are tested on records where the time is recorded to the minute.
 
-Выгрузка Astro-Databank от 14.12.2026. Условия те же, что в опыте 8 (публичный человек, оценка AA или A, нет в базе Гоклена, события с точностью до дня, возраст до 110 лет), и одно добавочное: **минуты времени рождения не кратны 5**. Таких людей 10 010.
+## Data
 
-| Событие | Код источника | Людей | Событий |
+Astro-Databank export of 14.12.2026. The conditions are the same as in experiment 8 (public person, rating AA or A, not in the Open Gauquelin Database, events dated to the day, age up to 110 years), with one additional condition: **the minutes of the birth time are not a multiple of 5**. There are 10,010 such people.
+
+| Event | Source code | People | Events |
 |---|---|---|---|
-| Вступление в брак | «Relationship : Marriage» | 800 | 914 |
-| Рождение ребёнка | «Family : Change in family responsibilities» | 407 | 649 |
-| Новая работа или должность | «Work : New Job», «Work : Gain social status» | 272 | 354 |
+| Marriage | "Relationship : Marriage" | 800 | 914 |
+| Birth of a child | "Family : Change in family responsibilities" | 407 | 649 |
+| New job or position | "Work : New Job", "Work : Gain social status" | 272 | 354 |
 
-Проверка кода о семье: из 3 533 таких событий во всей выгрузке у 3 437 примечание говорит о рождении ребёнка.
+Check of the family code: of the 3,533 such events in the whole export, for 3,437 the note speaks of the birth of a child.
 
-## Правила (заданы заранее, ничего не подбирается)
+## Rules (set in advance, nothing is fitted)
 
-Дробные карты по Парашаре. Навамша D9: 9 частей по 3°20′, счёт подряд от Овна. Дашамша D10: 10 частей; для нечётных знаков счёт от самого знака, для чётных от 9-го. Саптамша D7: 7 частей; для нечётных от самого знака, для чётных от 7-го. Периоды вимшоттари как в прежних опытах.
+Divisional charts according to Parashara. Navamsha D9: 9 parts of 3°20′ each, counted consecutively from Aries. Dashamsha D10: 10 parts; for odd signs the count starts from the sign itself, for even signs from the 9th. Saptamsha D7: 7 parts; for odd signs from the sign itself, for even signs from the 7th. Vimshottari periods as in the earlier experiments.
 
-| Код | Событие | Попадание |
+| Code | Event | Hit |
 |---|---|---|
-| N-MD, N-AD | Брак | Управитель махадаши (антардаши) управляет лагной D9 или 7-м знаком от неё |
-| S-MD, S-AD | Рождение ребёнка | Управитель махадаши (антардаши) управляет лагной D7 или 5-м знаком от неё |
-| T-MD, T-AD | Работа, должность | Управитель махадаши (антардаши) управляет 10-м знаком от лагны D10 |
+| N-MD, N-AD | Marriage | The lord of the mahadasha (antardasha) rules the D9 lagna or the 7th sign from it |
+| S-MD, S-AD | Birth of a child | The lord of the mahadasha (antardasha) rules the D7 lagna or the 5th sign from it |
+| T-MD, T-AD | Job, position | The lord of the mahadasha (antardasha) rules the 10th sign from the D10 lagna |
 
-## Проверка
+## Test
 
-Шесть заранее заданных проверок, подбора нет, поэтому деления на обучающую и отложенную части нет: используется вся точная выборка. Перестановочный тест тот же (перенос набора возрастов событий человека на чужую карту), 10 000 перестановок, зерно 20261218, p одностороннее. Порог с поправкой Бонферрони на шесть проверок: p < 0,0083.
+Six tests set in advance, with no fitting, so there is no split into a training part and a holdout part: the whole precise-time sample is used. The permutation test is the same (the set of a person's event ages is transferred to another person's chart), 10,000 permutations, seed 20261218, one-sided p. Threshold with the Bonferroni correction for six tests: p < 0.0083.
 
-Часть этих людей входила в отложенную часть опыта 8, но там проверялись другие правила, и по людям результаты не просматривались.
+Some of these people were in the holdout part of experiment 8, but different rules were tested there, and the results were not examined person by person.
 
-## Ограничения
+## Limitations
 
-- Событий мало, особенно о работе: слабую связь эта проверка не увидит. Значение p ≥ 0,0083 означает «не подтверждено», а не «опровергнуто».
-- «Минуты не кратны 5» не гарантирует точности: время могли записать с задержкой. По опыту 7 сдвиг на 5 минут меняет лагну D10 у 0,39 карт и лагну D7 у 0,29.
-- Отрицательный результат записывается так же, как положительный.
+- There are few events, especially about work: this test will not see a weak association. A value of p ≥ 0.0083 means "not confirmed", not "refuted".
+- "Minutes not a multiple of 5" does not guarantee precision: the time may have been recorded with a delay. According to experiment 7, a shift of 5 minutes changes the D10 lagna in 0.39 of charts and the D7 lagna in 0.29.
+- A negative result is recorded in the same way as a positive one.

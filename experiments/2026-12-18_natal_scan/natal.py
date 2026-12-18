@@ -1,8 +1,8 @@
-"""Опыт 12: общие части. Люди Astro-Databank с категориями и быстрый расчёт карты при сдвиге даты.
+"""Experiment 12: shared parts. Astro-Databank people with categories and a fast chart calculation under a date shift.
 
-Быстрый расчёт нужен для контроля: дата рождения человека заменяется датой другого человека,
-время суток и место остаются своими. Долготы грах берутся из суточной таблицы Swiss Ephemeris
-(Лахири, истинные узлы) с линейной интерполяцией, лагна считается по формуле.
+The fast calculation is needed for the control: a person's birth date is replaced by another person's date,
+while the time of day and the place stay their own. Graha longitudes come from a daily Swiss Ephemeris table
+(Lahiri, true nodes) with linear interpolation; the lagna is computed by formula.
 """
 import collections
 import datetime
@@ -25,7 +25,7 @@ GRAHAS = ["Солнце", "Луна", "Марс", "Меркурий", "Юпит�
 JD0 = swe.julday(1600, 1, 1, 0.0)
 JD1 = swe.julday(2027, 1, 1, 0.0)
 MIN_GROUP = 300
-COLLECTOR = []   # сборщик данных каждого человека, заполняется в load()
+COLLECTOR = []   # collector of per-person data, filled in load()
 
 
 class Sky:
@@ -40,7 +40,7 @@ class Sky:
         self.table[8] = (self.table[7] + 180) % 360
 
     def signs(self, jd, lat, lon):
-        """Знак лагны и знаки девяти грах для массивов jd (любой формы); lat, lon той же формы."""
+        """Lagna sign and signs of the nine grahas for jd arrays (any shape); lat, lon of the same shape."""
         t = jd - JD0
         i = np.floor(t).astype(int)
         f = t - i
@@ -56,9 +56,9 @@ class Sky:
 
 
 def load():
-    """Публичные люди с оценкой AA или A, временем и координатами. Возвращает массивы и категории."""
+    """Public people rated AA or A, with time and coordinates. Returns arrays and categories."""
     keys, jd, lat, lon, day, hold = [], [], [], [], [], []
-    cats = collections.defaultdict(list)      # название группы -> номера людей
+    cats = collections.defaultdict(list)      # group name -> person indices
     for _, e in ET.iterparse(os.path.join(ROOT, ADB_XML)):
         if e.tag != "adb_entry":
             continue
@@ -97,7 +97,7 @@ def load():
 
 
 def features(lagna, graha):
-    """Счётчики по последней оси людей: 12 знаков лагны и 9 x 12 домов грах. Форма (..., 120)."""
+    """Counts along the last (people) axis: 12 lagna signs and 9 x 12 graha houses. Shape (..., 120)."""
     house = (graha - lagna) % 12                       # (9, ..., n)
     out = [(lagna == s).sum(axis=-1) for s in range(12)]
     for g in range(9):
@@ -110,7 +110,7 @@ def label(k):
 
 
 def scan_group(sky, members, jd, lat, lon, day, permutations, rng):
-    """Наблюдаемые счётчики и счётчики при перестановках дат внутри группы и 20-летнего интервала."""
+    """Observed counts and counts under permutations of dates within a group and a 20-year interval."""
     j, la, lo, dd = jd[members], lat[members], lon[members], day[members]
     obs = features(*sky.signs(j, la, lo))
     bins = dd // (365.25 * 20)

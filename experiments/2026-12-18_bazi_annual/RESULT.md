@@ -1,30 +1,32 @@
-# Опыт 15. Ба-цзы, годовой столп и события: результат
+# Experiment 15. Four Pillars (BaZi), the year pillar and events: result
 
-Расчёт выполнен 18.12.2026 по `PREREG.md` без отступлений. Код: `run.py`, `astro/bazi.py`. Людей с картами: 52 928; 10 000 перестановок.
+*English translation of the Russian original, `RESULT.ru.md`. The Russian text is the record written at the time.*
 
-## Вывод
+The calculation was carried out on 18.12.2026 according to `PREREG.md` without deviations. Code: `run.py`, `astro/bazi.py`. People with charts: 52,928; 10,000 permutations.
 
-Ни одна из шести проверок порог p < 0,0083 не прошла. Наименьшее p равно 0,1236.
+## Conclusion
 
-## Таблица
+None of the six tests passed the threshold p < 0.0083. The smallest p equals 0.1236.
 
-| Проверка | Людей | Событий | Наблюдаемая доля | При перестановках | Разность | Ст. отклонение | p |
+## Table
+
+| Test | People | Events | Observed proportion | Under permutations | Difference | Std. deviation | p |
 |---|---|---|---|---|---|---|---|
-| Z1. Брак: звезда супруга в годе | 3729 | 4336 | 0,3526 | 0,3642 | −0,0116 | 0,0072 | 0,9494 |
-| Z2. Брак: слияние с ветвью дня | 3729 | 4336 | 0,0879 | 0,0834 | +0,0045 | 0,0042 | 0,1522 |
-| Z3. Брак: противостояние ветви дня | 3729 | 4336 | 0,0846 | 0,0834 | +0,0012 | 0,0042 | 0,4000 |
-| Z4. Тяжёлые события: противостояние ветви дня | 3993 | 6073 | 0,0879 | 0,0833 | +0,0046 | 0,0040 | 0,1236 |
-| Z5. Смерть: противостояние ветви дня | 23556 | 23556 | 0,0810 | 0,0833 | −0,0023 | 0,0018 | 0,9007 |
-| Z6. Беды и смерть: небо подавляет, земля противостоит | 25505 | 29579 | 0,0163 | 0,0166 | −0,0004 | 0,0008 | 0,6863 |
+| Z1. Marriage: spouse star in the year | 3729 | 4336 | 0.3526 | 0.3642 | −0.0116 | 0.0072 | 0.9494 |
+| Z2. Marriage: combination with the day branch | 3729 | 4336 | 0.0879 | 0.0834 | +0.0045 | 0.0042 | 0.1522 |
+| Z3. Marriage: clash with the day branch | 3729 | 4336 | 0.0846 | 0.0834 | +0.0012 | 0.0042 | 0.4000 |
+| Z4. Severe events: clash with the day branch | 3993 | 6073 | 0.0879 | 0.0833 | +0.0046 | 0.0040 | 0.1236 |
+| Z5. Death: clash with the day branch | 23556 | 23556 | 0.0810 | 0.0833 | −0.0023 | 0.0018 | 0.9007 |
+| Z6. Misfortunes and death: Heaven controls, Earth clashes | 25505 | 29579 | 0.0163 | 0.0166 | −0.0004 | 0.0008 | 0.6863 |
 
-## Как это читать
+## How to read this
 
-- **Брак и звезда супруга.** В годы звезды супруга браков не больше, а немного меньше ожидаемого (0,3526 против 0,3642).
-- **Противостояние ветви дня.** Для смерти проверка сильная: 23 556 событий, стандартное отклонение 0,0018. Перевеса нет.
-- **«Небо подавляет, земля противостоит».** Считается самым тяжёлым годом из шестидесяти. Доля бед и смертей в такие годы 0,0163 при ожидаемой 0,0166.
+- **Marriage and the spouse star.** In the years of the spouse star there are not more marriages but slightly fewer than expected (0.3526 against 0.3642).
+- **Clash with the day branch.** For death the test is strong: 23,556 events, standard deviation 0.0018. There is no excess.
+- **"Heaven controls, Earth clashes".** It is considered the most severe year of the sixty. The proportion of misfortunes and deaths in such years is 0.0163 against an expected 0.0166.
 
-## Ограничения
+## Limitations
 
-- Проверены только отношения годового столпа со столпом дня. Столпы удачи, столпы месяца и часа, сила хозяина дня, скрытые стволы, полезная стихия не проверялись.
-- Звезда супруга для женщин считалась по правилу власти; люди, у которых пол в источнике не указан как мужской, посчитаны по женскому правилу.
-- Люди в выборке в основном европейцы и американцы; ба-цзы к ним применяют так же, как к остальным, но традиция складывалась на других данных.
+- Only the relations of the year pillar with the day pillar were tested. Luck pillars, the month and hour pillars, the strength of the Day Master, hidden stems and the useful element were not tested.
+- The spouse star for women was calculated by the power rule; people whose sex is not given as male in the source were calculated by the female rule.
+- The people in the sample are mainly Europeans and Americans; Four Pillars (BaZi) is applied to them in the same way as to everyone else, but the tradition took shape on other data.

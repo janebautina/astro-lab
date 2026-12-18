@@ -1,43 +1,45 @@
-# Опыт 10. В какой период вступали в брак люди с непоражённой Венерой
+# Experiment 10. In which period did people with an unafflicted Venus marry
 
-Записано 18.12.2026, до расчёта. До этого момента считалось только число людей по группам. Вопрос задан владельцем проекта; опыт поисковый.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Вопрос
+Written on 18.12.2026, before the calculation. Up to this point only the number of people by group had been counted. The question was posed by the project owner; the experiment is exploratory.
 
-В периоды каких грах (махадаша и антардаша вимшоттари) люди с «нормальной» Венерой вступали в брак чаще, чем при перемешанных картах?
+## Question
 
-## Определения
+In the periods of which grahas (Vimshottari mahadasha and antardasha) did people with a "normal" Venus marry more often than with shuffled charts?
 
-Венера считается поражённой, если выполнено хотя бы одно:
+## Definitions
 
-- она в знаке падения (Дева);
-- она сожжена: ближе 10° к Солнцу по долготе (8°, если попятная);
-- она в 6-м, 8-м или 12-м доме от лагны.
+Venus is considered afflicted if at least one of the following holds:
 
-Иначе Венера «нормальная». Сила по шадбале, аспекты и соединения с вредителями не учитываются.
+- it is in its sign of debilitation (Virgo);
+- it is combust: closer than 10° to the Sun in longitude (8° if retrograde);
+- it is in the 6th, 8th or 12th house from the lagna (ascendant).
 
-## Данные
+Otherwise Venus is "normal". Strength by shadbala, aspects and conjunctions with malefics are not taken into account.
 
-Astro-Databank, условия опыта 8, обе части вместе: 52 928 человек с картами. Вступление в брак с точной датой есть у 3 729 человек (4 336 событий).
+## Data
 
-| Группа | Людей с браком | Мужчин | Женщин |
+Astro-Databank, conditions of experiment 8, both parts together: 52,928 people with charts. A marriage with an exact date is available for 3,729 people (4,336 events).
+
+| Group | People with a marriage | Men | Women |
 |---|---|---|---|
-| Нормальная Венера | 2 224 | 1 325 | 899 |
-| Поражённая Венера | 1 505 | | |
+| Normal Venus | 2,224 | 1,325 | 899 |
+| Afflicted Venus | 1,505 | | |
 
-## Что считается
+## What is computed
 
-1. **Заранее заданная гипотеза традиции (одна проверка, порог p < 0,05):** у людей с нормальной Венерой доля браков, пришедшихся на махадашу или антардашу Венеры, выше, чем при перемешанных картах. То же число приводится для группы с поражённой Венерой для сравнения, без проверки.
-2. **Описание:** для группы с нормальной Венерой по каждой из 9 грах доля браков в её махадаше и в её антардаше, доля при перестановках и z. Это 18 чисел без заранее заданных ожиданий; среди 18 значений наибольшее |z| без всякой связи обычно около 2. Вывод о значимости из этой таблицы не делается: любой выделившийся период — кандидат для проверки на других данных.
-3. То же описание отдельно для мужчин и женщин с нормальной Венерой (только для периода Венеры).
+1. **Hypothesis of the tradition set in advance (one test, threshold p < 0.05):** among people with a normal Venus, the proportion of marriages that fell in the mahadasha or antardasha of Venus is higher than with shuffled charts. The same number is given for the group with an afflicted Venus for comparison, without a test.
+2. **Description:** for the group with a normal Venus, for each of the 9 grahas, the proportion of marriages in its mahadasha and in its antardasha, the proportion under permutations, and z. These are 18 numbers without expectations set in advance; among 18 values the largest |z| without any association is usually about 2. No conclusion about significance is drawn from this table: any period that stands out is a candidate for testing on other data.
+3. The same description separately for men and women with a normal Venus (only for the period of Venus).
 
-## Контроль
+## Control
 
-Перестановки внутри группы: набор возрастов браков человека переносится на карту другого человека той же группы. 10 000 перестановок, зерно 20261218.
+Permutations within the group: the set of a person's marriage ages is transferred to the chart of another person from the same group. 10,000 permutations, seed 20261218.
 
-Почему нужен контроль: периоды разной длины (Венера 20 лет, Солнце 6), а возраст брака у всех похож. Простая частота «в каком периоде женились чаще» отражает длину периода и возраст, а не карту.
+Why a control is needed: the periods are of different lengths (Venus 20 years, Sun 6), while the age at marriage is similar for everyone. The simple frequency "in which period did people marry more often" reflects the length of the period and the age, not the chart.
 
-## Ограничения
+## Limitations
 
-- Эти люди уже участвовали в опытах 8 и 9 (другие правила). Независимой выборки для подтверждения находок этого опыта нет.
-- Браки знаменитостей, записанные редакторами источника; у многих записан не первый брак.
+- These people already took part in experiments 8 and 9 (other rules). There is no independent sample for confirming the findings of this experiment.
+- These are marriages of celebrities, recorded by the editors of the source; for many, the marriage recorded is not the first one.

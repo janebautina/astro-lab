@@ -1,42 +1,44 @@
-# Опыт 15. Ба-цзы: годовой столп и события жизни
+# Experiment 15. Four Pillars (BaZi): the year pillar and life events
 
-Записано 18.12.2026, до расчёта. Первый опыт по китайской системе четырёх столпов. До этого момента проверялись только формулы календаря.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Что проверяется
+Written on 18.12.2026, before the calculation. The first experiment on the Chinese system of the four pillars. Up to this point only the calendar formulas had been checked.
 
-Ба-цзы утверждает, что годы, в которые столп года вступает в особые отношения со столпом дня рождения, отмечены браком или бедой. Здесь проверяются самые простые и общепринятые из таких утверждений. Столпы удачи (десятилетние периоды) в этот опыт не входят.
+## What is tested
 
-## Определения
+Four Pillars (BaZi) claims that the years in which the pillar of the year enters into special relations with the pillar of the day of birth are marked by marriage or misfortune. Here the simplest and most generally accepted of such claims are tested. Luck pillars (ten-year periods) are not part of this experiment.
 
-- Столп дня: по номеру дня в шестидесятеричном цикле; сутки начинаются в 23:00 местного среднего солнечного времени. Проверка формулы: 1 января 2000 года — день у-у.
-- Столп года события: год начинается в личунь (долгота Солнца 315°). Проверка: личунь 2024 года — 4 февраля, год цзя-чэнь.
-- Хозяин дня: стихия ствола дня. Главная стихия ветви: цзы и хай — вода; инь и мао — дерево; сы и у — огонь; шэнь и ю — металл; чоу, чэнь, вэй, сюй — земля.
-- Звезда супруга: для мужчины стихия, которую подавляет хозяин дня (богатство); для женщины стихия, подавляющая хозяина дня (власть).
-- Дворец супруга: ветвь дня.
+## Definitions
 
-## Проверки
+- Day pillar: by the number of the day in the sexagenary cycle; the day begins at 23:00 local mean solar time. Check of the formula: 1 January 2000 is a wu-wu day.
+- Pillar of the year of the event: the year begins at Lichun (solar longitude 315°). Check: Lichun of 2024 is 4 February, the year jia-chen.
+- Day Master: the element of the day stem. Main element of a branch: zi and hai — water; yin and mao — wood; si and wu — fire; shen and you — metal; chou, chen, wei, xu — earth.
+- Spouse star: for a man, the element that the Day Master controls (wealth); for a woman, the element that controls the Day Master (power).
+- Spouse palace: the day branch.
 
-| Код | Событие | Попадание |
+## Tests
+
+| Code | Event | Hit |
 |---|---|---|
-| Z1 | Брак | Стихия ствола года или главная стихия ветви года совпадает со звездой супруга |
-| Z2 | Брак | Ветвь года образует слияние (лю-хэ) с ветвью дня |
-| Z3 | Брак | Ветвь года противостоит (чун) ветви дня |
-| Z4 | Тяжёлые события при жизни | Ветвь года противостоит ветви дня |
-| Z5 | Собственная смерть | Ветвь года противостоит ветви дня |
-| Z6 | Тяжёлые события при жизни и собственная смерть, вместе | «Небо подавляет, земля противостоит»: ствол года равен стволу дня плюс 6, и ветвь года противостоит ветви дня |
+| Z1 | Marriage | The element of the year stem or the main element of the year branch coincides with the spouse star |
+| Z2 | Marriage | The year branch forms a combination (liu he) with the day branch |
+| Z3 | Marriage | The year branch clashes (chong) with the day branch |
+| Z4 | Severe events during life | The year branch clashes with the day branch |
+| Z5 | Own death | The year branch clashes with the day branch |
+| Z6 | Severe events during life and own death, together | "Heaven controls, Earth clashes": the year stem equals the day stem plus 6, and the year branch clashes with the day branch |
 
-Шесть проверок, порог с поправкой Бонферрони p < 0,0083, p одностороннее.
+Six tests, threshold with the Bonferroni correction p < 0.0083, p one-sided.
 
-## Данные и контроль
+## Data and control
 
-Astro-Databank, те же 52 928 человек и те же события, что в опыте 14 (брак: 3 729 человек, 4 336 событий; тяжёлые события: 3 993 человека, 6 073 события; смерть: 23 556).
+Astro-Databank, the same 52,928 people and the same events as in experiment 14 (marriage: 3,729 people, 4,336 events; severe events: 3,993 people, 6,073 events; death: 23,556).
 
-Контроль: набор возрастов событий человека переносится на карту другого человека; год события при этом другой, а возраст тот же. 10 000 перестановок, зерно 20261218.
+Control: a person's set of event ages is transferred to the chart of another person; the year of the event is then different, while the age is the same. 10,000 permutations, seed 20261218.
 
-Столп дня не зависит от возраста, поэтому такой контроль годится. Утверждения о собственном годе по знаку года рождения (бэнь-мин-нянь) так проверить нельзя: там попадание целиком определяется возрастом.
+The day pillar does not depend on age, so this control is suitable. Claims about one's own year by the sign of the year of birth (ben ming nian) cannot be tested in this way: there the hit is determined entirely by age.
 
-## Ограничения
+## Limitations
 
-- Столп дня меняется раз в сутки, поэтому неточность времени рождения почти не мешает (ошибка возможна только у родившихся около 23:00).
-- Школы ба-цзы расходятся в деталях: начало суток, скрытые стволы ветвей, сила хозяина дня. Здесь взяты самые простые определения.
-- Отрицательный результат записывается так же, как положительный.
+- The day pillar changes once a day, so inaccuracy of the birth time is almost no obstacle (an error is possible only for those born around 23:00).
+- The schools of Four Pillars (BaZi) differ in details: the start of the day, the hidden stems of the branches, the strength of the Day Master. Here the simplest definitions are taken.
+- A negative result is recorded in the same way as a positive one.

@@ -1,8 +1,8 @@
-"""Расчёт карт для записей OGDB, у которых известно всемирное время и надёжные координаты.
+"""Chart calculation for OGDB records with a known universal time and reliable coordinates.
 
-Вход:  data/raw/ogdb/ogdb-time.csv (колонка DATE-UT)
-Выход: data/interim/charts.jsonl, по строке на человека: лагна, грахи, навамша, махадаши и антардаши.
-Пропускаются записи без всемирного времени, без координат и с сомнительными координатами.
+Input:  data/raw/ogdb/ogdb-time.csv (column DATE-UT)
+Output: data/interim/charts.jsonl, one line per person: lagna, grahas, navamsha, mahadashas and antardashas.
+Records without universal time, without coordinates or with suspect coordinates are skipped.
 """
 import csv
 import datetime

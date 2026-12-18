@@ -1,7 +1,7 @@
-"""Опыт 13, дополнение после результата: только рождённые до 1950 года.
+"""Experiment 13, addendum after the result: only people born before 1950.
 
-Гоклен утверждал, что связь видна только при естественных родах и пропадает у рождённых
-после середины XX века. Проверка добавлена после того, как стал известен основной результат.
+Gauquelin claimed that the association is visible only for natural births and disappears for those born
+after the middle of the 20th century. This check was added after the main result became known.
 """
 import csv
 import datetime

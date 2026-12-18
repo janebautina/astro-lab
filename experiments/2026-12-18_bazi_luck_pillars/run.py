@@ -1,4 +1,4 @@
-"""Опыт 16: ба-цзы, столпы удачи и события. Определения и порядок: PREREG.md."""
+"""Experiment 16: Four Pillars (BaZi), luck pillars and events. Definitions and procedure: PREREG.md."""
 import os
 import sys
 
@@ -32,7 +32,7 @@ print(f"людей: {n}; с указанным полом: {int(known.sum())}; �
 
 
 def luck(chart, age):
-    """Ствол и ветвь столпа удачи, действующего в данном возрасте."""
+    """Stem and branch of the luck pillar in effect at the given age."""
     k = np.where(age >= start[chart], np.floor((age - start[chart]) / 3652.5).astype(np.int64) + 1, 0)
     idx = (month[chart] + direction[chart] * k) % 60
     return idx % 10, idx % 12

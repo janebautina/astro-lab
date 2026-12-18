@@ -1,62 +1,64 @@
-# Опыт 12. Связь карты рождения с тем, кем человек стал: результат
+# Experiment 12. Link between the birth chart and what a person became: result
 
-Расчёт выполнен 18.12.2026 по `PREREG.md` без отступлений. Код: `natal.py`, `run.py`. Все 22 080 значений обучающей части: `train_all.json`.
+*English translation of the Russian original, `RESULT.ru.md`. The Russian text is the record written at the time.*
 
-## Вывод
+The calculation was carried out on 18.12.2026 according to `PREREG.md` without deviations. Code: `natal.py`, `run.py`. All 22,080 values of the training part: `train_all.json`.
 
-Закономерностей не найдено. Ни одна из двадцати самых сильных связей обучающей части не повторилась на отложенной части.
+## Conclusion
 
-## Обучающая часть (42 379 человек, 184 группы, 22 080 проверок, 500 перестановок)
+No regularities were found. None of the twenty strongest links of the training part was repeated on the holdout part.
 
-| Показатель | Наблюдается | Ожидается без всякой связи |
+## Training part (42,379 people, 184 groups, 22,080 tests, 500 permutations)
+
+| Indicator | Observed | Expected with no link at all |
 |---|---|---|
-| Проверок с \|z\| > 2 | 949 | 1 004,6 |
-| Проверок с \|z\| > 3 | 67 | 59,6 |
-| Проверок с \|z\| > 4 | 2 | 1,4 |
-| Наибольшее \|z\| | 5,09 | около 4 |
+| Tests with \|z\| > 2 | 949 | 1,004.6 |
+| Tests with \|z\| > 3 | 67 | 59.6 |
+| Tests with \|z\| > 4 | 2 | 1.4 |
+| Largest \|z\| | 5.09 | about 4 |
 
-## Отложенная часть (17 722 человека, 5 000 перестановок, порог p < 0,0025)
+## Holdout part (17,722 people, 5,000 permutations, threshold p < 0.0025)
 
-| Группа | Признак | z на обучающей | Людей | Наблюдается | Ожидается | p |
+| Group | Feature | z on training | People | Observed | Expected | p |
 |---|---|---|---|---|---|---|
-| Vocation : Sports : Basketball | Сатурн в доме 6 | +5,09 | 137 | 12 | 10,5 | 0,3593 |
-| Vocation : Politics : Public office | лагна в знаке 10 | +4,07 | 1105 | 61 | 70,0 | 0,8858 |
-| Personal : Misc. | Меркурий в доме 11 | +3,89 | 171 | 16 | 15,9 | 0,5383 |
-| Personal : Misc. : Changed name | Меркурий в доме 11 | +3,86 | 164 | 14 | 14,7 | 0,6427 |
-| Family : Relationship : Number of Marriages | Сатурн в доме 1 | +3,66 | 1202 | 87 | 101,9 | 0,9510 |
-| Vocation : Sports : Soccer (Eur.Football) | Меркурий в доме 7 | +3,60 | 454 | 34 | 30,0 | 0,2130 |
-| Vocation : Entertain/Music | Юпитер в доме 4 | +3,51 | 2304 | 202 | 194,6 | 0,2973 |
-| Notable : Book Collection : Profiles Of Women | Юпитер в доме 4 | +3,49 | 308 | 19 | 23,3 | 0,8544 |
-| Vocation : Writers : Textbook/ Non-fiction | Марс в доме 10 | -3,47 | 1060 | 95 | 89,7 | 0,7379 |
-| Vocation : Writers | Меркурий в доме 10 | +3,45 | 3956 | 330 | 332,7 | 0,5821 |
-| Vocation : Entertainment : Child performer | Луна в доме 7 | +3,40 | 213 | 14 | 18,6 | 0,9102 |
-| Vocation : Engineer | Марс в доме 8 | +3,40 | 243 | 15 | 19,3 | 0,8858 |
-| Vocation : Military : Combat | Юпитер в доме 1 | +3,39 | 213 | 12 | 18,9 | 0,9730 |
-| Lifestyle : Financial : Philanthropist | Луна в доме 11 | -3,39 | 158 | 17 | 14,2 | 0,8194 |
-| Vocation : Entertainment : TV series/ Soap star | лагна в знаке 4 | +3,39 | 606 | 60 | 61,3 | 0,5883 |
-| Notable : Awards : Olympics | Венера в доме 6 | +3,39 | 377 | 30 | 27,6 | 0,3375 |
-| Vocation : Writers : Columnist/ journalist | Меркурий в доме 10 | +3,32 | 782 | 61 | 67,6 | 0,8538 |
-| Vocation : Politics : Activist/ social | лагна в знаке 7 | -3,32 | 299 | 33 | 31,0 | 0,6937 |
-| Vocation : Entertain/Music : Group/ Duo | лагна в знаке 11 | +3,27 | 469 | 13 | 24,3 | 0,9954 |
-| Family : Relationship | Сатурн в доме 1 | +3,26 | 2426 | 186 | 207,1 | 0,9428 |
+| Vocation : Sports : Basketball | Saturn in house 6 | +5.09 | 137 | 12 | 10.5 | 0.3593 |
+| Vocation : Politics : Public office | lagna in sign 10 | +4.07 | 1105 | 61 | 70.0 | 0.8858 |
+| Personal : Misc. | Mercury in house 11 | +3.89 | 171 | 16 | 15.9 | 0.5383 |
+| Personal : Misc. : Changed name | Mercury in house 11 | +3.86 | 164 | 14 | 14.7 | 0.6427 |
+| Family : Relationship : Number of Marriages | Saturn in house 1 | +3.66 | 1202 | 87 | 101.9 | 0.9510 |
+| Vocation : Sports : Soccer (Eur.Football) | Mercury in house 7 | +3.60 | 454 | 34 | 30.0 | 0.2130 |
+| Vocation : Entertain/Music | Jupiter in house 4 | +3.51 | 2304 | 202 | 194.6 | 0.2973 |
+| Notable : Book Collection : Profiles Of Women | Jupiter in house 4 | +3.49 | 308 | 19 | 23.3 | 0.8544 |
+| Vocation : Writers : Textbook/ Non-fiction | Mars in house 10 | -3.47 | 1060 | 95 | 89.7 | 0.7379 |
+| Vocation : Writers | Mercury in house 10 | +3.45 | 3956 | 330 | 332.7 | 0.5821 |
+| Vocation : Entertainment : Child performer | Moon in house 7 | +3.40 | 213 | 14 | 18.6 | 0.9102 |
+| Vocation : Engineer | Mars in house 8 | +3.40 | 243 | 15 | 19.3 | 0.8858 |
+| Vocation : Military : Combat | Jupiter in house 1 | +3.39 | 213 | 12 | 18.9 | 0.9730 |
+| Lifestyle : Financial : Philanthropist | Moon in house 11 | -3.39 | 158 | 17 | 14.2 | 0.8194 |
+| Vocation : Entertainment : TV series/ Soap star | lagna in sign 4 | +3.39 | 606 | 60 | 61.3 | 0.5883 |
+| Notable : Awards : Olympics | Venus in house 6 | +3.39 | 377 | 30 | 27.6 | 0.3375 |
+| Vocation : Writers : Columnist/ journalist | Mercury in house 10 | +3.32 | 782 | 61 | 67.6 | 0.8538 |
+| Vocation : Politics : Activist/ social | lagna in sign 7 | -3.32 | 299 | 33 | 31.0 | 0.6937 |
+| Vocation : Entertain/Music : Group/ Duo | lagna in sign 11 | +3.27 | 469 | 13 | 24.3 | 0.9954 |
+| Family : Relationship | Saturn in house 1 | +3.26 | 2426 | 186 | 207.1 | 0.9428 |
 
-Порог не прошла ни одна связь. Наименьшее p равно 0,2130. У 15 связей из 20 отклонение на отложенной части направлено в обратную сторону.
+No link passed the threshold. The smallest p is 0.2130. For 15 links out of 20 the deviation on the holdout part points in the opposite direction.
 
-## Марс у спортсменов (утверждение Гоклена)
+## Mars for athletes (Gauquelin's claim)
 
-Группа «Vocation : Sports», обучающая часть, 6 424 человека.
+Group "Vocation : Sports", training part, 6,424 people.
 
-| Признак | Наблюдается | Ожидается | z |
+| Feature | Observed | Expected | z |
 |---|---|---|---|
-| Марс в 12-м доме (после восхода) | 583 | 571,8 | +0,50 |
-| Марс в 9-м доме (после кульминации) | 535 | 546,3 | −0,54 |
-| Марс в 1-м доме | 561 | 564,4 | −0,15 |
-| Марс в 10-м доме | 556 | 559,4 | −0,15 |
+| Mars in the 12th house (after rising) | 583 | 571.8 | +0.50 |
+| Mars in the 9th house (after culmination) | 535 | 546.3 | −0.54 |
+| Mars in the 1st house | 561 | 564.4 | −0.15 |
+| Mars in the 10th house | 556 | 559.4 | −0.15 |
 
-Перевеса нет. Оговорка: Гоклен делил суточный круг Марса на 12 или 36 секторов по времени восхода и захода, а здесь дома по знакам от лагны. Это близкие, но не одинаковые деления, поэтому точным повтором его опыта этот расчёт не является.
+There is no excess. Caveat: Gauquelin divided the diurnal circle of Mars into 12 or 36 sectors by the times of rising and setting, whereas here the houses are by signs from the lagna. These are close but not identical divisions, so this calculation is not an exact replication of his experiment.
 
-## Как это читать
+## How to read this
 
-- Самая сильная связь обучающей части (баскетболисты и Сатурн в 6-м доме, z = 5,09) на отложенной части исчезла: 12 человек при ожидаемых 10,5.
-- Число сильных отклонений на обучающей части почти совпадает с тем, что даёт чистый случай.
-- Проверялись только дома от лагны и знак лагны. Знаки грах, аспекты, накшатры, дробные карты и сочетания двух признаков не проверялись.
+- The strongest link of the training part (basketball players and Saturn in the 6th house, z = 5.09) disappeared on the holdout part: 12 people against an expected 10.5.
+- The number of strong deviations in the training part almost coincides with what pure chance gives.
+- Only the houses from the lagna and the sign of the lagna were tested. The signs of the grahas, aspects, nakshatras, divisional charts and combinations of two features were not tested.

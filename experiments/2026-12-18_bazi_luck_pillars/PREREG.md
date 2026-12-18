@@ -1,40 +1,42 @@
-# Опыт 16. Ба-цзы: столпы удачи и события жизни
+# Experiment 16. Four Pillars (BaZi): luck pillars and life events
 
-Записано 18.12.2026, до расчёта. До этого момента проверялись только формулы календаря.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Что проверяется
+Written on 18.12.2026, before the calculation. Up to this point only the calendar formulas had been checked.
 
-Столпы удачи (да-юнь) — десятилетние периоды, главный способ предсказания в ба-цзы. Проверяются те же отношения, что в опыте 15, но не для столпа года, а для столпа удачи, действующего в день события.
+## What is tested
 
-## Определения
+Luck pillars (da yun) are ten-year periods, the main method of prediction in Four Pillars (BaZi). The same relations as in experiment 15 are tested, but for the luck pillar in effect on the day of the event instead of the year pillar.
 
-- Столп месяца: месяц начинается в цзе (долгота Солнца 315° + 30°·k), первый месяц — инь. Ствол первого месяца: (ствол года mod 5)·2 + 2. Проверка: 1 января 2000 года — месяц бин-цзы; 10 февраля 2024 года — месяц бин-инь.
-- Направление: мужчина, рождённый в янский год, и женщина, рождённая в иньский, — вперёд по шестидесятеричному циклу от столпа месяца; иначе назад.
-- Начало первого столпа удачи: число дней от рождения до следующего цзе (при движении вперёд) или до прошлого (назад); три дня считаются за год. Каждый столп длится 10 лет по 365,25 дня.
-- До начала первого столпа удачи действующим считается столп месяца.
-- Столп дня, звезда супруга, слияние, противостояние — как в опыте 15.
+## Definitions
 
-## Проверки
+- Month pillar: a month begins at a jie (solar longitude 315° + 30°·k), the first month is yin (the branch Yin). Stem of the first month: (year stem mod 5)·2 + 2. Check: 1 January 2000 is a bing-zi month; 10 February 2024 is a bing-yin month.
+- Direction: a man born in a yang year and a woman born in a yin year go forward through the sexagenary cycle from the month pillar; otherwise backward.
+- Start of the first luck pillar: the number of days from birth to the next jie (when moving forward) or to the previous one (backward); three days count as one year. Each pillar lasts 10 years of 365.25 days.
+- Before the start of the first luck pillar, the month pillar is taken as the pillar in effect.
+- Day pillar, spouse star, combination, clash: as in experiment 15.
 
-| Код | Событие | Попадание |
+## Tests
+
+| Code | Event | Hit |
 |---|---|---|
-| L1 | Брак | Стихия ствола или главная стихия ветви столпа удачи совпадает со звездой супруга |
-| L2 | Брак | Ветвь столпа удачи образует слияние с ветвью дня |
-| L3 | Брак | Ветвь столпа удачи противостоит ветви дня |
-| L4 | Тяжёлые события при жизни | Ветвь столпа удачи противостоит ветви дня |
-| L5 | Собственная смерть | Ветвь столпа удачи противостоит ветви дня |
-| L6 | Тяжёлые события при жизни и собственная смерть, вместе | «Небо подавляет, земля противостоит»: ствол столпа удачи равен стволу дня плюс 6, и ветвь противостоит ветви дня |
+| L1 | Marriage | The element of the stem or the main element of the branch of the luck pillar matches the spouse star |
+| L2 | Marriage | The branch of the luck pillar forms a combination with the day branch |
+| L3 | Marriage | The branch of the luck pillar clashes with the day branch |
+| L4 | Severe events during life | The branch of the luck pillar clashes with the day branch |
+| L5 | Own death | The branch of the luck pillar clashes with the day branch |
+| L6 | Severe events during life and own death, together | "Heaven suppresses, Earth clashes": the stem of the luck pillar equals the day stem plus 6, and the branch clashes with the day branch |
 
-Шесть проверок, порог с поправкой Бонферрони p < 0,0083, p одностороннее.
+Six tests, Bonferroni-corrected threshold p < 0.0083, p one-sided.
 
-## Данные и контроль
+## Data and control
 
-Astro-Databank, люди опыта 14 с указанным полом (мужской или женский): 52 808 из 52 928. События те же.
+Astro-Databank, the people of experiment 14 with a stated sex (male or female): 52,808 of 52,928. The events are the same.
 
-Контроль: набор возрастов событий человека переносится на карту другого человека **того же пола**. Это нужно, потому что от пола зависят и направление столпов, и звезда супруга, и возраст брака. 10 000 перестановок, зерно 20261218.
+Control: a person's set of event ages is transferred to the chart of another person **of the same sex**. This is needed because the direction of the pillars, the spouse star and the age at marriage all depend on sex. 10,000 permutations, seed 20261218.
 
-## Ограничения
+## Limitations
 
-- Взяты самые простые определения; сила хозяина дня, полезная стихия, скрытые стволы не учитываются.
-- Школы расходятся в счёте начала столпов удачи; взят самый распространённый (три дня за год).
-- Отрицательный результат записывается так же, как положительный.
+- The simplest definitions were taken; the strength of the Day Master, the useful element and the hidden stems are not taken into account.
+- Schools differ in how they count the start of the luck pillars; the most common one was taken (three days for a year).
+- A negative result is recorded in the same way as a positive one.

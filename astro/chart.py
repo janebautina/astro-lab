@@ -1,13 +1,13 @@
-"""Расчёт ведической карты: Swiss Ephemeris, айанамша Лахири, истинные узлы.
+"""Vedic chart calculation: Swiss Ephemeris, Lahiri ayanamsa, true nodes.
 
-Считает: лагну, положения девяти грах (знак, градус, накшатра, пада, дом, ретроградность),
-навамшу (D9) и периоды вимшоттари (махадаша и антардаша).
-Дома: по знакам от лагны (whole sign).
+Computes: the lagna (ascendant), positions of the nine grahas (sign, degree, nakshatra, pada, house,
+retrogradation), the navamsha (D9) and the Vimshottari periods (mahadasha and antardasha).
+Houses: by sign from the lagna (whole sign).
 
-Эфемериды: встроенная в библиотеку модель Мошье (файлы эфемерид не нужны);
-расхождение с полными файлами Swiss Ephemeris на этих датах порядка угловой секунды.
+Ephemeris: the Moshier model built into the library (no ephemeris files needed);
+the difference from the full Swiss Ephemeris files on these dates is about one arcsecond.
 
-Запуск для проверки:  python astro/chart.py 1924-04-24 19:00 48.86 2.3488   (время всемирное)
+Test run:  python astro/chart.py 1924-04-24 19:00 48.86 2.3488   (universal time)
 """
 import datetime
 import sys
@@ -22,7 +22,7 @@ NAKSHATRAS = ["Ашвини", "Бхарани", "Криттика", "Рохин�
               "Дхаништха", "Шатабхиша", "Пурва-бхадрапада", "Уттара-бхадрапада", "Ревати"]
 GRAHAS = {"Солнце": swe.SUN, "Луна": swe.MOON, "Марс": swe.MARS, "Меркурий": swe.MERCURY,
           "Юпитер": swe.JUPITER, "Венера": swe.VENUS, "Сатурн": swe.SATURN, "Раху": swe.TRUE_NODE}
-# Порядок и длительность (лет) периодов вимшоттари, начиная с управителя Ашвини
+# Order and length (years) of the Vimshottari periods, starting from the ruler of Ashwini
 DASHA = [("Кету", 7), ("Венера", 20), ("Солнце", 6), ("Луна", 10), ("Марс", 7),
          ("Раху", 18), ("Юпитер", 16), ("Сатурн", 19), ("Меркурий", 17)]
 YEAR_DAYS = 365.25
@@ -49,7 +49,7 @@ def place(lon, lagna_sign=None):
 
 
 def positions(jd):
-    """Сидерические долготы грах на момент jd (годится и для транзитов)."""
+    """Sidereal longitudes of the grahas at the moment jd (also suitable for transits)."""
     out = {}
     for name, body in GRAHAS.items():
         xx, _ = swe.calc_ut(jd, body, FLAGS)
@@ -59,7 +59,7 @@ def positions(jd):
 
 
 def vimshottari(moon_lon, birth_ut, levels=2, horizon_years=120):
-    """Периоды от рождения: список (уровень, управитель, начало, конец)."""
+    """Periods from birth: a list of (level, ruler, start, end)."""
     nak = int(moon_lon // NAK_SPAN)
     passed = (moon_lon % NAK_SPAN) / NAK_SPAN
     first = nak % 9
@@ -84,7 +84,7 @@ def vimshottari(moon_lon, birth_ut, levels=2, horizon_years=120):
 
 
 def chart(birth_ut, lat, lon):
-    """birth_ut: datetime во всемирном времени; lat, lon в градусах, восток и север положительные."""
+    """birth_ut: datetime in universal time; lat, lon in degrees, east and north positive."""
     jd = julian_day(birth_ut)
     _, ascmc = swe.houses_ex(jd, lat, lon, b"W", swe.FLG_SIDEREAL)
     lagna = place(ascmc[0] % 360)
@@ -96,7 +96,7 @@ def chart(birth_ut, lat, lon):
 
 
 def dasha_on(periods, moment):
-    """Махадаша и антардаша, действующие в заданный момент."""
+    """The mahadasha and antardasha in effect at the given moment."""
     return [p[1] for p in periods if p[2] <= moment < p[3]]
 
 

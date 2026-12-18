@@ -1,4 +1,4 @@
-"""Опыт 11: брак в махадашу управителя 7-го дома. Определения и порядок: PREREG.md."""
+"""Experiment 11: marriage in the mahadasha of the 7th house ruler. Definitions and procedure: PREREG.md."""
 import os
 import sys
 

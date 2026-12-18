@@ -1,9 +1,9 @@
-"""Перевод французского гражданского времени рождения во всемирное.
+"""Conversion of French civil birth time to universal time.
 
-До 15.03.1891 в актах писали местное среднее время: UT = местное минус долгота/15 ч.
-С 15.03.1891 действует единое время страны; его историю (парижское время, с 1911 года
-гринвичское, летнее время с 1916 года) берём из базы часовых поясов, зона Europe/Paris.
-Долгота и широта берутся по центру департамента.
+Before 15.03.1891 records used local mean time: UT = local minus longitude/15 h.
+From 15.03.1891 a single national time applies; its history (Paris time, Greenwich time
+from 1911, summer time from 1916) is taken from the time zone database, zone Europe/Paris.
+Longitude and latitude are taken at the centre of the department.
 """
 import datetime
 import json
@@ -23,10 +23,10 @@ def departments():
 
 
 def usable(local, code):
-    """Исключаем случаи, где правило времени неоднозначно."""
-    if code in ("57", "67", "68") and 1871 <= local.year <= 1918:   # Эльзас и Лотарингия под Германией
+    """Exclude cases where the time rule is ambiguous."""
+    if code in ("57", "67", "68") and 1871 <= local.year <= 1918:   # Alsace and Lorraine under Germany
         return False
-    if 1940 <= local.year <= 1945:                                   # оккупация: разное время в двух зонах
+    if 1940 <= local.year <= 1945:                                   # occupation: different time in the two zones
         return False
     return True
 

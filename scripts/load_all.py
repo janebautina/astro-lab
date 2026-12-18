@@ -1,8 +1,8 @@
-"""Загрузка в Supabase всего, что хранилось только в файлах: база Гоклена целиком,
-рассчитанные карты, карточки Wikidata, тексты Википедии, все проверки опыта 5.
-Таблицы: db/storage.sql. Повторный запуск безопасен.
+"""Loading into Supabase everything that was stored only in files: the whole Gauquelin database,
+computed charts, Wikidata cards, Wikipedia texts, all checks of experiment 5.
+Tables: db/storage.sql. Re-running is safe.
 
-Запуск:  python scripts/load_all.py [ogdb] [charts] [cards] [scan] [wikipedia]
+Run:  python scripts/load_all.py [ogdb] [charts] [cards] [scan] [wikipedia]
 """
 import csv
 import json

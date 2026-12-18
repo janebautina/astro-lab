@@ -1,72 +1,74 @@
-# Опыты 2–4. Девять правил традиции о времени карьеры, брака и рождения детей
+# Experiments 2–4. Nine rules of the tradition on the timing of career, marriage and the birth of children
 
-Записано 17.12.2026, до расчёта. До этого момента считалось только число людей и событий.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Откуда правила
+Written on 17.12.2026, before the calculation. Up to this point only the number of people and events had been counted.
 
-Список составлен по традиции Парашары и сверен с ответами Gemini и ChatGPT (17.12.2026). Согласие моделей показывает, что список отражает традицию, и ничего не говорит о его верности.
+## Where the rules come from
 
-## Общие определения
+The list was compiled according to the Parashara tradition and checked against the answers of Gemini and ChatGPT (17.12.2026). The agreement of the models shows that the list reflects the tradition, and says nothing about whether it is true.
 
-- Дома по знакам от лагны. Управители знаков классические; Раху и Кету знаками не управляют.
-- Вимшоттари от Луны, год 365,25 суток. Проверяются отдельно управитель махадаши (MD) и управитель антардаши (AD) в день события.
-- Транзит: знак, в котором граха стоит в день события (сидерический, Лахири).
-- Влияние Юпитера на знак: стоит в нём или аспектирует его (5-й, 7-й, 9-й знак от Юпитера). Влияние Сатурна: стоит в знаке или аспектирует его (3-й, 7-й, 10-й знак от Сатурна).
-- Двойной транзит на дом H: и Юпитер, и Сатурн влияют на знак дома H или на знак, где стоит управитель дома H (каждая граха может влиять на любую из этих двух целей).
-- Дашамша D10: знак делится на 10 частей по 3°; для нечётных знаков счёт от самого знака, для чётных от 9-го от него. Саптамша D7: 7 частей; для нечётных знаков счёт от самого знака, для чётных от 7-го от него.
+## General definitions
 
-## Варианты
+- Houses by signs from the lagna (ascendant). The sign lords are the classical ones; Rahu and Ketu do not rule signs.
+- Vimshottari from the Moon, year of 365.25 days. The mahadasha lord (MD) and the antardasha lord (AD) on the day of the event are tested separately.
+- Transit: the sign in which the graha is placed on the day of the event (sidereal, Lahiri).
+- Influence of Jupiter on a sign: it is placed in it or aspects it (the 5th, 7th, 9th sign from Jupiter). Influence of Saturn: it is placed in the sign or aspects it (the 3rd, 7th, 10th sign from Saturn).
+- Double transit on house H: both Jupiter and Saturn influence the sign of house H or the sign where the lord of house H is placed (each graha may influence either of these two targets).
+- Dashamsha D10: the sign is divided into 10 parts of 3° each; for odd signs the count is from the sign itself, for even signs from the 9th from it. Saptamsha D7: 7 parts; for odd signs the count is from the sign itself, for even signs from the 7th from it.
 
-| Код | Сфера и событие | Попадание |
+## Variants
+
+| Code | Domain and event | Hit |
 |---|---|---|
-| C1-MD, C1-AD | Карьера: назначение | Управитель MD (или AD) управляет 10-м домом или стоит в 10-м доме |
-| C2 | Карьера: назначение | Двойной транзит на 10-й дом |
-| C3-MD, C3-AD | Карьера: назначение | Управитель MD (или AD) управляет 10-м знаком от лагны D10 |
-| M1-MD, M1-AD | Брак: вступление в брак | Управитель MD (или AD) управляет 7-м домом или стоит в 7-м доме |
-| M2 | Брак: вступление в брак | Двойной транзит на 7-й дом |
-| M3 | Брак: вступление в брак | Юпитер транзитом в знаке управителя 7-го дома или в тригоне к нему (5-й или 9-й знак) |
-| B1-MD, B1-AD | Дети: рождение ребёнка | Управитель MD (или AD) управляет 5-м домом, стоит в 5-м доме или это Юпитер |
-| B2 | Дети: рождение ребёнка | Двойной транзит на 5-й дом |
-| B3-MD, B3-AD | Дети: рождение ребёнка | Управитель MD (или AD) управляет лагной D7 или 5-м знаком от неё |
+| C1-MD, C1-AD | Career: appointment | The MD (or AD) lord rules the 10th house or is placed in the 10th house |
+| C2 | Career: appointment | Double transit on the 10th house |
+| C3-MD, C3-AD | Career: appointment | The MD (or AD) lord rules the 10th sign from the D10 lagna |
+| M1-MD, M1-AD | Marriage: entering into marriage | The MD (or AD) lord rules the 7th house or is placed in the 7th house |
+| M2 | Marriage: entering into marriage | Double transit on the 7th house |
+| M3 | Marriage: entering into marriage | Jupiter transiting the sign of the lord of the 7th house or in trine to it (the 5th or 9th sign) |
+| B1-MD, B1-AD | Children: birth of a child | The MD (or AD) lord rules the 5th house, is placed in the 5th house, or is Jupiter |
+| B2 | Children: birth of a child | Double transit on the 5th house |
+| B3-MD, B3-AD | Children: birth of a child | The MD (or AD) lord rules the D7 lagna or the 5th sign from it |
 
-Всего 14 вариантов: 5 для карьеры, 4 для брака, 5 для детей.
+In total 14 variants: 5 for career, 4 for marriage, 5 for children.
 
-## Данные
+## Data
 
-Люди: записи Open Gauquelin Database с номером серии Гоклена или Мюллера, с известным всемирным временем и несомнительными координатами, однозначно сопоставленные с Wikidata. Оговорка о надёжности времени та же, что в опыте 1.
+People: Open Gauquelin Database records with a Gauquelin or Müller series number, with known Universal Time and coordinates not flagged as doubtful, unambiguously matched to Wikidata. The caveat on the reliability of the time is the same as in experiment 1.
 
-События с точностью до дня, после рождения, без повторов дат у одного человека:
+Events with day precision, after birth, without repeated dates for one person:
 
-| Событие | Википедия (вид) | Wikidata |
+| Event | Wikipedia (type) | Wikidata |
 |---|---|---|
-| Назначение | appointment | вступление в должность |
-| Вступление в брак | marriage | начало брака |
-| Рождение ребёнка | child_birth | дата рождения ребёнка |
+| Appointment | appointment | taking office |
+| Entering into marriage | marriage | start of marriage |
+| Birth of a child | child_birth | date of birth of the child |
 
-События Википедии, где год взят из соседнего предложения, не берутся.
+Wikipedia events where the year is taken from a neighbouring sentence are not used.
 
-Число людей и событий, посчитанное до записи файла:
+Number of people and events, counted before the file was written:
 
-| Событие | Обучающая часть | Отложенная часть |
+| Event | Training part | Holdout part |
 |---|---|---|
-| Назначение | 2 012 человек, 10 356 событий | 875 человек, 4 517 событий |
-| Вступление в брак | 887 человек, 1 118 событий | 407 человек, 501 событие |
-| Рождение ребёнка | 985 человек, 1 479 событий | 452 человека, 704 события |
+| Appointment | 2,012 people, 10,356 events | 875 people, 4,517 events |
+| Entering into marriage | 887 people, 1,118 events | 407 people, 501 events |
+| Birth of a child | 985 people, 1,479 events | 452 people, 704 events |
 
-## Контроль
+## Control
 
-Перестановочный тест, 5 000 перестановок, зерно 20261217. Набор возрастов событий одного человека целиком переносится на карту другого человека; дата события при этом равна «рождение владельца карты плюс возраст». Так сохраняются карты, возрасты событий и зависимость событий одного человека между собой.
+Permutation test, 5,000 permutations, seed 20261217. The set of event ages of one person is transferred as a whole to the chart of another person; the date of an event is then equal to "birth of the chart's owner plus age". In this way the charts, the event ages and the dependence among the events of one person are preserved.
 
-Статистика: доля событий с попаданием. Значение p одностороннее (правило предсказывает больше попаданий).
+Statistic: the proportion of events with a hit. The p-value is one-sided (the rule predicts more hits).
 
-## Порядок проверки
+## Testing procedure
 
-1. На обучающей части считаются все 14 вариантов.
-2. В каждой сфере вариант с наименьшим p идёт на отложенную часть. Всего три проверки, порог с поправкой Бонферрони: p < 0,0167.
-3. Правило считается подтверждённым, только если прошло порог на отложенной части. Проверка на отложенной части делается один раз.
+1. On the training part all 14 variants are calculated.
+2. In each domain the variant with the smallest p goes to the holdout part. Three tests in total, threshold with the Bonferroni correction: p < 0.0167.
+3. A rule is considered confirmed only if it passed the threshold on the holdout part. The test on the holdout part is done once.
 
-## Ограничения
+## Limitations
 
-- Лагна D10 и D7 меняется каждые несколько минут времени рождения; при неточном времени варианты C3 и B3 теряют силу.
-- Назначения есть в основном у политиков и военных.
-- Отрицательный результат записывается в `RESULT.md` так же, как положительный.
+- The D10 and D7 lagna changes every few minutes of birth time; with an inaccurate time variants C3 and B3 lose their force.
+- Appointments are found mainly among politicians and military men.
+- A negative result is recorded in `RESULT.md` in the same way as a positive one.

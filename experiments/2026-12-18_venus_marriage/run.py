@@ -1,4 +1,4 @@
-"""Опыт 10: периоды вступления в брак у людей с непоражённой Венерой. Определения: PREREG.md."""
+"""Experiment 10: periods of marriage for people with an unafflicted Venus. Definitions: PREREG.md."""
 import os
 import sys
 

@@ -1,37 +1,39 @@
-# Опыт 6. Повторная проверка кандидата: назначения при транзите Юпитера по знаку лагны
+# Experiment 6. Repeat test of a candidate: appointments during the transit of Jupiter through the lagna sign
 
-Записано 17.12.2026, до расчёта. До этого момента на новой выборке считалось только число людей и событий.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Откуда гипотеза
+Written on 17.12.2026, before the calculation. Up to this point only the number of people and events had been counted on the new sample.
 
-В опыте 5 признак «назначение при транзитном Юпитере в знаке лагны» дал z = +3,55 на обучающей части и p = 0,044 на отложенной (порог 0,01 не пройден). Здесь он проверяется на людях, которые в опытах 1–5 не участвовали.
+## Where the hypothesis comes from
 
-## Гипотеза
+In experiment 5 the feature "appointment with transiting Jupiter in the lagna (ascendant) sign" gave z = +3.55 on the training part and p = 0.044 on the holdout part (the threshold of 0.01 was not passed). Here it is tested on people who did not take part in experiments 1–5.
 
-Доля назначений, приходящихся на дни, когда транзитный Юпитер стоит в знаке натальной лагны, выше, чем при перемешанных картах.
+## Hypothesis
 
-## Данные
+The proportion of appointments falling on days when transiting Jupiter is in the sign of the natal lagna is higher than with shuffled charts.
 
-Независимая выборка, 1 206 человек, однозначно сопоставленных с Wikidata:
+## Data
 
-- Группа A: записи Open Gauquelin Database с известным всемирным временем, но без номера серии Гоклена или Мюллера.
-- Группа B: французские записи без всемирного времени в файле. Время восстановлено из гражданского времени рождения (`scripts/french_time.py`), координаты взяты по центру департамента. Исключены рождения 1940–1945 годов и рождения в департаментах 57, 67, 68 в 1871–1918 годах.
+An independent sample, 1,206 people unambiguously matched to Wikidata:
 
-Проверка способа пересчёта времени на 10 946 французских записях с известным всемирным временем: расхождение не больше 5 минут у 97,9 % записей до 1891 года, у 99,6 % за 1891–1911 годы, у 100 % за 1911–1915 годы и у 99,9 % с 1916 года.
+- Group A: Open Gauquelin Database records with known Universal Time but without a Gauquelin or Müller series number.
+- Group B: French records without Universal Time in the file. The time was reconstructed from the civil time of birth (`scripts/french_time.py`); the coordinates were taken as the centre of the department. Births in 1940–1945 and births in departments 57, 67, 68 in 1871–1918 are excluded.
 
-События: назначения, определение то же, что в опытах 2–5. В выборке 403 человека и 1 709 назначений. Пересечения с людьми опытов 1–5 нет.
+Check of the time conversion method on 10,946 French records with known Universal Time: the discrepancy is no more than 5 minutes for 97.9% of records before 1891, for 99.6% for 1891–1911, for 100% for 1911–1915 and for 99.9% from 1916 onwards.
 
-## Проверка
+Events: appointments, the same definition as in experiments 2–5. The sample contains 403 people and 1,709 appointments. There is no overlap with the people of experiments 1–5.
 
-Одна гипотеза, одна проверка. Контроль тот же: перенос набора возрастов событий человека на чужую карту, 5 000 перестановок, зерно 20261217. Значение p одностороннее. Порог: p < 0,05.
+## Test
 
-## Мощность
+One hypothesis, one test. The control is the same: transfer of a person's set of event ages to another person's chart, 5,000 permutations, seed 20261217. The p-value is one-sided. Threshold: p < 0.05.
 
-Событий в шесть раз меньше, чем на обучающей части опыта 5. Там стандартное отклонение доли при перестановках было около 0,0030 при 2 012 людях; здесь при 403 людях оно ожидается около 0,0067. Если настоящая разность равна 0,008–0,010 (как в опыте 5), вероятность пройти порог составляет примерно 30–45 %.
+## Power
 
-Следствие: p < 0,05 поддержит гипотезу; p ≥ 0,05 её не опровергнет, а оставит без ответа.
+There are six times fewer events than in the training part of experiment 5. There the standard deviation of the proportion under permutations was about 0.0030 with 2,012 people; here, with 403 people, it is expected to be about 0.0067. If the true difference equals 0.008–0.010 (as in experiment 5), the probability of passing the threshold is approximately 30–45%.
 
-## Ограничения
+Consequence: p < 0.05 will support the hypothesis; p ≥ 0.05 will not refute it but will leave it unanswered.
 
-- В группе B координаты приближённые (центр департамента); ошибка долготы до градуса сдвигает лагну не больше чем на градус.
-- Группа B — в основном французские политики, родившиеся в 1880–1920 годах.
+## Limitations
+
+- In group B the coordinates are approximate (centre of the department); a longitude error of up to one degree shifts the lagna by no more than one degree.
+- Group B consists mainly of French politicians born in 1880–1920.

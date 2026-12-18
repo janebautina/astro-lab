@@ -1,7 +1,7 @@
-"""Опыт 1: смерть в периоды мараков. Правило и критерии: PREREG.md в этой папке.
+"""Experiment 1: death in maraka periods. Rule and criteria: PREREG.md in this folder.
 
-Запуск:  python experiments/2026-12-17_maraka_death/run.py train
-         python experiments/2026-12-17_maraka_death/run.py holdout V1   (один раз, выбранный вариант)
+Run:  python experiments/2026-12-17_maraka_death/run.py train
+      python experiments/2026-12-17_maraka_death/run.py holdout V1   (once, the chosen variant)
 """
 import collections
 import csv
@@ -18,7 +18,7 @@ BATCH = "msgbatch_01CreoGqKbT1Gja4KHyBVFgB"
 PERMUTATIONS = 10_000
 SEED = 20261217
 LORDS = ["Марс", "Венера", "Меркурий", "Луна", "Солнце", "Меркурий",
-         "Венера", "Марс", "Юпитер", "Сатурн", "Сатурн", "Юпитер"]  # управители знаков от Овна
+         "Венера", "Марс", "Юпитер", "Сатурн", "Сатурн", "Юпитер"]  # sign rulers, starting from Aries
 
 
 def split_of(ogid):
@@ -65,7 +65,7 @@ def load(part):
         if len(dd) != 1:
             continue
         born = datetime.datetime.fromisoformat(c["birth_ut"])
-        # Полдень дня смерти по всемирному времени: час смерти неизвестен.
+        # Noon of the day of death in universal time: the hour of death is unknown.
         age = (datetime.datetime.fromisoformat(next(iter(dd)) + "T12:00:00") - born).total_seconds() / 86400
         if age <= 0:
             continue

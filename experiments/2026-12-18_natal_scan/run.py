@@ -1,7 +1,7 @@
-"""Опыт 12: перебор «группа x признак карты». Определения и порядок: PREREG.md.
+"""Experiment 12: scan of "group x chart feature". Definitions and procedure: PREREG.md.
 
-Запуск:  python experiments/2026-12-18_natal_scan/run.py train     (пишет train_all.json и top20.json)
-         python experiments/2026-12-18_natal_scan/run.py holdout   (один раз)
+Run:  python experiments/2026-12-18_natal_scan/run.py train     (writes train_all.json and top20.json)
+      python experiments/2026-12-18_natal_scan/run.py holdout   (once)
 """
 import json
 import os

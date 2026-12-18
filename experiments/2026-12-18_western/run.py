@@ -1,4 +1,4 @@
-"""Опыт 19: западная астрология. Определения и порядок: PREREG.md."""
+"""Experiment 19: Western astrology. Definitions and procedure: PREREG.md."""
 import os
 import sys
 
@@ -18,11 +18,11 @@ F = swe.FLG_MOSEPH
 
 
 def sep(a, b):
-    """Угловое расстояние между долготами, 0..180."""
+    """Angular distance between longitudes, 0..180."""
     return np.abs((a - b + 180) % 360 - 180)
 
 
-# ---------- 1. Транзиты ----------
+# ---------- 1. Transits ----------
 d = engine.Data("adb-all")
 n = len(d.qids)
 T0 = swe.julday(1600, 1, 1, 0.0)
@@ -33,8 +33,8 @@ sun = np.array([swe.calc_ut(j, swe.SUN, F)[0][0] for j in d.jd])
 moon = np.array([swe.calc_ut(j, swe.MOON, F)[0][0] for j in d.jd])
 venus = np.array([swe.calc_ut(j, swe.VENUS, F)[0][0] for j in d.jd])
 ayan = np.array([swe.get_ayanamsa_ut(j) for j in d.jd])
-asc = (d.lagna_lon + ayan) % 360                      # тропический асцендент из сидерического
-# MC зависит только от звёздного времени и наклона эклиптики
+asc = (d.lagna_lon + ayan) % 360                      # tropical ascendant from the sidereal one
+# the MC depends only on sidereal time and the obliquity of the ecliptic
 armc = np.radians([(swe.sidtime(j) * 15 + lo) % 360 for j, lo in zip(d.jd, d.geo_lon)])
 eps = np.radians(23.4392911 - 0.0130042 * (d.jd - 2451545.0) / 36525)
 mc = np.degrees(np.arctan2(np.sin(armc), np.cos(armc) * np.cos(eps))) % 360
@@ -75,7 +75,7 @@ for name, etype, stat in (("W1 брак: Юпитер у Венеры или д�
     print(f"{name} | {people} | {events} | {obs[0]:.4f} | {null[:, 0].mean():.4f} | {obs[0] - null[:, 0].mean():+.4f} | "
           f"{null[:, 0].std():.4f} | {p:.4f}", flush=True)
 
-# ---------- 2. Дома карты рождения ----------
+# ---------- 2. Houses of the birth chart ----------
 rng = np.random.default_rng(SEED)
 tab = sectors.Table()
 keys, jd, la, lo, day, hold, cats = natal.load()
@@ -104,8 +104,8 @@ for name, planet, group in (("H1 спортсмены: Марс", "Марс", "V
     p = (1 + (null >= obs).sum()) / (1 + PERMUTATIONS)
     print(f"{name} | {len(m)} | {obs:.4f} | {null.mean():.4f} | {obs - null.mean():+.4f} | {null.std():.4f} | {p:.4f}", flush=True)
 
-# ---------- 3. Знак Солнца (описательно) ----------
-element = (np.floor(np.array([swe.calc_ut(x, swe.SUN, F)[0][0] for x in jd]) / 30).astype(int)) % 4   # 0 огонь, 1 земля, 2 воздух, 3 вода
+# ---------- 3. Sun sign (descriptive) ----------
+element = (np.floor(np.array([swe.calc_ut(x, swe.SUN, F)[0][0] for x in jd]) / 30).astype(int)) % 4   # 0 fire, 1 earth, 2 air, 3 water
 bins = day // (365.25 * 20)
 print("\n3. Стихия знака Солнца (описательно)\nгруппа | стихия | людей | наблюдаемая доля | у остальных людей тех же лет | разность | z")
 for name, group, el in (("спортсмены", "Vocation : Sports", 0), ("военные", "Vocation : Military", 0),

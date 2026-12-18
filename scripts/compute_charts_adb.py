@@ -1,12 +1,12 @@
-"""Карты для людей из Astro-Databank и связи с базой Гоклена.
+"""Charts for Astro-Databank people and links to the Gauquelin database.
 
-1. Столбец persons.merged_into: у записи Astro-Databank указывает на запись того же человека
-   из базы Гоклена (пары из data/interim/adb_ogdb.csv). Запись Гоклена остаётся основной:
-   к ней привязаны Wikidata и события из Википедии.
-2. Карты (Swiss Ephemeris, Лахири, истинные узлы) для публичных людей с временем и координатами.
-   Всемирное время берётся из поля jd_ut источника. Выход: таблица charts, time_basis = 'adb'.
+1. Column persons.merged_into: for an Astro-Databank record it points to the record of the same person
+   from the Gauquelin database (pairs from data/interim/adb_ogdb.csv). The Gauquelin record stays primary:
+   Wikidata and the Wikipedia events are attached to it.
+2. Charts (Swiss Ephemeris, Lahiri, true nodes) for public people with time and coordinates.
+   Universal time is taken from the source's jd_ut field. Output: table charts, time_basis = 'adb'.
 
-Запуск:  python scripts/compute_charts_adb.py data/raw/adb/unz/adb_export_261214_0930.xml
+Run:  python scripts/compute_charts_adb.py data/raw/adb/unz/adb_export_261214_0930.xml
 """
 import csv
 import os
@@ -51,7 +51,7 @@ def main():
                 asc = swe.houses_ex(jd, lat, lon, b"W", swe.FLG_SIDEREAL)[1][0]
                 y, m, d, h = swe.revjul(jd, swe.GREG_CAL)
                 sec = round(h * 3600)
-                if sec >= 86400:   # округление до полуночи
+                if sec >= 86400:   # rounding to midnight
                     sec = 86399
                 rows.append({"person_id": pid, "time_basis": "adb",
                              "birth_ut": f"{y:04d}-{m:02d}-{d:02d}T{sec // 3600:02d}:{sec % 3600 // 60:02d}:{sec % 60:02d}",

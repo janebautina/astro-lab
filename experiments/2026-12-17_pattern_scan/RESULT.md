@@ -1,50 +1,52 @@
-# Опыт 5. Поиск закономерностей: результат
+# Experiment 5. Search for patterns: result
 
-Расчёт выполнен 17.12.2026 по `PREREG.md` без отступлений. Код: `run.py`. Все 792 значения обучающей части: `train_all.json`.
+*English translation of the Russian original, `RESULT.ru.md`. The Russian text is the record written at the time.*
 
-## Вывод
+The calculation was carried out on 17.12.2026 according to `PREREG.md` without deviations. Code: `run.py`. All 792 values of the training part: `train_all.json`.
 
-Закономерностей, прошедших проверку, не найдено. Один признак повторился в ту же сторону на отложенной части, но порог не прошёл.
+## Conclusion
 
-## Обучающая часть (792 проверки, 2 000 перестановок)
+No patterns that passed the test were found. One feature recurred in the same direction on the holdout part but did not pass the threshold.
 
-| Показатель | Наблюдается | Ожидается без всякой связи |
+## Training part (792 tests, 2,000 permutations)
+
+| Measure | Observed | Expected with no association at all |
 |---|---|---|
-| Признаков с \|z\| > 2 | 47 | около 36 |
-| Признаков с \|z\| > 3 | 3 | около 2 |
-| Наибольшее \|z\| | 3,98 | около 3 |
+| Features with \|z\| > 2 | 47 | about 36 |
+| Features with \|z\| > 3 | 3 | about 2 |
+| Largest \|z\| | 3.98 | about 3 |
 
-Ожидаемые числа посчитаны для 792 независимых проверок по нормальному распределению; проверки внутри семейства зависимы, поэтому сравнение приблизительное.
+The expected numbers are calculated for 792 independent tests from the normal distribution; the tests within a family are dependent, so the comparison is approximate.
 
-Десять признаков с наибольшим |z|:
+The ten features with the largest |z|:
 
-| Событие | Признак | Событий | Наблюдаемая доля | При перестановках | z |
+| Event | Feature | Events | Observed proportion | Under permutations | z |
 |---|---|---|---|---|---|
-| Несчастье | Управитель AD стоит в 11-м доме | 731 | 0,1286 | 0,0854 | +3,98 |
-| Назначение | Юпитер транзитом в 1-м доме от лагны | 10356 | 0,0954 | 0,0848 | +3,55 |
-| Несчастье | Управитель AD стоит в 1-м доме | 731 | 0,0492 | 0,0805 | −3,02 |
-| Награда | Сатурн транзитом в 4-м доме от лагны | 3328 | 0,0676 | 0,0854 | −2,97 |
-| Награда | Сатурн транзитом в 5-м доме от лагны | 3328 | 0,0673 | 0,0851 | −2,96 |
-| Рождение ребёнка | Юпитер в 10-м доме от Луны | 1479 | 0,0622 | 0,0828 | −2,91 |
-| Брак | Сатурн в 3-м доме от лагны | 1118 | 0,0599 | 0,0837 | −2,88 |
-| Награда | Сатурн в 10-м доме от лагны | 3328 | 0,0986 | 0,0810 | +2,87 |
-| Брак | Раху в 8-м доме от лагны | 1118 | 0,1064 | 0,0833 | +2,75 |
-| Рождение ребёнка | Управитель AD стоит в 1-м доме | 1479 | 0,1075 | 0,0884 | +2,72 |
+| Misfortune | The AD lord is placed in the 11th house | 731 | 0.1286 | 0.0854 | +3.98 |
+| Appointment | Jupiter transiting the 1st house from the lagna | 10356 | 0.0954 | 0.0848 | +3.55 |
+| Misfortune | The AD lord is placed in the 1st house | 731 | 0.0492 | 0.0805 | −3.02 |
+| Award | Saturn transiting the 4th house from the lagna | 3328 | 0.0676 | 0.0854 | −2.97 |
+| Award | Saturn transiting the 5th house from the lagna | 3328 | 0.0673 | 0.0851 | −2.96 |
+| Birth of a child | Jupiter in the 10th house from the Moon | 1479 | 0.0622 | 0.0828 | −2.91 |
+| Marriage | Saturn in the 3rd house from the lagna | 1118 | 0.0599 | 0.0837 | −2.88 |
+| Award | Saturn in the 10th house from the lagna | 3328 | 0.0986 | 0.0810 | +2.87 |
+| Marriage | Rahu in the 8th house from the lagna | 1118 | 0.1064 | 0.0833 | +2.75 |
+| Birth of a child | The AD lord is placed in the 1st house | 1479 | 0.1075 | 0.0884 | +2.72 |
 
-## Отложенная часть (первые пять признаков, 5 000 перестановок, порог p < 0,01)
+## Holdout part (the first five features, 5,000 permutations, threshold p < 0.01)
 
-| Событие | Признак | z на обучающей | Событий | Наблюдаемая доля | При перестановках | p |
+| Event | Feature | z on the training part | Events | Observed proportion | Under permutations | p |
 |---|---|---|---|---|---|---|
-| Несчастье | Управитель AD стоит в 11-м доме | +3,98 | 312 | 0,0641 | 0,0749 | 0,7812 |
-| Назначение | Юпитер транзитом в 1-м доме от лагны | +3,55 | 4517 | 0,0928 | 0,0851 | 0,0440 |
-| Несчастье | Управитель AD стоит в 1-м доме | −3,02 | 312 | 0,0801 | 0,0821 | 0,5007 |
-| Награда | Сатурн транзитом в 4-м доме от лагны | −2,97 | 1457 | 0,0762 | 0,0852 | 0,1574 |
-| Награда | Сатурн транзитом в 5-м доме от лагны | −2,96 | 1457 | 0,0796 | 0,0853 | 0,2691 |
+| Misfortune | The AD lord is placed in the 11th house | +3.98 | 312 | 0.0641 | 0.0749 | 0.7812 |
+| Appointment | Jupiter transiting the 1st house from the lagna | +3.55 | 4517 | 0.0928 | 0.0851 | 0.0440 |
+| Misfortune | The AD lord is placed in the 1st house | −3.02 | 312 | 0.0801 | 0.0821 | 0.5007 |
+| Award | Saturn transiting the 4th house from the lagna | −2.97 | 1457 | 0.0762 | 0.0852 | 0.1574 |
+| Award | Saturn transiting the 5th house from the lagna | −2.96 | 1457 | 0.0796 | 0.0853 | 0.2691 |
 
-Порог не прошёл ни один признак.
+No feature passed the threshold.
 
-## Что заслуживает отдельной проверки
+## What deserves a separate test
 
-Признак «назначение при транзите Юпитера по знаку лагны» повторился в ту же сторону: 9,5 % событий против 8,5 % на обучающей части и 9,3 % против 8,5 % на отложенной. Значение p = 0,044 порог 0,01 не проходит, поэтому это не находка, а кандидат. Проверить его честно можно только на новых данных, которые в этом опыте не участвовали.
+The feature "appointment during the transit of Jupiter through the lagna sign" recurred in the same direction: 9.5% of events against 8.5% on the training part and 9.3% against 8.5% on the holdout part. The value p = 0.044 does not pass the threshold of 0.01, so this is not a finding but a candidate. It can be tested honestly only on new data that did not take part in this experiment.
 
-Самый сильный признак обучающей части (несчастья, z = 3,98) на отложенной части ушёл в противоположную сторону. Это пример того, как выглядит случайная «закономерность».
+The strongest feature of the training part (misfortunes, z = 3.98) went in the opposite direction on the holdout part. This is an example of what a chance "pattern" looks like.

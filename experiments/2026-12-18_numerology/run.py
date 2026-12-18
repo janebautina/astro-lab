@@ -1,4 +1,4 @@
-"""Опыт 17: нумерология. Определения и порядок: PREREG.md."""
+"""Experiment 17: numerology. Definitions and procedure: PREREG.md."""
 import datetime
 import os
 import sys
@@ -17,7 +17,7 @@ EPOCH = datetime.date(1970, 1, 1).toordinal()
 
 
 def root(n):
-    """Сведение к одной цифре 1..9."""
+    """Reduction to a single digit 1..9."""
     return 1 + (n - 1) % 9
 
 
@@ -32,11 +32,11 @@ def ymd(ordinal):
 keys, _, _, _, day, _, cats = natal.load()
 year, mon, dom = ymd(day)
 assert (year[0], mon[0], dom[0]) == datetime.date.fromordinal(int(day[0])).timetuple()[:3]
-dm = dom + mon                      # день плюс месяц рождения
+dm = dom + mon                      # day plus month of birth
 life_path = root(dm + year)
 print(f"людей: {len(keys)}; числа жизненного пути 1..9: {np.bincount(life_path, minlength=10)[1:].tolist()}")
 
-# ---------- 1. Личный год и события ----------
+# ---------- 1. Personal year and events ----------
 d = engine.Data("adb-all")
 by_key = {k: i for i, k in enumerate(keys)}
 idx = np.array([by_key.get(q, -1) for q in d.qids])
@@ -55,7 +55,7 @@ for name, etype, hit in (("N1 брак: личный год 2 или 6", "marria
     _, owner, age = d.events(etype)
     keep = have[owner]
     owner, age = owner[keep], age[keep]
-    delta = np.round(d.jd[owner] + age - 1721425.0).astype(np.int64) - b_ord[owner]   # дней от дня рождения до события
+    delta = np.round(d.jd[owner] + age - 1721425.0).astype(np.int64) - b_ord[owner]   # days from the birthday to the event
     people = np.unique(owner)
     pos = np.searchsorted(people, owner)
     mask = np.isin(np.arange(10), hit)
@@ -71,13 +71,13 @@ for name, etype, hit in (("N1 брак: личный год 2 или 6", "marria
     print(f"{name} | {len(people)} | {len(age)} | {obs:.4f} | {null.mean():.4f} | {obs - null.mean():+.4f} | "
           f"{null.std():.4f} | {p:.4f} | {shares}", flush=True)
 
-# ---------- 2. Число жизненного пути и род занятий ----------
+# ---------- 2. Life path number and occupation ----------
 print("\n2. Число жизненного пути и род занятий")
 print("проверка | людей | наблюдаемая доля | при перестановках | разность | ст. отклонение | p")
 
 
 def null_counts(members, permutations):
-    """Число людей группы с каждым числом жизненного пути при перестановке дня и месяца внутри группы."""
+    """Number of people in the group with each life path number when day and month are permuted within the group."""
     y, s = year[members], dm[members]
     out = np.zeros((permutations, 10))
     for r in range(permutations):
@@ -94,7 +94,7 @@ for name, group, number in (("P1 политики: 1", "Vocation : Politics", 1)
     p = (1 + (null >= obs).sum()) / (1 + PERMUTATIONS)
     print(f"{name} | {len(m)} | {obs:.4f} | {null.mean():.4f} | {obs - null.mean():+.4f} | {null.std():.4f} | {p:.4f}", flush=True)
 
-# ---------- 3. Свободный перебор ----------
+# ---------- 3. Free scan ----------
 zs = []
 for group, m in cats.items():
     if len(m) < 300:

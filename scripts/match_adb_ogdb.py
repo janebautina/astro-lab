@@ -1,10 +1,10 @@
-"""Поиск одних и тех же людей в Astro-Databank и базе Гоклена.
+"""Finding the same people in Astro-Databank and the Gauquelin database.
 
-Совпадение (без диакритики и регистра), при одной и той же дате рождения:
-  A. та же фамилия и то же первое имя;
-  B. та же фамилия и либо имена начинаются одинаково (3 буквы и больше), либо совпало местное время;
-  C. совпало местное время и в именах есть общее слово длиной от 4 букв.
-Берутся только взаимно однозначные пары. Выход: data/interim/adb_ogdb.csv
+A match (ignoring diacritics and case), given the same birth date:
+  A. same surname and same first given name;
+  B. same surname and either the given names start the same way (3 letters or more) or the local time matches;
+  C. the local time matches and the names share a word of 4 letters or more.
+Only one-to-one pairs are kept. Output: data/interim/adb_ogdb.csv
 """
 import collections
 import csv
@@ -26,7 +26,7 @@ def norm(text):
 
 
 def main():
-    ogdb = collections.defaultdict(list)   # (дата, фамилия, имя) -> записи
+    ogdb = collections.defaultdict(list)   # (date, surname, given name) -> records
     for r in csv.DictReader(open(os.path.join(ROOT, "data/raw/ogdb/ogdb-time.csv"), encoding="utf-8"), delimiter=";"):
         date = (r["DATE"] or r["DATE-UT"])[:10]
         fam, giv = norm(r["FNAME"]), norm(r["GNAME"])

@@ -1,4 +1,4 @@
-"""Анализ чувствительности: внесение искусственной связи известной величины. См. README.md."""
+"""Sensitivity analysis: injecting an artificial association of known size. See README.md."""
 import os
 import sys
 

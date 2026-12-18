@@ -1,37 +1,39 @@
-# Опыт 20. Положительный контроль, месяц рождения у спортсменов: результат
+# Experiment 20. Positive control, birth month of athletes: result
 
-Расчёт выполнен 18.12.2026 по `PREREG.md` без отступлений. Код: `run.py`. 10 000 перестановок.
+*English translation of the Russian original, `RESULT.ru.md`. The Russian text is the record written at the time.*
 
-## Вывод
+The calculation was carried out on 18.12.2026 according to `PREREG.md` without deviations. Code: `run.py`. 10,000 permutations.
 
-Положительный контроль в записанном виде не подтвердился. Обе проверки порог p < 0,025 не прошли.
+## Conclusion
 
-## Таблица
+The positive control in the form in which it was written down was not confirmed. Neither test passed the threshold p < 0.025.
 
-| Проверка | Людей | Наблюдаемая доля | При перестановках | Разность | Ст. отклонение | p |
+## Table
+
+| Test | People | Observed proportion | Under permutations | Difference | Std. deviation | p |
 |---|---|---|---|---|---|---|
-| C1. Футболисты с 1960 года, январь–март | 778 | 0,2416 | 0,2424 | −0,0008 | 0,0147 | 0,5338 |
-| C2. Хоккеисты с 1960 года, январь–март | 175 | 0,2971 | 0,2449 | +0,0522 | 0,0318 | 0,0609 |
-| Описательно: футболисты до 1960 года, январь–март | 790 | 0,2975 | 0,2541 | +0,0434 | 0,0154 | 0,0040 |
-| Описательно: бейсболисты с 1960 года, август–октябрь | 309 | 0,2783 | 0,2486 | +0,0297 | 0,0241 | 0,1224 |
-| Описательно: все спортсмены с 1960 года, январь–март | 4281 | 0,2551 | 0,2467 | +0,0083 | 0,0056 | 0,0658 |
+| C1. Footballers from 1960 onward, January–March | 778 | 0.2416 | 0.2424 | −0.0008 | 0.0147 | 0.5338 |
+| C2. Hockey players from 1960 onward, January–March | 175 | 0.2971 | 0.2449 | +0.0522 | 0.0318 | 0.0609 |
+| Descriptive: footballers before 1960, January–March | 790 | 0.2975 | 0.2541 | +0.0434 | 0.0154 | 0.0040 |
+| Descriptive: baseball players from 1960 onward, August–October | 309 | 0.2783 | 0.2486 | +0.0297 | 0.0241 | 0.1224 |
+| Descriptive: all athletes from 1960 onward, January–March | 4281 | 0.2551 | 0.2467 | +0.0083 | 0.0056 | 0.0658 |
 
-Доли по кварталам, рождённые с 1960 года:
+Proportions by quarter, born from 1960 onward:
 
-| Группа | Январь–март | Апрель–июнь | Июль–сентябрь | Октябрь–декабрь |
+| Group | January–March | April–June | July–September | October–December |
 |---|---|---|---|---|
-| Футболисты | 0,2416 | 0,2776 | 0,2751 | 0,2057 |
-| Люди вне спорта | 0,2447 | 0,2640 | 0,2490 | 0,2422 |
+| Footballers | 0.2416 | 0.2776 | 0.2751 | 0.2057 |
+| People outside sport | 0.2447 | 0.2640 | 0.2490 | 0.2422 |
 
-## Как это читать
+## How to read this
 
-- **Главная проверка не прошла.** У футболистов, рождённых с 1960 года, родившихся в январе–марте столько же, сколько у остальных.
-- **Хоккеисты, бейсболисты и все спортсмены** дали разность в ожидаемую сторону, но в пределах случайного. Групп мало: 175 и 309 человек.
-- **Футболисты до 1960 года** дали заметный перевес января–марта (p = 0,0040). Я этого не ожидал и записал как описательную строку, поэтому это не подтверждение.
-- **Последний квартал у футболистов.** Родившихся в октябре–декабре 0,2057 против 0,2422. Такая картина возможна при смеси стран с разными датами отсечения, но это объяснение придумано после результата.
+- **The main test did not pass.** Among footballers born from 1960 onward, the proportion born in January–March is the same as among the others.
+- **Hockey players, baseball players and all athletes** gave a difference in the expected direction, but within the range of chance. The groups are small: 175 and 309 people.
+- **Footballers before 1960** gave a noticeable excess of January–March (p = 0.0040). I did not expect this and had written it down as a descriptive row, so this is not a confirmation.
+- **The last quarter among footballers.** The proportion born in October–December is 0.2057 against 0.2422. Such a pattern is possible with a mixture of countries with different cutoff dates, but this explanation was thought up after the result.
 
-## Что это значит для остальных опытов
+## What this means for the other experiments
 
-Опыт не показал, что база находит известный эффект даты рождения в том виде, в каком я его записал. Причин может быть несколько: смесь стран с разными датами отсечения, малые группы, отбор знаменитостей в базу. Какая из них верна, по этим данным сказать нельзя.
+The experiment did not show that the database finds the known date-of-birth effect in the form in which I wrote it down. There may be several reasons: a mixture of countries with different cutoff dates, small groups, the selection of celebrities into the database. Which of them is correct cannot be said from these data.
 
-Проверкой способа расчёта остаётся опыт 13: на сериях Гоклена эффект найден, на независимых людях нет.
+Experiment 13 remains the check of the calculation method: the effect was found in Gauquelin's series, and not in independent people.

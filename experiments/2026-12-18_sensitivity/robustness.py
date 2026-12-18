@@ -1,4 +1,4 @@
-"""Проверки устойчивости, добавленные после замечаний рецензента. См. README.md."""
+"""Robustness checks added after the reviewer's comments. See README.md."""
 import csv
 import datetime
 import os
@@ -21,7 +21,7 @@ from sectors import natal  # noqa: E402
 rng = np.random.default_rng(20261218)
 keys, jd, lat, lon, day, hold, cats = natal.load()
 
-# ---------- 1. Эффект Гоклена в данных Astro-Databank ----------
+# ---------- 1. The Gauquelin effect in Astro-Databank data ----------
 tab = sectors.Table()
 pairs = {"adb:" + r["ADB_ID"] for r in csv.DictReader(open(os.path.join(ROOT, "data/interim/adb_ogdb.csv"), encoding="utf-8"), delimiter=";")}
 linked = np.array([("gauquelin" in c.lower()) or (k in pairs) for k, c in zip(keys, natal.COLLECTOR)])
@@ -43,7 +43,7 @@ for name, mask in (("связаны с Гокленом", linked), ("незав�
     p = (1 + (null >= obs).sum()) / (1 + len(null))
     print(f"{name} | {len(m)} | {obs:.4f} | {null.mean():.4f} | {obs - null.mean():+.4f} | {null.std():.4f} | {p:.4f}", flush=True)
 
-# ---------- 2. Калибровка перебора нумерологии ----------
+# ---------- 2. Calibration of the numerology scan ----------
 dates = [datetime.date.fromordinal(int(x)) for x in day]
 year = np.array([x.year for x in dates])
 dm = np.array([x.day + x.month for x in dates])
@@ -75,7 +75,7 @@ for _ in range(20):
 print(f"20 искусственных наборов без связи: |z|>2 от {min(counts2)} до {max(counts2)}, в среднем {np.mean(counts2):.1f}; "
       f"|z|>3 от {min(counts3)} до {max(counts3)}, в среднем {np.mean(counts3):.1f}; разброс z в среднем {np.mean(sds):.3f}", flush=True)
 
-# ---------- 3. Перестановка внутри слоёв пол x 20 лет ----------
+# ---------- 3. Permutation within strata sex x 20 years ----------
 d = engine.Data("adb-all")
 by = bazi.lichun_year(d.jd)
 stratum = np.where(d.sex == "M", 0, np.where(d.sex == "F", 1, 2)) * 1000 + by // 20

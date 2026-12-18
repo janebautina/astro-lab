@@ -1,15 +1,15 @@
-"""Извлечение датированных событий жизни из текстов Википедии с помощью Claude.
+"""Extraction of dated life events from Wikipedia texts with Claude.
 
-В модель уходят только абзацы статьи, где есть полная дата (число, месяц, год).
-Запросы идут пакетом (Message Batches API): вдвое дешевле, результат в течение суток.
+Only the paragraphs of an article that contain a full date (day, month, year) are sent to the model.
+Requests go as a batch (Message Batches API): half the price, results within a day.
 
-Команды:
-  python scripts/extract_events.py count  [N]   точный подсчёт входных токенов на N статьях (бесплатно)
-  python scripts/extract_events.py submit [N]   отправить пакет: N статей пробы или все, если N не указано
-  python scripts/extract_events.py collect ID   дождаться пакета ID, сохранить события и посчитать цену
+Commands:
+  python scripts/extract_events.py count  [N]   exact count of input tokens on N articles (free)
+  python scripts/extract_events.py submit [N]   submit a batch: N trial articles, or all if N is not given
+  python scripts/extract_events.py collect ID   wait for batch ID, save the events and compute the cost
 
-Результат: data/interim/extracted/<ID>.jsonl, по строке на статью.
-Доступ: вход через `ant auth login` или переменная ANTHROPIC_API_KEY.
+Result: data/interim/extracted/<ID>.jsonl, one line per article.
+Access: sign in with `ant auth login` or set the ANTHROPIC_API_KEY variable.
 """
 import glob
 import hashlib
@@ -27,7 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIKI_DIR = os.path.join(ROOT, "data/raw/wikipedia")
 OUT_DIR = os.path.join(ROOT, "data/interim/extracted")
 MODEL = "claude-opus-5-5"
-PRICE_IN, PRICE_OUT = 4.00, 20.00  # $ за 1 млн токенов, справочник от 03.11.2026
+PRICE_IN, PRICE_OUT = 4.00, 20.00  # $ per 1M tokens, price list as of 03.11.2026
 BATCH_DISCOUNT = 0.5
 MAX_TOKENS = 16000
 
@@ -90,7 +90,7 @@ SCHEMA = {
 
 def dated_paragraphs(text):
     text = re.sub(r"(?s)<ref[^>]*?/>|<ref.*?</ref>", "", text)
-    # служебные строки и библиография: таблицы, шаблоны, категории, списки источников
+    # service lines and bibliography: tables, templates, categories, source lists
     skip = ("|", "{{", "}}", "[[Cat", "[[Kat", "* {{", "*{{", "# {{")
     return [p for p in re.split(r"\n+", text) if FULL_DATE.search(p) and not p.lstrip().startswith(skip)]
 
@@ -106,8 +106,8 @@ def names():
 
 
 def build(limit=None):
-    """Запросы по людям: все статьи одного человека идут одним запросом.
-    Проба: первые `limit` человек по хэшу идентификатора."""
+    """Requests per person: all articles of one person go in a single request.
+    Trial: the first `limit` people by hash of the identifier."""
     name_of = names()
     by_person = {}
     for f in sorted(glob.glob(os.path.join(WIKI_DIR, "*.txt"))):
@@ -169,7 +169,7 @@ def cmd_collect(client, batch_id):
             u = msg.usage
             t_in += u.input_tokens + (u.cache_creation_input_tokens or 0) + (u.cache_read_input_tokens or 0)
             t_out += u.output_tokens
-            if msg.stop_reason != "end_turn":  # отказ или обрыв по длине: ответ неполный, в данные не берём
+            if msg.stop_reason != "end_turn":  # refusal or cut off by length: the answer is incomplete, not used as data
                 problems[msg.stop_reason] = problems.get(msg.stop_reason, 0) + 1
                 continue
             text = next((b.text for b in msg.content if b.type == "text"), "")
@@ -183,7 +183,7 @@ def cmd_collect(client, batch_id):
     c = batch.request_counts
     print(f"успешно {c.succeeded}, ошибок {c.errored}, истекло {c.expired}, отменено {c.canceled}")
     print(f"событий {events}; входных токенов {t_in}; выходных токенов {t_out}")
-    # Верхняя оценка: чтение из кэша дешевле, здесь оно посчитано по полной цене входа.
+    # Upper bound: cache reads are cheaper, here they are counted at the full input price.
     print(f"цена пакета не больше ${cost(t_in, t_out):.2f}")
     if problems:
         print("не вошли в результат:", problems)

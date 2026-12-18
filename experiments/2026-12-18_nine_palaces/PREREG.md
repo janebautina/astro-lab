@@ -1,52 +1,54 @@
-# Опыт 18. Метод девяти дворцов: годы удачи и неудачи
+# Experiment 18. The Nine Palaces method: years of good and bad fortune
 
-Записано 18.12.2026, до расчёта. Вопрос задан владельцем проекта. До этого момента проверялись только формулы.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Какой метод проверяется
+Written on 18.12.2026, before the calculation. The question was asked by the project owner. Up to this point only the formulas had been checked.
 
-Под «девятью дворцами» здесь понимается счёт по квадрату Ло-шу, известный как «девять звёзд» (цзю-гун, в японской традиции — кю-сэй кигаку). У каждого человека есть звезда года рождения (от 1 до 9). Каждый год звёзды переходят по девяти дворцам, и дворец, в котором оказалась звезда человека, определяет характер года.
+## Which method is tested
 
-Если владелец имел в виду другой метод (ци-мэнь дунь-цзя или цзы-вэй доу-шу), это будет отдельный опыт.
+By "Nine Palaces" is meant here the count based on the Lo Shu square, known as the "nine stars" (jiu gong; in the Japanese tradition, kyusei kigaku, Nine Star Ki). Each person has a star of the year of birth (from 1 to 9). Each year the stars move through the nine palaces, and the palace in which the person's star is found determines the character of the year.
 
-## Определения
+If the owner meant a different method (qi men dun jia or zi wei dou shu), that will be a separate experiment.
 
-- Год начинается в личунь (долгота Солнца 315°).
-- Звезда года: 2000 год — 9, 2024 год — 3, каждый следующий год на единицу меньше. Пол не учитывается (японский счёт).
-- В год со звездой C в центре дворец с числом Ло-шу p занимает звезда (C + p − 5) mod 9. Отсюда дворец звезды человека.
-- Следствие: в год рождения звезда человека стоит в центре (дворец 5) и каждый год переходит в следующий дворец. Поэтому дворец зависит только от числа лет между годом рождения и годом события, считая годы от личунь.
+## Definitions
 
-## Значения дворцов по традиции
+- The year begins at lichun (solar longitude 315°).
+- Star of the year: the year 2000 is 9, the year 2024 is 3, each following year is one less. Sex is not taken into account (the Japanese count).
+- In a year with star C in the centre, the palace with Lo Shu number p is occupied by the star (C + p − 5) mod 9. From this follows the palace of the person's star.
+- Consequence: in the year of birth the person's star stands in the centre (palace 5) and each year moves to the next palace. Therefore the palace depends only on the number of years between the year of birth and the year of the event, counting years from lichun.
 
-| Дворец | Сторона | Значение |
+## Meanings of the palaces according to the tradition
+
+| Palace | Direction | Meaning |
 |---|---|---|
-| 1 | север, вода | низшая точка, болезни, трудности |
-| 5 | центр | неустойчивость, опасный год |
-| 3 | восток | начало, новые дела |
-| 4 | юго-восток | брак, доверие, завершение договорённостей |
-| 6 | северо-запад | власть, положение |
-| 7 | запад | радость, любовь, деньги |
-| 9 | юг | слава, признание |
+| 1 | north, water | lowest point, illnesses, difficulties |
+| 5 | centre | instability, a dangerous year |
+| 3 | east | beginning, new undertakings |
+| 4 | south-east | marriage, trust, completion of agreements |
+| 6 | north-west | power, position |
+| 7 | west | joy, love, money |
+| 9 | south | fame, recognition |
 
-## Проверки
+## Tests
 
-| Код | Событие | Попадание (дворец) |
+| Code | Event | Hit (palace) |
 |---|---|---|
-| K1 | Брак | 4 или 7 |
-| K2 | Собственная смерть | 1 или 5 |
-| K3 | Тяжёлые события при жизни | 1 или 5 |
-| K4 | Новая работа, рост положения | 3 или 6 |
-| K5 | Премия | 9 |
+| K1 | Marriage | 4 or 7 |
+| K2 | Own death | 1 or 5 |
+| K3 | Severe events during life | 1 or 5 |
+| K4 | New job, rise in position | 3 or 6 |
+| K5 | Prize | 9 |
 
-Пять проверок, порог с поправкой Бонферрони p < 0,01, p одностороннее.
+Five tests, Bonferroni-corrected threshold p < 0.01, p one-sided.
 
-## Данные и контроль
+## Data and control
 
-Astro-Databank, люди и события опыта 14 (52 928 человек).
+Astro-Databank, the people and events of experiment 14 (52,928 people).
 
-Контроль: набор возрастов событий человека переносится на другого человека, 10 000 перестановок, зерно 20261218.
+Control: a person's set of event ages is transferred to another person, 10,000 permutations, seed 20261218.
 
-**Важная оговорка о том, что этот контроль проверяет.** Дворец почти целиком определяется возрастом. При переносе возраст сохраняется, меняется только то, по какую сторону от личунь лежат рождение и событие. Поэтому опыт отвечает на вопрос: имеет ли значение счёт лет именно по методу девяти дворцов сверх обычного возраста. Утверждение «все люди в 26 и 35 лет женятся чаще, чем в 25 и 27» этим опытом не отделяется от обычного распределения возраста брака.
+**An important caveat about what this control tests.** The palace is determined almost entirely by age. In the transfer the age is preserved; the only thing that changes is on which side of lichun the birth and the event lie. Therefore the experiment answers the question: does the count of years specifically by the Nine Palaces method matter beyond ordinary age. The claim "all people marry more often at 26 and 35 than at 25 and 27" is not separated by this experiment from the ordinary distribution of age at marriage.
 
-## Описательно
+## Descriptive
 
-Доли событий по всем девяти дворцам и ожидаемые доли при перестановках.
+The proportions of events over all nine palaces and the expected proportions under permutations.

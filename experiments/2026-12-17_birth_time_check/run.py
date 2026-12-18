@@ -1,4 +1,4 @@
-"""Опыт 7: точность времени рождения. Определения: PREREG.md в этой папке."""
+"""Experiment 7: accuracy of the birth time. Definitions: PREREG.md in this folder."""
 import collections
 import csv
 import json
@@ -20,14 +20,14 @@ NAMES = ["знак лагны", "лагна D10", "лагна D7", "знак Л�
 
 
 def features(jd, lat, lon):
-    """Знак лагны, лагна D10, лагна D7, знак Луны, долгота Луны."""
+    """Lagna sign, D10 lagna, D7 lagna, Moon sign, Moon longitude."""
     asc = swe.houses_ex(jd, lat, lon, b"W", swe.FLG_SIDEREAL)[1][0]
     moon = swe.calc_ut(jd, swe.MOON, FLAGS)[0][0]
     return int(asc // 30), varga_sign(asc, 10, 8), varga_sign(asc, 7, 6), int(moon // 30), moon
 
 
 def dasha_lords(moon, jd_birth, jd_events):
-    """Управители махадаши и антардаши на даты событий."""
+    """Mahadasha and antardasha rulers on the event dates."""
     first = int(moon // NAK) % 9
     t = jd_birth - DASHA[first][1] * 365.25 * ((moon % NAK) / NAK)
     ends, lords = [], []
@@ -59,7 +59,7 @@ def main():
             people.append((ogid, *geo[ogid], np.array(ev.get(qid, []))))
     print(f"людей: {len(people)}")
 
-    # A. минуты
+    # A. minutes
     kinds = collections.defaultdict(collections.Counter)
     half = {}
     for ogid, *_ in people:
@@ -81,7 +81,7 @@ def main():
         if n:
             print(f"{g} | {n} | " + " | ".join(f"{kinds[g][k] / n:.4f}" for k in order))
 
-    # B и C
+    # B and C
     rng = np.random.default_rng(20261217)
     changed = {s: np.zeros(6) for s in SHIFTS}
     model = np.zeros(6)

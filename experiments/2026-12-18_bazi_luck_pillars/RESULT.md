@@ -1,32 +1,34 @@
-# Опыт 16. Ба-цзы, столпы удачи и события: результат
+# Experiment 16. Four Pillars (BaZi), luck pillars and events: result
 
-Расчёт выполнен 18.12.2026 по `PREREG.md` без отступлений. Код: `run.py`, `astro/bazi.py`. Людей с указанным полом: 52 808; 10 000 перестановок внутри пола.
+*English translation of the Russian original, `RESULT.ru.md`. The Russian text is the record written at the time.*
 
-## Вывод
+The calculation was carried out on 18.12.2026 according to `PREREG.md` without deviations. Code: `run.py`, `astro/bazi.py`. People with a stated sex: 52,808; 10,000 permutations within sex.
 
-Ни одна из шести проверок порог p < 0,0083 не прошла. Наименьшее p равно 0,1124.
+## Conclusion
 
-## Таблица
+None of the six tests passed the threshold p < 0.0083. The smallest p is 0.1124.
 
-| Проверка | Людей | Событий | Наблюдаемая доля | При перестановках | Разность | Ст. отклонение | p |
+## Table
+
+| Test | People | Events | Observed proportion | Under permutations | Difference | Std. deviation | p |
 |---|---|---|---|---|---|---|---|
-| L1. Брак: звезда супруга в столпе удачи | 3729 | 4336 | 0,3510 | 0,3572 | −0,0062 | 0,0058 | 0,8645 |
-| L2. Брак: слияние с ветвью дня | 3729 | 4336 | 0,0833 | 0,0856 | −0,0024 | 0,0036 | 0,7506 |
-| L3. Брак: противостояние ветви дня | 3729 | 4336 | 0,0754 | 0,0809 | −0,0055 | 0,0035 | 0,9456 |
-| L4. Тяжёлые события: противостояние ветви дня | 3990 | 6070 | 0,0824 | 0,0828 | −0,0004 | 0,0048 | 0,5249 |
-| L5. Смерть: противостояние ветви дня | 23551 | 23551 | 0,0847 | 0,0834 | +0,0013 | 0,0017 | 0,2308 |
-| L6. Беды и смерть: небо подавляет, земля противостоит | 25496 | 29567 | 0,0175 | 0,0164 | +0,0010 | 0,0008 | 0,1124 |
+| L1. Marriage: spouse star in the luck pillar | 3729 | 4336 | 0.3510 | 0.3572 | −0.0062 | 0.0058 | 0.8645 |
+| L2. Marriage: combination with the day branch | 3729 | 4336 | 0.0833 | 0.0856 | −0.0024 | 0.0036 | 0.7506 |
+| L3. Marriage: clash with the day branch | 3729 | 4336 | 0.0754 | 0.0809 | −0.0055 | 0.0035 | 0.9456 |
+| L4. Severe events: clash with the day branch | 3990 | 6070 | 0.0824 | 0.0828 | −0.0004 | 0.0048 | 0.5249 |
+| L5. Death: clash with the day branch | 23551 | 23551 | 0.0847 | 0.0834 | +0.0013 | 0.0017 | 0.2308 |
+| L6. Misfortunes and death: Heaven suppresses, Earth clashes | 25496 | 29567 | 0.0175 | 0.0164 | +0.0010 | 0.0008 | 0.1124 |
 
-Средний возраст начала первого столпа удачи 5,08 года; вперёд идут столпы у 26 660 человек из 52 808.
+The mean age at the start of the first luck pillar is 5.08 years; the pillars go forward for 26,660 people out of 52,808.
 
-## Как это читать
+## How to read this
 
-- **Брак.** Все три разности отрицательные: в десятилетия звезды супруга и слияния с дворцом супруга браков не больше ожидаемого.
-- **Смерть и беды.** В десятилетие противостояния ветви дня смертей 0,0847 при ожидаемой 0,0834; стандартное отклонение 0,0017.
-- **«Небо подавляет, земля противостоит»** дало наибольшее отклонение в сторону традиции (0,0175 против 0,0164, p = 0,1124). Порог не пройден.
+- **Marriage.** All three differences are negative: in the decades of the spouse star and of the combination with the spouse palace there are no more marriages than expected.
+- **Death and misfortunes.** In the decade of the clash with the day branch the proportion of deaths is 0.0847 against an expected 0.0834; the standard deviation is 0.0017.
+- **"Heaven suppresses, Earth clashes"** gave the largest deviation in the direction of the tradition (0.0175 against 0.0164, p = 0.1124). The threshold was not passed.
 
-## Ограничения
+## Limitations
 
-- Взяты простые определения без силы хозяина дня, полезной стихии и скрытых стволов.
-- Начало столпов удачи считалось по правилу «три дня за год»; другие школы считают иначе.
-- Выборка в основном европейцы и американцы.
+- Simple definitions were taken, without the strength of the Day Master, the useful element and the hidden stems.
+- The start of the luck pillars was counted by the rule "three days for a year"; other schools count differently.
+- The sample consists mainly of Europeans and Americans.

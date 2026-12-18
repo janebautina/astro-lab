@@ -1,4 +1,4 @@
-"""Опыт 11: сбор независимой выборки браков. Определения: PREREG.md в этой папке."""
+"""Experiment 11: building an independent sample of marriages. Definitions: PREREG.md in this folder."""
 import collections
 import csv
 import datetime
@@ -16,19 +16,19 @@ from engine import ROOT, GRAHAS, _FLAGS, _adb_coord  # noqa: E402
 
 
 def build():
-    # Люди базы Гоклена, чьи браки уже входили в расчёт правила M1-MD (обучающая часть опыта 3)
+    # People of the Gauquelin database whose marriages were already used for rule M1-MD (training part of experiment 3)
     train = engine.Data("train")
     people, _, _ = train.events("marriage")
     used = {train.ogid_qid[i][0] for i in people}
 
-    # Браки из Wikidata и Википедии для всех людей Гоклена с однозначной связью
-    dates = collections.defaultdict(set)   # ogid -> даты
+    # Marriages from Wikidata and Wikipedia for all Gauquelin people with an unambiguous link
+    dates = collections.defaultdict(set)   # ogid -> dates
     for part in ("train", "holdout", "new"):
         d = train if part == "train" else engine.Data(part)
         for ogid, qid in d.ogid_qid:
             dates[ogid] |= d._events.get(("marriage", qid), set())
 
-    # Карты Гоклена
+    # Gauquelin charts
     charts = {}
     for name in ("charts.jsonl", "charts_new.jsonl"):
         for line in open(os.path.join(ROOT, "data/interim", name), encoding="utf-8"):
@@ -36,7 +36,7 @@ def build():
             charts.setdefault(c["ogid"], {"jd_ut": c["jd_ut"], "lagna": {"lon": c["lagna"]["lon"]},
                                           "grahas": {g: {"lon": c["grahas"][g]["lon"]} for g in GRAHAS}})
 
-    # Общие с Astro-Databank люди: браки из Astro-Databank и карта по его времени при оценке AA или A
+    # People shared with Astro-Databank: marriages from Astro-Databank and the chart by its time when rated AA or A
     pair = {r["ADB_ID"]: r["OGID"] for r in csv.DictReader(
         open(os.path.join(ROOT, "data/interim/adb_ogdb.csv"), encoding="utf-8"), delimiter=";")}
     adb_chart = 0
@@ -71,7 +71,7 @@ def build():
     for ogid, dd in dates.items():
         if ogid in used or ogid not in charts or not dd:
             continue
-        kept = []   # даты одного брака из разных источников (ближе 60 суток) считаем один раз
+        kept = []   # dates of one marriage from different sources (closer than 60 days) are counted once
         for x in sorted(dd):
             if not kept or (datetime.date.fromisoformat(x) - datetime.date.fromisoformat(kept[-1])).days > 60:
                 kept.append(x)

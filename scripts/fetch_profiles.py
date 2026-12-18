@@ -1,9 +1,9 @@
-"""Сбор сведений о людях, найденных в OGDB: карточка из Wikidata и тексты статей Википедии.
+"""Collecting information about people found in OGDB: the Wikidata card and Wikipedia article texts.
 
-Вход:  data/interim/ogdb_wikidata.csv (только однозначные совпадения)
-Выход: data/interim/persons.jsonl          карточка: имена, пол, гражданство, занятия, ссылки на статьи
-       data/raw/wikipedia/<QID>.<lang>.txt  текст статьи в вики-разметке (CC BY-SA, в git не кладётся)
-Скрипт можно прерывать и запускать снова: готовое пропускается.
+Input:  data/interim/ogdb_wikidata.csv (unambiguous matches only)
+Output: data/interim/persons.jsonl          card: names, sex, citizenship, occupations, article links
+        data/raw/wikipedia/<QID>.<lang>.txt  article text in wiki markup (CC BY-SA, not committed to git)
+The script can be interrupted and restarted: finished items are skipped.
 """
 import csv
 import json
@@ -21,7 +21,7 @@ WIKI_DIR = os.path.join(ROOT, "data/raw/wikipedia")
 UA = "astro-research-script/0.1"
 LANGS = ["en", "fr", "de", "it", "nl", "ru", "es"]
 CLAIMS = {"P21": "sex", "P27": "citizenship", "P106": "occupation", "P19": "birth_place", "P20": "death_place"}
-MAX_ARTICLES = 2  # самая длинная по ожиданию: язык страны, затем английская
+MAX_ARTICLES = 2  # the one expected to be longest: the language of the country, then English
 
 
 def get(url, params):
@@ -31,7 +31,7 @@ def get(url, params):
             with urllib.request.urlopen(req, timeout=90) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            # 429 = слишком частые запросы: ждём столько, сколько просит сервер
+            # 429 = too many requests: wait as long as the server asks
             wait = int(e.headers.get("Retry-After") or 30) + 5 if e.code == 429 else 20 * (attempt + 1)
             print("http", e.code, "wait", wait, file=sys.stderr, flush=True)
             time.sleep(wait)
@@ -74,7 +74,7 @@ def fetch_cards(qids):
 
 
 def fetch_articles(country_by_qid):
-    """Тексты статей в вики-разметке, по 50 статей за запрос, чтобы не перегружать Википедию."""
+    """Article texts in wiki markup, 50 articles per request, so as not to overload Wikipedia."""
     os.makedirs(WIKI_DIR, exist_ok=True)
     native = {"FR": "fr", "BE": "fr", "IT": "it", "DE": "de", "NL": "nl", "US": "en", "GB": "en",
               "CH": "de", "AT": "de", "ES": "es", "RU": "ru", "DZ": "fr"}
@@ -98,7 +98,7 @@ def fetch_articles(country_by_qid):
                 print("failed", lang, i, file=sys.stderr, flush=True)
                 continue
             q = data.get("query", {})
-            back = {}  # итоговое название -> запрошенное
+            back = {}  # final title -> requested title
             for step in ("normalized", "redirects"):
                 for m in q.get(step, []):
                     back[m["to"]] = back.pop(m["from"], m["from"])

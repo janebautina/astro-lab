@@ -1,12 +1,12 @@
-"""Сопоставление записей Open Gauquelin Database с Wikidata по дате рождения и имени.
+"""Matching Open Gauquelin Database records to Wikidata by birth date and name.
 
-Вход:  data/raw/ogdb/ogdb-time.csv
-Выход: data/interim/ogdb_wikidata.csv  (OGID; QID; label; число кандидатов)
-Кэш ответов Wikidata: data/interim/wd_by_date.jsonl (скрипт можно прерывать и запускать снова).
+Input:  data/raw/ogdb/ogdb-time.csv
+Output: data/interim/ogdb_wikidata.csv  (OGID; QID; label; number of candidates)
+Cache of Wikidata responses: data/interim/wd_by_date.jsonl (the script can be interrupted and restarted).
 
-Совпадением считается запись Wikidata с той же датой рождения, в названии которой
-есть фамилия и первое имя из OGDB (без учёта регистра и диакритики).
-Записи с несколькими кандидатами помечаются и в опыты без ручной проверки не идут.
+A match is a Wikidata record with the same birth date whose label contains
+the surname and the first given name from OGDB (ignoring case and diacritics).
+Records with several candidates are flagged and do not enter experiments without a manual check.
 """
 import csv
 import json
@@ -35,7 +35,7 @@ def norm(s):
 
 
 def birth_date(r):
-    """Дата рождения: по документу (DATE), а если её нет, то по всемирному времени (DATE-UT)."""
+    """Birth date: from the document (DATE), and if it is missing, from universal time (DATE-UT)."""
     for col in ("DATE", "DATE-UT"):
         if re.match(r"\d{4}-\d\d-\d\d", r[col]):
             return r[col][:10]
@@ -54,7 +54,7 @@ def sparql(dates):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 return json.load(r)["results"]["bindings"]
-        except Exception as e:  # сеть или ограничение частоты: ждём и повторяем
+        except Exception as e:  # network error or rate limit: wait and retry
             print("retry", attempt, type(e).__name__, file=sys.stderr, flush=True)
             time.sleep(15 * (attempt + 1))
     return None

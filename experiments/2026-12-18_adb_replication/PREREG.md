@@ -1,52 +1,54 @@
-# Опыт 8. Повтор правил о смерти и браке на людях Astro-Databank
+# Experiment 8. Repeat of the rules on death and marriage on the people of Astro-Databank
 
-Записано 18.12.2026, до расчёта. До этого момента на новой выборке считалось только число людей и событий.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Зачем
+Written on 18.12.2026, before the calculation. Up to this point only the number of people and events had been counted on the new sample.
 
-Правила о мараках (опыт 1) и о времени брака (опыт 3) на базе Гоклена не подтвердились. Там время рождения округлено до часа у 0,68 записей (опыт 7). Здесь те же правила проверяются на независимой выборке с более точным временем и в несколько раз большим числом событий.
+## Why
 
-## Данные
+The rules on marakas (experiment 1) and on the timing of marriage (experiment 3) were not confirmed on the Gauquelin database. There the birth time is rounded to the hour in 0.68 of the records (experiment 7). Here the same rules are tested on an independent sample with more accurate time and several times as many events.
 
-Выгрузка Astro-Databank от 14.12.2026 (лицензия SADBY1). Берутся записи: публичный человек; оценка Роддена AA или A; есть время рождения, всемирное время источника и координаты; широта до 66°; рождение между 1600 и 2026 годами; человек не найден в базе Гоклена (нет в `data/interim/adb_ogdb.csv`), то есть в опытах 1–7 не участвовал.
+## Data
 
-Деление: 30 % в отложенную часть по хэшу ключа записи, как в базе данных.
+Astro-Databank export of 14.12.2026 (licence SADBY1). The records taken are: a public person; Rodden rating AA or A; birth time, the source's Universal Time and coordinates are present; latitude up to 66°; birth between the years 1600 and 2026; the person is not found in the Gauquelin database (absent from `data/interim/adb_ogdb.csv`), that is, did not take part in experiments 1–7.
 
-События с точностью до дня, по григорианскому календарю, после рождения:
+Split: 30% to the holdout part by a hash of the record key, as in the database.
 
-| Событие | Коды источника | Обучающая часть | Отложенная часть |
+Events with day precision, in the Gregorian calendar, after birth:
+
+| Event | Source codes | Training part | Holdout part |
 |---|---|---|---|
-| Смерть (только при единственной дате) | «Death, …», «Death by …», «Other Death» | 16 590 человек | 7 030 человек |
-| Вступление в брак | «Relationship : Marriage» | 2 609 человек, 3 056 событий | 1 120 человек, 1 280 событий |
+| Death (only where there is a single date) | "Death, …", "Death by …", "Other Death" | 16,590 people | 7,030 people |
+| Entering into marriage | "Relationship : Marriage" | 2,609 people, 3,056 events | 1,120 people, 1,280 events |
 
-## Правила
+## Rules
 
-Определения домов, управителей, периодов вимшоттари, аспектов и двойного транзита те же, что в опытах 1–4.
+The definitions of houses, lords, Vimshottari periods, aspects and the double transit are the same as in experiments 1–4.
 
-| Код | Событие | Попадание |
+| Code | Event | Hit |
 |---|---|---|
-| D-AD | Смерть | Управитель антардаши — марака (управитель 2-го или 7-го дома либо граха во 2-м или 7-м доме) |
-| D-MD | Смерть | Управитель махадаши — марака |
-| D-BOTH | Смерть | Оба управителя — мараки |
-| M1-MD | Брак | Управитель махадаши управляет 7-м домом или стоит в нём |
-| M1-AD | Брак | Управитель антардаши управляет 7-м домом или стоит в нём |
-| M2 | Брак | Двойной транзит Юпитера и Сатурна на 7-й дом |
-| M3 | Брак | Юпитер транзитом в знаке управителя 7-го дома или в тригоне к нему |
+| D-AD | Death | The antardasha lord is a maraka (lord of the 2nd or 7th house, or a graha in the 2nd or 7th house) |
+| D-MD | Death | The mahadasha lord is a maraka |
+| D-BOTH | Death | Both lords are marakas |
+| M1-MD | Marriage | The mahadasha lord rules the 7th house or is placed in it |
+| M1-AD | Marriage | The antardasha lord rules the 7th house or is placed in it |
+| M2 | Marriage | Double transit of Jupiter and Saturn on the 7th house |
+| M3 | Marriage | Jupiter transiting the sign of the lord of the 7th house or in trine to it |
 
-## Контроль и порядок
+## Control and procedure
 
-1. Перестановочный тест, 5 000 перестановок, зерно 20261218: набор возрастов событий человека переносится на карту другого человека. Значение p одностороннее.
-2. На обучающей части считаются все 7 вариантов.
-3. В каждой из двух сфер вариант с наименьшим p идёт на отложенную часть. Две проверки, порог с поправкой Бонферрони: p < 0,025.
-4. Правило считается подтверждённым, только если прошло порог на отложенной части. Проверка на отложенной части делается один раз.
+1. Permutation test, 5,000 permutations, seed 20261218: a person's set of event ages is transferred to the chart of another person. The p-value is one-sided.
+2. On the training part all 7 variants are calculated.
+3. In each of the two domains the variant with the smallest p goes to the holdout part. Two tests, threshold with the Bonferroni correction: p < 0.025.
+4. A rule is considered confirmed only if it passed the threshold on the holdout part. The test on the holdout part is done once.
 
-## Ограничения
+## Limitations
 
-- Время рождения и здесь округлено до часа у 0,36 записей.
-- Даты событий в источнике внесены редакторами вручную; ошибки возможны.
-- Выборка: известные люди, в основном Европа и США, XIX–XX века.
-- Отрицательный результат записывается так же, как положительный.
+- Here too the birth time is rounded to the hour in 0.36 of the records.
+- The event dates in the source were entered by editors manually; errors are possible.
+- Sample: famous people, mainly Europe and the USA, 19th–20th centuries.
+- A negative result is recorded in the same way as a positive one.
 
-## Поправка (18.12.2026, до получения какого-либо результата)
+## Amendment (18.12.2026, before any result was obtained)
 
-Первый запуск остановился с ошибкой до вывода чисел: у части людей дата события даёт возраст больше 110 лет, и при переносе на чужую карту дата выходит за пределы таблицы транзитов. Это ошибки дат в источнике. Добавлено правило: события в возрасте больше 110 лет не берутся. Числа людей и событий после этого пересчитаны и приведены в `RESULT.md`.
+The first run stopped with an error before any numbers were output: for some people the event date gives an age of more than 110 years, and when transferred to someone else's chart the date falls outside the range of the transit table. These are date errors in the source. A rule was added: events at an age of more than 110 years are not used. The numbers of people and events were recalculated after this and are given in `RESULT.md`.

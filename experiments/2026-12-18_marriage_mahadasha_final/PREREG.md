@@ -1,30 +1,32 @@
-# Опыт 11. Брак в махадашу управителя 7-го дома: проверка на новых людях и общая оценка
+# Experiment 11. Marriage in the mahadasha of the 7th house lord: test on new people and pooled estimate
 
-Записано 18.12.2026, до расчёта. До этого момента на новой выборке считалось только число людей и браков.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Откуда гипотеза
+Written on 18.12.2026, before the calculation. Up to this point only the number of people and marriages had been counted on the new sample.
 
-Вариант M1-MD (управитель махадаши в день брака управляет 7-м домом или стоит в нём) дал: на базе Гоклена −0,0015 (опыт 3, обучающая часть); на Astro-Databank +0,0075 (p = 0,098) и +0,0143 (p = 0,0586) (опыт 8). Порог нигде не пройден.
+## Where the hypothesis comes from
 
-## Новая выборка
+Variant M1-MD (the mahadasha lord on the day of the marriage rules the 7th house or is placed in it) gave: on the Gauquelin database −0.0015 (experiment 3, training part); on Astro-Databank +0.0075 (p = 0.098) and +0.0143 (p = 0.0586) (experiment 8). The threshold was not passed anywhere.
 
-Люди базы Гоклена с картой и браком с точной датой, чьи браки ещё не входили в расчёт M1-MD: все, кроме 887 человек обучающей части опыта 3. Сюда входят отложенная часть базы Гоклена, записи с восстановленным временем и люди, у которых дата брака есть только в Astro-Databank.
+## New sample
 
-- Даты браков: Wikidata, Википедия и Astro-Databank вместе; даты одного человека ближе 60 суток считаются одним браком.
-- Карта: по времени Astro-Databank, если человек там есть с оценкой AA или A; иначе по времени базы Гоклена.
-- Возраст брака до 110 лет.
+People in the Gauquelin database with a chart and a marriage with an exact date, whose marriages have not yet entered the M1-MD calculation: everyone except the 887 people of the training part of experiment 3. This includes the holdout part of the Gauquelin database, records with a recovered time and people for whom the marriage date is available only in Astro-Databank.
 
-Получилось 728 человек и 899 браков. Люди опыта 8 сюда не входят (там брались только те, кого нет в базе Гоклена).
+- Marriage dates: Wikidata, Wikipedia and Astro-Databank together; dates of one person closer than 60 days are counted as one marriage.
+- Chart: by the Astro-Databank time, if the person is there with a rating of AA or A; otherwise by the time in the Gauquelin database.
+- Age at marriage up to 110 years.
 
-Оговорка: 407 из этих людей входили в отложенную часть опыта 3, где проверялся соседний вариант M1-AD (антардаша; +0,0146, p = 0,2096). Вариант M1-MD на них не считался.
+The result is 728 people and 899 marriages. The people of experiment 8 are not included here (only those who are not in the Gauquelin database were taken there).
 
-## Проверки
+Caveat: 407 of these people were in the holdout part of experiment 3, where the neighbouring variant M1-AD was tested (antardasha; +0.0146, p = 0.2096). Variant M1-MD was not computed on them.
 
-1. **Новая выборка, одна проверка.** Доля браков с попаданием против перестановок (перенос возрастов браков человека на чужую карту), 10 000 перестановок, зерно 20261218, p одностороннее, порог p < 0,05.
-2. **Общая оценка по четырём независимым выборкам** (база Гоклена: обучающая часть; Astro-Databank: обучающая и отложенная части; новая выборка). Разности складываются с весами, обратными квадрату стандартного отклонения при перестановках; приводится общая разность, её стандартная ошибка и интервал ±1,96 ошибки. Для этого вариант M1-MD на обучающей части базы Гоклена пересчитывается с тем же зерном, чтобы получить стандартное отклонение.
+## Tests
 
-## Как читать
+1. **New sample, one test.** The proportion of marriages with a hit against permutations (transfer of a person's marriage ages to someone else's chart), 10,000 permutations, seed 20261218, p one-sided, threshold p < 0.05.
+2. **Pooled estimate over four independent samples** (Gauquelin database: training part; Astro-Databank: training and holdout parts; new sample). The differences are combined with weights inverse to the square of the standard deviation under permutations; the pooled difference, its standard error and the interval ±1.96 errors are given. For this, variant M1-MD on the training part of the Gauquelin database is recomputed with the same seed in order to obtain the standard deviation.
 
-- Правило считается подтверждённым, только если новая выборка прошла порог.
-- Мощность новой выборки мала: при 899 браках стандартное отклонение ожидается около 0,010, то есть разность размером 0,010 пройдёт порог примерно в одном случае из четырёх. Поэтому главным числом будет интервал общей оценки: он показывает, какой наибольший размер связи ещё совместим с данными.
-- Общая оценка слегка завышена: на обучающей части Astro-Databank вариант M1-MD был выбран как лучший из четырёх.
+## How to read
+
+- The rule is considered confirmed only if the new sample passes the threshold.
+- The power of the new sample is low: with 899 marriages the standard deviation is expected to be about 0.010, that is, a difference of size 0.010 will pass the threshold in roughly one case out of four. Therefore the main number will be the interval of the pooled estimate: it shows what largest size of the link is still compatible with the data.
+- The pooled estimate is slightly inflated: on the training part of Astro-Databank, variant M1-MD was chosen as the best of four.

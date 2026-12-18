@@ -1,60 +1,60 @@
-"""Ба-цзы (четыре столпа): столпы дня и года и отношения между ними.
+"""Four Pillars (BaZi): day and year pillars and the relations between them.
 
-Соглашения:
-- Год начинается в личунь (долгота Солнца 315 градусов), а не в китайский Новый год.
-- Сутки начинаются в 23:00 местного среднего солнечного времени (час Крысы).
-- Номер дня в шестидесятеричном цикле: (номер юлианского дня + 49) mod 60; 0 = цзя-цзы.
-  Проверка: 1 января 2000 года = у-у (54).
-- Стволы 0..9: цзя, и, бин, дин, у, цзи, гэн, синь, жэнь, гуй. Стихия ствола = ствол // 2:
-  0 дерево, 1 огонь, 2 земля, 3 металл, 4 вода.
-- Ветви 0..11: цзы, чоу, инь, мао, чэнь, сы, у, вэй, шэнь, ю, сюй, хай.
+Conventions:
+- The year starts at Lichun (solar longitude 315 degrees), not at the Chinese New Year.
+- The day starts at 23:00 local mean solar time (the hour of the Rat).
+- Day number in the sexagenary cycle: (Julian day number + 49) mod 60; 0 = jia-zi.
+  Check: 1 January 2000 = wu-wu (54).
+- Stems 0..9: jia, yi, bing, ding, wu, ji, geng, xin, ren, gui. Element of a stem = stem // 2:
+  0 wood, 1 fire, 2 earth, 3 metal, 4 water.
+- Branches 0..11: zi, chou, yin, mao, chen, si, wu, wei, shen, you, xu, hai.
 """
 import numpy as np
 import swisseph as swe
 
-BRANCH_ELEMENT = np.array([4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4])   # главная стихия ветви
+BRANCH_ELEMENT = np.array([4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4])   # main element of the branch
 _Y0, _Y1 = 1500, 2200
 LICHUN = np.array([swe.solcross_ut(315.0, swe.julday(y, 1, 1, 0.0), swe.FLG_MOSEPH) for y in range(_Y0, _Y1)])
 
 
 def day_pillar(jd_ut, geo_lon):
-    """Ствол и ветвь дня рождения."""
-    local = jd_ut + geo_lon / 360                      # местное среднее солнечное время
-    n = np.floor(local + 0.5 + 1 / 24).astype(np.int64)  # сутки начинаются в 23:00
+    """Stem and branch of the day of birth."""
+    local = jd_ut + geo_lon / 360                      # local mean solar time
+    n = np.floor(local + 0.5 + 1 / 24).astype(np.int64)  # the day starts at 23:00
     idx = (n + 49) % 60
     return idx % 10, idx % 12
 
 
 def year_pillar(jd_ut):
-    """Ствол и ветвь года по личунь."""
+    """Stem and branch of the year, counted from Lichun."""
     year = _Y0 - 1 + np.searchsorted(LICHUN, jd_ut, side="right")
     return (year - 4) % 10, (year - 4) % 12
 
 
 def controls(element):
-    """Стихия, которую подавляет данная: дерево -> земля -> вода -> огонь -> металл -> дерево."""
+    """The element that the given one controls: wood -> earth -> water -> fire -> metal -> wood."""
     return (element + 2) % 5
 
 
 def six_harmony(branch):
-    """Ветвь, образующая с данной слияние (лю-хэ): цзы-чоу, инь-хай, мао-сюй, чэнь-ю, сы-шэнь, у-вэй."""
+    """The branch that forms a combination (liu-he) with the given one: zi-chou, yin-hai, mao-xu, chen-you, si-shen, wu-wei."""
     return (13 - branch) % 12
 
 
 def clash(branch):
-    """Ветвь, противостоящая данной (чун)."""
+    """The branch that clashes with the given one (chong)."""
     return (branch + 6) % 12
 
 
 def month_and_luck(jd_ut, year_stem, male):
-    """Столп месяца и столпы удачи для одного рождения.
+    """Month pillar and luck pillars for one birth.
 
-    Месяц начинается в «цзе» (долгота Солнца 315 + 30k градусов); первый месяц — инь (ветвь 2).
-    Ствол первого месяца: (ствол года mod 5) * 2 + 2.
-    Направление: мужчина в янский год и женщина в иньский — вперёд, иначе назад.
-    Возраст начала первого столпа удачи: дни до следующего (вперёд) или прошлого (назад) цзе;
-    три дня считаются за год.
-    Возвращает (номер столпа месяца 0..59, направление +1 или -1, возраст начала в днях).
+    The month starts at a "jie" (solar longitude 315 + 30k degrees); the first month is yin (branch 2).
+    Stem of the first month: (year stem mod 5) * 2 + 2.
+    Direction: a man in a yang year and a woman in a yin year go forward, otherwise backward.
+    Starting age of the first luck pillar: days to the next (forward) or previous (backward) jie;
+    three days count as one year.
+    Returns (month pillar number 0..59, direction +1 or -1, starting age in days).
     """
     lon = swe.calc_ut(jd_ut, swe.SUN, swe.FLG_MOSEPH)[0][0]
     m = int(((lon - 315) % 360) // 30)
@@ -69,18 +69,18 @@ def month_and_luck(jd_ut, year_stem, male):
 
 
 def lichun_year(jd_ut):
-    """Номер года по личунь (год начинается при долготе Солнца 315 градусов)."""
+    """Year number counted from Lichun (the year starts at solar longitude 315 degrees)."""
     return _Y0 - 1 + np.searchsorted(LICHUN, jd_ut, side="right")
 
 
 def nine_star(year):
-    """Звезда года в методе девяти дворцов: 2000 -> 9, 2024 -> 3; каждый год на единицу меньше."""
+    """Star of the year in the nine palaces method: 2000 -> 9, 2024 -> 3; one less each year."""
     return (10 - year % 9) % 9 + 1
 
 
 def nine_palace(birth_year, event_year):
-    """Дворец (число Ло-шу 1..9), в котором звезда года рождения стоит в год события.
+    """The palace (Lo Shu number 1..9) where the birth-year star stands in the year of the event.
 
-    В год со звездой C в центре дворец p занимает звезда (C + p - 5) mod 9.
+    In a year with star C in the centre, palace p is occupied by star (C + p - 5) mod 9.
     """
     return (nine_star(birth_year) - nine_star(event_year) + 4) % 9 + 1

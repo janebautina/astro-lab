@@ -1,7 +1,7 @@
-"""Опыты 2–4: девять правил традиции. Определения и порядок: PREREG.md в этой папке.
+"""Experiments 2–4: nine rules of the tradition. Definitions and procedure: PREREG.md in this folder.
 
-Запуск:  python experiments/2026-12-17_timing_rules/run.py train
-         python experiments/2026-12-17_timing_rules/run.py holdout C2 M1-AD B3-MD   (один раз)
+Run:  python experiments/2026-12-17_timing_rules/run.py train
+      python experiments/2026-12-17_timing_rules/run.py holdout C2 M1-AD B3-MD   (once)
 """
 import os
 import sys
@@ -14,14 +14,14 @@ from engine import JUPITER, LORD_OF_SIGN  # noqa: E402
 
 PERMUTATIONS = 5000
 SEED = 20261217
-J_INFL = np.isin(np.arange(12), [0, 4, 6, 8])   # знак цели минус знак Юпитера
-S_INFL = np.isin(np.arange(12), [0, 2, 6, 9])   # знак цели минус знак Сатурна
+J_INFL = np.isin(np.arange(12), [0, 4, 6, 8])   # target sign minus Jupiter sign
+S_INFL = np.isin(np.arange(12), [0, 2, 6, 9])   # target sign minus Saturn sign
 TRINE = np.isin(np.arange(12), [0, 4, 8])
 SPHERES = {"C": "appointment", "M": "marriage", "B": "child_birth"}
 
 
 def lord_masks(d):
-    """9-битные маски грах для правил о периодах."""
+    """9-bit graha masks for the rules about periods."""
     n = len(d.qids)
     def house_set(h, extra=()):
         m = 1 << d.lord_of_house[:, h - 1]

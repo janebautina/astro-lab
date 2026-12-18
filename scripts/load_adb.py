@@ -1,12 +1,12 @@
-"""Загрузка выгрузки Astro-Databank (формат XML 260911) в Supabase.
+"""Loading an Astro-Databank export (XML format 260911) into Supabase.
 
-Запуск:  python scripts/load_adb.py data/raw/adb_sample/unz/z_sample_261110_1240.xml
+Run:  python scripts/load_adb.py data/raw/adb_sample/unz/z_sample_261110_1240.xml
 
-Загружаются только факты: имя, пол, дата, время и место рождения, оценка Роддена, вид источника
-времени, даты событий. Тексты редакторов Astro-Databank (биографии, заметки об источниках,
-примечания к событиям, категории, связи) под авторским правом и в базу не идут.
-Записи типа «Anonymous» (частные лица) пропускаются. Ссылка на страницу записи сохраняется
-в births.source_ref, как требуют условия источника.
+Only facts are loaded: name, sex, date, time and place of birth, Rodden rating, kind of time
+source, event dates. Texts by Astro-Databank editors (biographies, source notes,
+event notes, categories, relationships) are copyrighted and do not go into the database.
+Records of type "Anonymous" (private individuals) are skipped. The link to the record page is stored
+in births.source_ref, as the source's terms require.
 """
 import datetime
 import os
@@ -25,7 +25,7 @@ OWN_DEATH = re.compile(r"Death(,| by)|Other Death")
 
 
 def coord(text):
-    """'51n40' -> 51.6667, '0w05' -> -0.0833, '48n5112' -> с секундами."""
+    """'51n40' -> 51.6667, '0w05' -> -0.0833, '48n5112' -> with seconds."""
     m = re.match(r"(\d+)([nsew])(\d\d)(\d\d)?$", text or "")
     if not m:
         return None
@@ -49,7 +49,7 @@ def event_date(node):
     y, m, d = (int(node.get(k) or 0) for k in ("iyear", "imonth", "iday"))
     precision = "day" if d else "month" if m else "year"
     try:
-        if node.get("ccalendar") == "j":  # юлианский календарь: в базе храним григорианскую дату
+        if node.get("ccalendar") == "j":  # Julian calendar: the database stores the Gregorian date
             y2, m2, d2, _ = swe.revjul(swe.julday(y, m or 1, d or 1, 12.0, swe.JUL_CAL), swe.GREG_CAL)
             return datetime.date(y2, m2, d2).isoformat(), precision
         return datetime.date(y, m or 1, d or 1).isoformat(), precision
@@ -126,7 +126,7 @@ def main():
             try:
                 saved = post("persons", persons[i:i + 2000], "ext_key", returning=True)
                 break
-            except Exception as err:  # обрыв соединения: повторяем пакет
+            except Exception as err:  # connection dropped: retry the batch
                 print("persons: повтор после сбоя", err, flush=True)
         id_of.update({p["ext_key"]: p["id"] for p in saved})
     for row in births + events:

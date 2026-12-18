@@ -1,8 +1,8 @@
-"""Загрузка датированных событий из Wikidata для людей, однозначно найденных в OGDB.
+"""Download of dated events from Wikidata for people unambiguously found in OGDB.
 
-Вход:  data/interim/ogdb_wikidata.csv (берутся только строки с одним кандидатом)
-Выход: data/interim/events.csv  (QID; kind; date; precision; ref; extra)
-Точность: 11 = день, 10 = месяц, 9 = год (как в Wikidata).
+Input:  data/interim/ogdb_wikidata.csv (only rows with a single candidate are used)
+Output: data/interim/events.csv  (QID; kind; date; precision; ref; extra)
+Precision: 11 = day, 10 = month, 9 = year (as in Wikidata).
 """
 import csv
 import json
@@ -19,7 +19,7 @@ ENDPOINT = "https://query.wikidata.org/sparql"
 UA = "astro-research-script/0.1"
 BATCH = 200
 
-# kind -> тело запроса; обязаны вернуть ?p ?t ?prec, по желанию ?ref ?extra
+# kind -> query body; must return ?p ?t ?prec, optionally ?ref ?extra
 QUERIES = {
     "marriage": "?p p:P26 ?s . ?s ps:P26 ?ref ; pqv:P580 ?v .",
     "marriage_end": "?p p:P26 ?s . ?s ps:P26 ?ref ; pqv:P582 ?v . OPTIONAL { ?s pq:P1534 ?extra }",

@@ -1,54 +1,56 @@
-# Опыт 19. Западная астрология: транзиты, дома и знак Солнца
+# Experiment 19. Western astrology: transits, houses and Sun sign
 
-Записано 18.12.2026, до расчёта. Вопрос задан владельцем проекта. До этого момента считалось только число людей и событий.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Что проверяется
+Written on 18.12.2026, before the calculation. The question was posed by the project owner. Up to this point only the number of people and events had been counted.
 
-Западная астрология: тропический зодиак, дома Плацидуса, транзиты к точкам карты рождения. Взяты самые распространённые утверждения учебников.
+## What is tested
 
-## Определения
+Western astrology: tropical zodiac, Placidus houses, transits to points of the birth chart. The most widespread claims of the textbooks are taken.
 
-- Положения тропические (Swiss Ephemeris), без поправки на прецессию.
-- Асцендент, десцендент и середина неба (MC) по Плацидусу.
-- Соединение: разность долгот не больше орбиса. Напряжённые аспекты: соединение, квадрат (90°), оппозиция (180°).
-- Дом светила: по суточной дуге, как в опыте 13 (секторы Гоклена 34–36 — дом 1, секторы 7–9 — дом 10). Для светил с малой широтой это совпадает с домами Плацидуса.
+## Definitions
 
-## Проверки времени событий (транзиты)
+- Positions are tropical (Swiss Ephemeris), without a correction for precession.
+- Ascendant, descendant and midheaven (MC) according to Placidus.
+- Conjunction: the difference in longitude is no larger than the orb. Hard aspects: conjunction, square (90°), opposition (180°).
+- House of a body: by the diurnal arc, as in experiment 13 (Gauquelin sectors 34–36 are house 1, sectors 7–9 are house 10). For bodies with a small latitude this coincides with the Placidus houses.
 
-| Код | Событие | Попадание |
+## Tests of the timing of events (transits)
+
+| Code | Event | Hit |
 |---|---|---|
-| W1 | Брак | Транзитный Юпитер не дальше 8° от натальной Венеры или от десцендента |
-| W2 | Собственная смерть | Транзитный Сатурн в напряжённом аспекте к натальному Солнцу или Луне, орбис 5° |
-| W3 | Тяжёлые события при жизни | То же |
-| W4 | Новая работа, рост положения | Транзитный Юпитер не дальше 8° от натального MC или Солнца |
-| W5 | Премия | То же |
+| W1 | Marriage | Transiting Jupiter no farther than 8° from natal Venus or from the descendant |
+| W2 | Own death | Transiting Saturn in a hard aspect to the natal Sun or Moon, orb 5° |
+| W3 | Adverse events during life | Same |
+| W4 | New job, rise in status | Transiting Jupiter no farther than 8° from the natal MC or Sun |
+| W5 | Prize | Same |
 
-Данные: Astro-Databank, люди и события опыта 14 (52 928 человек). Контроль: перенос набора возрастов событий на чужую карту, 10 000 перестановок, зерно 20261218.
+Data: Astro-Databank, the people and events of experiment 14 (52,928 people). Control: the set of event ages is transferred to another person's chart, 10,000 permutations, seed 20261218.
 
-## Проверки домов карты рождения
+## Tests of the houses of the birth chart
 
-Традиционная астрология считает сильнейшими дома 1 и 10 (у Гоклена перевес был в домах 12 и 9).
+Traditional astrology regards houses 1 and 10 as the strongest (in Gauquelin's work the excess was in houses 12 and 9).
 
-| Код | Группа | Попадание |
+| Code | Group | Hit |
 |---|---|---|
-| H1 | Vocation : Sports | Марс в доме 1 или 10 |
-| H2 | Vocation : Military | Марс в доме 1 или 10 |
-| H3 | Vocation : Politics | Юпитер в доме 1 или 10 |
-| H4 | Vocation : Science | Сатурн в доме 1 или 10 |
+| H1 | Vocation : Sports | Mars in house 1 or 10 |
+| H2 | Vocation : Military | Mars in house 1 or 10 |
+| H3 | Vocation : Politics | Jupiter in house 1 or 10 |
+| H4 | Vocation : Science | Saturn in house 1 or 10 |
 
-Данные: 60 101 человек опыта 12. Контроль опыта 12: дата рождения от другого человека той же группы и того же 20-летнего интервала, время суток и место свои. 10 000 перестановок.
+Data: the 60,101 people of experiment 12. Control of experiment 12: the date of birth is taken from another person of the same group and the same 20-year interval, the time of day and the place are the person's own. 10,000 permutations.
 
-## Порог
+## Threshold
 
-Девять проверок, порог с поправкой Бонферрони p < 0,0056, p одностороннее.
+Nine tests, threshold with the Bonferroni correction p < 0.0056, one-sided p.
 
-## Описательно, без порога: знак Солнца
+## Descriptive, without a threshold: Sun sign
 
-Доля людей с Солнцем в знаках «своей» стихии: спортсмены и военные — огонь, писатели — воздух, учёные — земля, актёры — огонь. Сравнение: остальные люди базы, родившиеся в те же 20-летние интервалы.
+The proportion of people with the Sun in the signs of "their own" element: athletes and military — fire, writers — air, scientists — earth, actors — fire. Comparison: the other people of the database born in the same 20-year intervals.
 
-Это сравнение не является чистой проверкой. Знак Солнца — это время года, а доля рождений по месяцам зависит от страны, эпохи и самой профессии (у спортсменов известен эффект месяца рождения из-за возрастных групп в детском спорте). Отклонение здесь нельзя приписать астрологии без дополнительной проверки.
+This comparison is not a clean test. The Sun sign is the time of year, and the proportion of births by month depends on the country, the era and the profession itself (for athletes a birth-month effect is known, due to age groups in children's sport). A deviation here cannot be attributed to astrology without an additional test.
 
-## Ограничения
+## Limitations
 
-- Не проверяются: прогрессии, солнечные возвращения, аспекты между планетами карты, управители домов, транзиты Урана, Нептуна и Плутона.
-- Отрицательный результат записывается так же, как положительный.
+- Not tested: progressions, solar returns, aspects between the planets of the chart, house lords, transits of Uranus, Neptune and Pluto.
+- A negative result is recorded in the same way as a positive one.

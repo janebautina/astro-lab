@@ -1,27 +1,29 @@
-# Опыт 21. Зарегистрированная повторная проверка правил, которым нужна только дата рождения
+# Experiment 21. Registered repeat test of rules that need only the date of birth
 
-Записано 18.12.2026, до расчёта. Полный текст для публичного реестра на английском: `REGISTRATION.md`.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Зачем
+Written on 18.12.2026, before the calculation. The full text for the public registry, in English: `REGISTRATION.md`.
 
-Прошлые протоколы не имеют независимой отметки времени. Этот опыт регистрируется в публичном реестре до расчёта.
+## Why
 
-## Данные
+The earlier protocols have no independent timestamp. This experiment is registered in a public registry before the calculation.
 
-Только записи, на которых эти правила ни разу не считались: публичные люди Astro-Databank, не вошедшие в прошлые опыты (оценки B, C, DD, X, XX и ранее исключённые AA/A), и люди базы Гоклена с датированными событиями. До регистрации считалось только число людей и событий.
+## Data
 
-## Проверки
+Only records on which these rules have never been computed: public people of Astro-Databank who were not included in the earlier experiments (ratings B, C, DD, X, XX and previously excluded AA/A), and people of the Open Gauquelin Database (OGDB) with dated events. Before registration only the number of people and events was counted.
 
-| Код | Событие | Попадание |
+## Tests
+
+| Code | Event | Hit |
 |---|---|---|
-| R1 | Брак | Личный год 2 или 6 |
-| R2 | Смерть | Личный год 9 |
-| R3 | Премия, награда | Личный год 8 |
-| R4 | Смерть | Ветвь года противостоит ветви дня рождения |
-| R5 | Смерть | Транзитный Сатурн в соединении, квадрате или оппозиции к натальному Солнцу, орбис 5° |
+| R1 | Marriage | Personal year 2 or 6 |
+| R2 | Death | Personal year 9 |
+| R3 | Prize, award | Personal year 8 |
+| R4 | Death | The branch of the year opposes the branch of the birth day |
+| R5 | Death | Transiting Saturn in conjunction, square or opposition to the natal Sun, orb 5° |
 
-Контроль: перенос набора возрастов событий на другого человека того же источника, 10 000 перестановок, зерно 20270101. Порог p < 0,01 (пять проверок), p одностороннее.
+Control: the set of event ages is transferred to another person from the same source, 10,000 permutations, seed 20270101. Threshold p < 0.01 (five tests), one-sided p.
 
-## Защита от запуска до регистрации
+## Protection against running before registration
 
-Скрипт `run.py` не запускается, пока в папке нет файла `REGISTERED` с адресом регистрации. Контрольная сумма скрипта записана в `REGISTRATION.md`. Проверка кода (`--check`) идёт только на людях прошлых опытов.
+The script `run.py` does not run until the folder contains a file `REGISTERED` with the registration address. The checksum of the script is recorded in `REGISTRATION.md`. The code check (`--check`) runs only on the people of the earlier experiments.

@@ -1,4 +1,4 @@
-"""Опыт 15: ба-цзы, годовой столп и события. Определения и порядок: PREREG.md."""
+"""Experiment 15: Four Pillars (BaZi), the annual pillar and events. Definitions and procedure: PREREG.md."""
 import os
 import sys
 
@@ -17,7 +17,7 @@ SEED = 20261218
 d = engine.Data("adb-all")
 day_stem, day_branch = bazi.day_pillar(d.jd, d.geo_lon)
 dm = day_stem // 2
-spouse = np.where(d.sex == "M", bazi.controls(dm), (dm + 3) % 5)   # богатство для мужчин, власть для женщин
+spouse = np.where(d.sex == "M", bazi.controls(dm), (dm + 3) % 5)   # wealth for men, power for women
 print(f"людей с картами: {len(d.qids)}; столпы дня по стволам: {np.bincount(day_stem, minlength=10).tolist()}")
 
 

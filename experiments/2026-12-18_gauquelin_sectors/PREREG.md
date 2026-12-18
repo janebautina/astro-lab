@@ -1,45 +1,47 @@
-# Опыт 13. Повтор опыта Гоклена: светила в секторах после восхода и кульминации
+# Experiment 13. Replication of Gauquelin's experiment: bodies in the sectors after rising and culmination
 
-Записано 18.12.2026, до расчёта. До этого момента считалось только число людей по группам и сверялся расчёт секторов.
+*English translation of the Russian original, `PREREG.ru.md`. The Russian text is the record written at the time.*
 
-## Утверждение Гоклена
+Written on 18.12.2026, before the calculation. Up to this point only the number of people by group had been counted and the sector calculation had been cross-checked.
 
-У выдающихся людей некоторых профессий «своё» светило в момент рождения чаще обычного находится сразу после восхода или сразу после верхней кульминации: Марс у спортсменов и военных, Юпитер у актёров и политиков, Сатурн у учёных, Луна у писателей.
+## Gauquelin's claim
 
-## Секторы
+For eminent people of certain professions, "their" celestial body is found at the moment of birth right after rising or right after upper culmination more often than usual: Mars for athletes and military men, Jupiter for actors and politicians, Saturn for scientists, the Moon for writers.
 
-Суточный путь светила делится на 36 секторов по часовой стрелке: сектор 1 начинается на восходе, 10 в верхней кульминации, 19 на заходе, 28 в нижней кульминации (центр диска, без рефракции). Ключевые секторы: 1–3 и 10–12 (в 12-секторном делении Гоклена это секторы 1 и 4). Расширенные: 36, 1–3 и 9–12.
+## Sectors
 
-Сверка быстрого расчёта с функцией Swiss Ephemeris на 1 500 людях: Марс 1 498 совпадений сектора, Юпитер 1 498, Сатурн 1 500, Луна 1 326 (среднее расхождение 0,1 сектора; параллакс Луны в быстром расчёте не учтён). Наблюдаемые числа и контроль считаются одним и тем же быстрым способом.
+The diurnal path of the body is divided into 36 sectors clockwise: sector 1 begins at rising, 10 at upper culmination, 19 at setting, 28 at lower culmination (centre of the disc, without refraction). Key sectors: 1–3 and 10–12 (in Gauquelin's 12-sector division these are sectors 1 and 4). Extended: 36, 1–3 and 9–12.
 
-## Данные
+Cross-check of the fast calculation against the Swiss Ephemeris function on 1,500 people: Mars 1,498 sector matches, Jupiter 1,498, Saturn 1,500, the Moon 1,326 (mean discrepancy 0.1 sector; the parallax of the Moon is not taken into account in the fast calculation). The observed counts and the control are computed by one and the same fast method.
 
-**Независимая выборка (главная).** Astro-Databank, публичные люди с оценкой AA или A (условия опыта 12), кроме тех, кого собрал Гоклен (поле сборщика) и кто найден в базе Гоклена. Эти люди в открытии Гоклена не участвовали.
+## Data
 
-**Исходные данные Гоклена (для сравнения).** База Гоклена, серии A1 (спортсмены), A2 (учёные и врачи), A3 (военные), A5 (актёры и политики), A6 (писатели), записи с картой.
+**Independent sample (main).** Astro-Databank, public figures with a rating of AA or A (the conditions of experiment 12), except those who were collected by Gauquelin (collector field) and those who were found in the Gauquelin database. These people did not take part in Gauquelin's discovery.
 
-## Проверки на независимой выборке
+**Gauquelin's original data (for comparison).** The Gauquelin database, series A1 (athletes), A2 (scientists and physicians), A3 (military men), A5 (actors and politicians), A6 (writers), records with a chart.
 
-| Код | Светило | Группа (категория Astro-Databank) |
+## Tests on the independent sample
+
+| Code | Body | Group (Astro-Databank category) |
 |---|---|---|
-| G1 (главная) | Марс | Vocation : Sports |
-| G2 | Марс | Vocation : Military |
-| G3 | Юпитер | Vocation : Entertainment : Actor/ Actress |
-| G4 | Юпитер | Vocation : Politics |
-| G5 | Сатурн | Vocation : Science |
-| G6 | Луна | Vocation : Writers |
+| G1 (main) | Mars | Vocation : Sports |
+| G2 | Mars | Vocation : Military |
+| G3 | Jupiter | Vocation : Entertainment : Actor/ Actress |
+| G4 | Jupiter | Vocation : Politics |
+| G5 | Saturn | Vocation : Science |
+| G6 | Moon | Vocation : Writers |
 
-Статистика: доля людей группы со светилом в ключевых секторах. Контроль тот же, что в опыте 12: дата рождения заменяется датой другого человека той же группы и того же 20-летнего интервала, время суток и место свои. 10 000 перестановок, зерно 20261218, p одностороннее. Порог с поправкой Бонферрони на шесть проверок: p < 0,0083.
+Statistic: the proportion of people in the group with the body in the key sectors. The control is the same as in experiment 12: the date of birth is replaced by the date of another person of the same group and the same 20-year interval, the time of day and the place stay the person's own. 10,000 permutations, seed 20261218, p one-sided. Bonferroni-corrected threshold for six tests: p < 0.0083.
 
-## Описательно, без порога
+## Descriptive, without a threshold
 
-- Те же шесть проверок с расширенными секторами.
-- G1 для выдающихся спортсменов: пересечение с «Notable : Famous : Top 5% of Profession».
-- Те же светила на исходных данных Гоклена по сериям.
-- Распределение Марса по 12 секторам у спортсменов независимой выборки.
+- The same six tests with the extended sectors.
+- G1 for eminent athletes: the intersection with "Notable : Famous : Top 5% of Profession".
+- The same bodies on Gauquelin's original data, by series.
+- The distribution of Mars over 12 sectors for the athletes of the independent sample.
 
-## Как читать
+## How to read
 
-- Гоклен сообщал о доле около 0,22 при ожидаемой 0,17 для выдающихся спортсменов. При тысячах людей в группе такая разность была бы видна сразу.
-- Если связь есть в исходных данных Гоклена, но не в независимых, вероятная причина — отбор людей в его выборку.
-- Категории Astro-Databank шире, чем «чемпионы» Гоклена; строка о выдающихся спортсменах ближе к его условию.
+- Gauquelin reported a proportion of about 0.22 against an expected 0.17 for eminent athletes. With thousands of people in the group such a difference would be visible at once.
+- If the link is present in Gauquelin's original data but not in the independent data, the probable cause is the selection of people into his sample.
+- The Astro-Databank categories are broader than Gauquelin's "champions"; the row on eminent athletes is closer to his condition.

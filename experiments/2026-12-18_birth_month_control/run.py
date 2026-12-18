@@ -1,4 +1,4 @@
-"""Опыт 20: положительный контроль, месяц рождения у спортсменов. Определения: PREREG.md."""
+"""Experiment 20: positive control, birth month of athletes. Definitions: PREREG.md."""
 import datetime
 import os
 import sys

@@ -1,9 +1,9 @@
-"""Карты для людей, не участвовавших в опытах 1–5 (независимая выборка).
+"""Charts for people who did not take part in experiments 1–5 (independent sample).
 
-Группа A: записи OGDB с известным всемирным временем, но без номера серии Гоклена или Мюллера.
-Группа B: французские записи без всемирного времени; время восстановлено из гражданского
-          (scripts/french_time.py), координаты взяты по центру департамента.
-Выход: data/interim/charts_new.jsonl
+Group A: OGDB records with a known universal time but without a Gauquelin or Müller series number.
+Group B: French records without universal time; the time is restored from civil time
+         (scripts/french_time.py), coordinates are taken at the centre of the department.
+Output: data/interim/charts_new.jsonl
 """
 import csv
 import datetime

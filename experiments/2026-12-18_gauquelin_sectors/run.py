@@ -1,4 +1,4 @@
-"""Опыт 13: секторы Гоклена. Определения и порядок: PREREG.md."""
+"""Experiment 13: Gauquelin sectors. Definitions and procedure: PREREG.md."""
 import collections
 import csv
 import json
@@ -19,7 +19,7 @@ tab = sectors.Table()
 
 
 def test(planet, jd, lat, lon, day):
-    """Наблюдаемые доли (ключевые, расширенные) и перестановки дат внутри 20-летних интервалов."""
+    """Observed shares (key, extended) and permutations of dates within 20-year intervals."""
     s = tab.sector(planet, jd, lat, lon)
     obs = np.array([sectors.key_share(s), sectors.wide_share(s)])
     bins = day // (365.25 * 20)

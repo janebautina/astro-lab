@@ -1,4 +1,4 @@
-"""Опыт 14: сади-сати. Определения и порядок: PREREG.md."""
+"""Experiment 14: Sade Sati. Definitions and procedure: PREREG.md."""
 import os
 import sys
 
@@ -10,7 +10,7 @@ from engine import MOON  # noqa: E402
 
 PERMUTATIONS = 10_000
 SEED = 20261218
-SADE = np.isin(np.arange(12), [11, 0, 1])   # знак Сатурна минус знак Луны: 12-й, 1-й, 2-й
+SADE = np.isin(np.arange(12), [11, 0, 1])   # Saturn sign minus Moon sign: 12th, 1st, 2nd
 
 d = engine.Data("adb-all")
 

@@ -1,27 +1,29 @@
-# Опыт 11. Брак в махадашу управителя 7-го дома: результат
+# Experiment 11. Marriage in the mahadasha of the 7th house lord: result
 
-Расчёт выполнен 18.12.2026 по `PREREG.md` без отступлений. Код: `sample.py`, `run.py`. 10 000 перестановок.
+*English translation of the Russian original, `RESULT.ru.md`. The Russian text is the record written at the time.*
 
-## Вывод
+The calculation was carried out on 18.12.2026 according to `PREREG.md` without deviations. Code: `sample.py`, `run.py`. 10,000 permutations.
 
-На новых людях правило не подтвердилось (p = 0,2049). Общая оценка по четырём выборкам: +0,0076, интервал от −0,0001 до +0,0154. Связь либо отсутствует, либо очень мала: не больше полутора лишних браков на сто.
+## Conclusion
 
-## Числа
+On new people the rule was not confirmed (p = 0.2049). Pooled estimate over four samples: +0.0076, interval from −0.0001 to +0.0154. The link is either absent or very small: no more than one and a half extra marriages per hundred.
 
-| Выборка | Людей | Браков | Наблюдаемая доля | При перестановках | Разность | Ст. отклонение | p |
+## Numbers
+
+| Sample | People | Marriages | Observed proportion | Under permutations | Difference | Std. deviation | p |
 |---|---|---|---|---|---|---|---|
-| Новая (проверка этого опыта) | 728 | 899 | 0,2136 | 0,2042 | +0,0094 | 0,0108 | 0,2049 |
-| Гоклен, обучающая | 887 | 1118 | 0,1905 | 0,1920 | −0,0015 | 0,0096 | 0,5788 |
-| Astro-Databank, обучающая | 2609 | 3056 | 0,2009 | 0,1934 | +0,0075 | 0,0056 | 0,0969 |
-| Astro-Databank, отложенная | 1120 | 1280 | 0,2125 | 0,1982 | +0,0143 | 0,0087 | 0,0583 |
+| New (the test of this experiment) | 728 | 899 | 0.2136 | 0.2042 | +0.0094 | 0.0108 | 0.2049 |
+| Gauquelin, training | 887 | 1118 | 0.1905 | 0.1920 | −0.0015 | 0.0096 | 0.5788 |
+| Astro-Databank, training | 2609 | 3056 | 0.2009 | 0.1934 | +0.0075 | 0.0056 | 0.0969 |
+| Astro-Databank, holdout | 1120 | 1280 | 0.2125 | 0.1982 | +0.0143 | 0.0087 | 0.0583 |
 
-Общая разность +0,0076; стандартная ошибка 0,0039; интервал от −0,0001 до +0,0154; z = +1,93.
+Pooled difference +0.0076; standard error 0.0039; interval from −0.0001 to +0.0154; z = +1.93.
 
-Значения p для трёх прежних выборок пересчитаны с другим зерном и отличаются от опытов 3 и 8 в третьем знаке.
+The p values for the three earlier samples were recomputed with a different seed and differ from experiments 3 and 8 in the third decimal place.
 
-## Как это читать
+## How to read this
 
-- Подтверждающая проверка не пройдена, правило остаётся неподтверждённым.
-- Три выборки из четырёх дают разность одного знака, и общая оценка стоит на самой границе: z = 1,93 при обычной границе 1,96. При этом она слегка завышена, потому что на обучающей части Astro-Databank этот вариант был выбран как лучший из четырёх.
-- Даже если связь настоящая, её размер известен: период, занимающий около 20 % жизни, содержит не 20 %, а около 20,8 % браков, самое большее 21,5 %. Для предсказания даты брака конкретному человеку это бесполезно.
-- Чтобы надёжно отличить связь размером 0,0076 от нуля, стандартная ошибка должна быть около 0,0027 (отношение 2,8), а сейчас она 0,0039. Для этого нужно примерно вдвое больше браков, чем есть во всех наших данных (6 353), то есть около 13 тысяч.
+- The confirmatory test was not passed; the rule remains unconfirmed.
+- Three samples out of four give a difference of the same sign, and the pooled estimate sits right on the boundary: z = 1.93 against the usual boundary of 1.96. At the same time it is slightly inflated, because on the training part of Astro-Databank this variant was chosen as the best of four.
+- Even if the link is real, its size is known: a period that takes up about 20% of life contains not 20% but about 20.8% of marriages, at most 21.5%. For predicting the date of marriage for a particular person this is useless.
+- To reliably distinguish a link of size 0.0076 from zero, the standard error must be about 0.0027 (a ratio of 2.8), and at present it is 0.0039. This requires roughly twice as many marriages as there are in all our data (6,353), that is, about 13 thousand.
