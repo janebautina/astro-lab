@@ -20,3 +20,15 @@ experiment,registration,test,rule,people,events,observed,expected,difference,p_v
 22,osf.io/8bwyt,C3,Registered on OSF. Numerology: path number 7 for scientists,1207,null,0.1077,0.1109,-0.0032,0.6523,0.0033,false
 22,osf.io/8bwyt,C4,Registered on OSF. Numerology: path number 8 for executives,687,null,0.1208,0.1112,+0.0096,0.2246,0.0033,false
 23,osf.io/2gjfq,A1,"Registered on OSF. Numerology: award in personal year 8, third sample (Wikidata)",255896,456977,0.1109,0.1111,-0.0002,0.6870,0.01,false
+24,osf.io/mnqpv,W1,Registered on OSF. Numerology: death in personal year 9 (Wikidata),1854883,1854883,0.1109,0.1111,-0.0002,0.8003,0.00417,false
+24,osf.io/mnqpv,W2,Registered on OSF. Numerology: marriage in personal year 2 or 6 (Wikidata),156283,175593,0.2211,0.2222,-0.0011,0.8683,0.00417,false
+24,osf.io/mnqpv,W3,Registered on OSF. Numerology: birth of a child in personal year 3 or 6 (Wikidata),245139,467503,0.2230,0.2222,+0.0008,0.0822,0.00417,false
+24,osf.io/mnqpv,W4,"Registered on OSF. Four Pillars: marriage, year branch in six-harmony with day branch (Wikidata)",104051,113445,0.0842,0.0834,+0.0009,0.1520,0.00417,false
+24,osf.io/mnqpv,W5,"Registered on OSF. Four Pillars: death, year branch clashes with day branch (Wikidata)",1707327,1707327,0.0829,0.0833,-0.0004,0.9784,0.00417,false
+24,osf.io/mnqpv,W6,"Registered on OSF. Nine Star Ki: marriage, palace 4 or 7 (Wikidata)",104051,113445,0.2189,0.2176,+0.0013,0.0531,0.00417,false
+24,osf.io/mnqpv,W7,"Registered on OSF. Nine Star Ki: death, palace 1 or 5 (Wikidata)",1707327,1707327,0.2226,0.2225,+0.0001,0.2947,0.00417,false
+24,osf.io/mnqpv,W8,"Registered on OSF. Nine Star Ki: award, palace 9 (Wikidata)",64908,98322,0.1092,0.1091,+0.0001,0.4392,0.00417,false
+24,osf.io/mnqpv,W9,Registered on OSF. Jyotish: death in Sade Sati (Wikidata),151539,151539,0.2491,0.2500,-0.0009,0.7921,0.00417,false
+24,osf.io/mnqpv,W10,"Registered on OSF. Western: death, Saturn in hard aspect to natal Sun (Wikidata)",1707327,1707327,0.1113,0.1111,+0.0002,0.2222,0.00417,false
+24,osf.io/mnqpv,W11,"Registered on OSF. Western: marriage, Jupiter within 8 deg of natal Venus (Wikidata)",104051,113445,0.0443,0.0445,-0.0002,0.6294,0.00417,false
+24,osf.io/mnqpv,W12,"Registered on OSF. Western: award, Jupiter within 8 deg of natal Sun (Wikidata)",64908,98322,0.0448,0.0446,+0.0002,0.3779,0.00417,false

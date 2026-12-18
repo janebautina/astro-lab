@@ -165,3 +165,17 @@ on conflict (experiment, variant, sample) do update set observed=excluded.observ
 insert into experiment_results values
 ('2026-12-18_registered_award_year8','A1','Registered on OSF. Numerology: award in personal year 8, third sample (Wikidata)','new',255896,456977,0.1109,0.1111,0.6870,0.01,false)
 on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_registered_wikidata_dates','W1','Registered on OSF. Numerology: death in personal year 9 (Wikidata)','new',1854883,1854883,0.1109,0.1111,0.8003,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W2','Registered on OSF. Numerology: marriage in personal year 2 or 6 (Wikidata)','new',156283,175593,0.2211,0.2222,0.8683,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W3','Registered on OSF. Numerology: birth of a child in personal year 3 or 6 (Wikidata)','new',245139,467503,0.2230,0.2222,0.0822,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W4','Registered on OSF. Four Pillars: marriage, year branch in six-harmony with day branch (Wikidata)','new',104051,113445,0.0842,0.0834,0.1520,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W5','Registered on OSF. Four Pillars: death, year branch clashes with day branch (Wikidata)','new',1707327,1707327,0.0829,0.0833,0.9784,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W6','Registered on OSF. Nine Star Ki: marriage, palace 4 or 7 (Wikidata)','new',104051,113445,0.2189,0.2176,0.0531,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W7','Registered on OSF. Nine Star Ki: death, palace 1 or 5 (Wikidata)','new',1707327,1707327,0.2226,0.2225,0.2947,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W8','Registered on OSF. Nine Star Ki: award, palace 9 (Wikidata)','new',64908,98322,0.1092,0.1091,0.4392,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W9','Registered on OSF. Jyotish: death in Sade Sati (Wikidata)','new',151539,151539,0.2491,0.2500,0.7921,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W10','Registered on OSF. Western: death, Saturn in hard aspect to natal Sun (Wikidata)','new',1707327,1707327,0.1113,0.1111,0.2222,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W11','Registered on OSF. Western: marriage, Jupiter within 8 deg of natal Venus (Wikidata)','new',104051,113445,0.0443,0.0445,0.6294,0.00417,false),
+('2026-12-18_registered_wikidata_dates','W12','Registered on OSF. Western: award, Jupiter within 8 deg of natal Sun (Wikidata)','new',64908,98322,0.0448,0.0446,0.3779,0.00417,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;

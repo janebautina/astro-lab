@@ -1,0 +1,19 @@
+REGISTERED ANALYSIS on Wikidata people
+death: fetched: 2130548; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 203780; excluded: more than one birth date: 34424; excluded: born on 1 January (placeholder dates): 13554; excluded: matched to OGDB by identifier: 11569; people kept: 1867221
+marriage: fetched: 169992; excluded: more than one birth date: 2947; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 9395; excluded: matched to OGDB by identifier: 678; excluded: born on 1 January (placeholder dates): 558; people kept: 156414
+child: fetched: 267922; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 14299; excluded: more than one birth date: 5180; excluded: born on 1 January (placeholder dates): 1193; excluded: matched to OGDB by identifier: 1605; people kept: 245645
+award: fetched: 293464; excluded: same birth date and family name as an ADB or OGDB record, or no English label: 24144; excluded: more than one birth date: 6000; excluded: born on 1 January (placeholder dates): 3246; excluded: matched to OGDB by identifier: 3137; people kept: 256937
+threshold p < 0.00417; material if observed / expected >= 1.02
+test | people | events | observed | expected | difference | sd | 95% interval | ratio | p (one-sided) | outcome | cohort: expected | cohort: p
+W1 death: personal year 9 | 1854883 | 1854883 | 0.1109 | 0.1111 | -0.0002 | 0.0002 | -0.0006 to +0.0003 | 0.998 | 0.8003 | not confirmed | 0.1111 | 0.7896
+W2 marriage: personal year 2 or 6 | 156283 | 175593 | 0.2211 | 0.2222 | -0.0011 | 0.0010 | -0.0031 to +0.0008 | 0.995 | 0.8683 | not confirmed | 0.2222 | 0.8710
+W3 childbirth: personal year 3 or 6 | 245139 | 467503 | 0.2230 | 0.2222 | +0.0008 | 0.0006 | -0.0003 to +0.0019 | 1.004 | 0.0822 | not confirmed | 0.2222 | 0.0864
+W4 marriage: year branch in six-harmony with day branch | 104051 | 113445 | 0.0842 | 0.0834 | +0.0009 | 0.0008 | -0.0008 to +0.0025 | 1.010 | 0.1520 | not confirmed | 0.0834 | 0.1503
+W5 death: year branch clashes with day branch | 1707327 | 1707327 | 0.0829 | 0.0833 | -0.0004 | 0.0002 | -0.0008 to -0.0000 | 0.995 | 0.9784 | not confirmed | 0.0833 | 0.9783
+W6 marriage: nine palaces, palace 4 or 7 | 104051 | 113445 | 0.2189 | 0.2176 | +0.0013 | 0.0008 | -0.0003 to +0.0028 | 1.006 | 0.0531 | not confirmed | 0.2176 | 0.0487
+W7 death: nine palaces, palace 1 or 5 | 1707327 | 1707327 | 0.2226 | 0.2225 | +0.0001 | 0.0002 | -0.0003 to +0.0005 | 1.001 | 0.2947 | not confirmed | 0.2225 | 0.2977
+W8 award: nine palaces, palace 9 | 64908 | 98322 | 0.1092 | 0.1091 | +0.0001 | 0.0006 | -0.0011 to +0.0013 | 1.001 | 0.4392 | not confirmed | 0.1091 | 0.4332
+W9 death: Sade Sati | 151539 | 151539 | 0.2491 | 0.2500 | -0.0009 | 0.0011 | -0.0031 to +0.0013 | 0.996 | 0.7921 | not confirmed | 0.2484 | 0.2634
+W10 death: Saturn in hard aspect to natal Sun | 1707327 | 1707327 | 0.1113 | 0.1111 | +0.0002 | 0.0002 | -0.0003 to +0.0007 | 1.002 | 0.2222 | not confirmed | 0.1111 | 0.2149
+W11 marriage: Jupiter within 8 deg of natal Venus | 104051 | 113445 | 0.0443 | 0.0445 | -0.0002 | 0.0006 | -0.0014 to +0.0010 | 0.996 | 0.6294 | not confirmed | 0.0445 | 0.6112
+W12 award: Jupiter within 8 deg of natal Sun | 64908 | 98322 | 0.0448 | 0.0446 | +0.0002 | 0.0007 | -0.0011 to +0.0016 | 1.005 | 0.3779 | not confirmed | 0.0446 | 0.3996
