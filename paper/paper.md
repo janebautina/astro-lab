@@ -1,4 +1,4 @@
-# Pre-registered permutation tests of Vedic astrology, the Gauquelin sector effect, Chinese Four Pillars and numerology on 85,000 timed births
+# Pre-registered permutation tests of Vedic and Western astrology, the Gauquelin sector effect, Chinese Four Pillars, Nine Star Ki and numerology on 85,000 timed births
 
 **Evgeniya Bautina**
 
@@ -6,7 +6,7 @@
 
 ## Abstract
 
-We tested whether four divinatory systems predict dated life events or occupation better than chance: Vedic astrology (Jyotish), the Gauquelin planetary sector effect, the Chinese Four Pillars (BaZi) and Pythagorean numerology. Two sources of timed births were used: the Open Gauquelin Database (24,539 records) and a licensed export of Astro-Databank (73,034 public figures, 61,554 with birth times rated AA or A). Life events came from Astro-Databank, Wikidata and Wikipedia; events from Wikipedia were extracted with a language model and spot-checked by hand. Every rule and its hit criterion were written down before computation. Timing rules were tested by reassigning each person's set of event ages to another person's chart; natal features were tested by exchanging birth dates within an occupational group. Seventeen experiments covered the Vimshottari period rules for death, career, marriage and children, the Jupiter–Saturn double transit, divisional charts, Venus periods, Sade Sati, a free scan of 792 timing features, a free scan of 22,080 group-by-feature combinations, the six classical Gauquelin claims, BaZi annual and ten-year luck pillars, and the numerological personal year and life path number. No rule passed its pre-registered threshold. The Gauquelin Mars effect was reproduced in Gauquelin's own series of sports champions (20.7% in key sectors against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). Samples were large enough to exclude effects of about one percentage point for death and two for marriage.
+We tested whether six divinatory systems predict dated life events or occupation better than chance: Vedic astrology (Jyotish), Western astrology, the Gauquelin planetary sector effect, the Chinese Four Pillars (BaZi), Nine Star Ki and Pythagorean numerology. Two sources of timed births were used: the Open Gauquelin Database (24,539 records) and a licensed export of Astro-Databank (73,034 public figures, 61,554 with birth times rated AA or A). Life events came from Astro-Databank, Wikidata and Wikipedia; events from Wikipedia were extracted with a language model and spot-checked by hand. Every rule and its hit criterion were written down before computation. Timing rules were tested by reassigning each person's set of event ages to another person's chart; natal features were tested by exchanging birth dates within an occupational group. Nineteen experiments covered the Vimshottari period rules for death, career, marriage and children, the Jupiter–Saturn double transit, divisional charts, Venus periods, Sade Sati, a free scan of 792 timing features, a free scan of 22,080 group-by-feature combinations, the six classical Gauquelin claims, BaZi annual and ten-year luck pillars, the numerological personal year and life path number, the Nine Star Ki yearly palace, and Western transits of Jupiter and Saturn, angular houses and Sun-sign elements. No rule passed its pre-registered threshold. The Gauquelin Mars effect was reproduced in Gauquelin's own series of sports champions (20.7% in key sectors against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). Samples were large enough to exclude effects of about one percentage point for death and two for marriage.
 
 ## 1. Introduction
 
@@ -14,7 +14,7 @@ Astrological traditions make two kinds of testable claims. Timing claims state t
 
 Vedic timing rules have rarely been tested on large samples with a control that respects the age structure of life events. Planetary periods differ in length and people marry, are appointed and die at characteristic ages, so raw frequencies of events by period reflect arithmetic and demography. This study uses permutation controls that hold those factors fixed.
 
-The same data and controls were then applied to two unrelated systems that also derive predictions from the birth moment: the Chinese Four Pillars, which use the sexagenary calendar, and Pythagorean numerology, which uses digit sums of the birth date. They serve both as tests in their own right and as a check that the null results for astrology are not peculiar to one tradition.
+The same data and controls were then applied to other systems that also derive predictions from the birth moment: Western astrology with the tropical zodiac, the Chinese Four Pillars, which use the sexagenary calendar, Nine Star Ki, which uses a nine-year cycle on the Lo Shu square, and Pythagorean numerology, which uses digit sums of the birth date. They serve both as tests in their own right and as a check that the null results for astrology are not peculiar to one tradition.
 
 ## 2. Data
 
@@ -38,11 +38,15 @@ OGDB people: dated events from Wikidata (39,402) and from Wikipedia articles (51
 
 Positions were computed with the Swiss Ephemeris, Lahiri ayanamsa, true lunar node and whole-sign houses. Vimshottari periods were computed from the Moon's longitude with a 365.25-day year. For 20,000 ADB records the tropical Sun sign and ascendant sign computed here were compared with those published by the source; both agreed in all 20,000.
 
-### 3.2 Four Pillars and numerology
+### 3.2 Four Pillars, Nine Star Ki, numerology and Western astrology
 
 **Four Pillars.** The day pillar is the position of the birth day in the sexagenary cycle, with the day starting at 23:00 local mean solar time. Years start at Lichun (solar longitude 315°) and months at the twelve solar terms at 315° + 30°k. The day master is the element of the day stem. The spouse star is the element the day master controls (men) or the element that controls it (women); the spouse palace is the day branch. Luck pillars proceed from the month pillar, forward for men born in yang years and women born in yin years and backward otherwise; the first begins at an age equal to one year per three days between birth and the next (forward) or previous (backward) solar term, and each lasts ten years. Calendar formulas were checked against known pillars (1 January 2000: day Wu-Wu, month Bing-Zi; February 2024: year Jia-Chen, month Bing-Yin).
 
 **Numerology.** The life path number is the digit sum of the Gregorian birth day, month and year reduced to 1–9. The personal year is the digit sum of the birth day, birth month and the calendar year of the event, reduced to 1–9. Master numbers were not treated separately.
+
+**Nine Star Ki.** The star of a year (starting at Lichun) is 9 for 2000 and decreases by one each year. In a year with star C at the centre, the palace with Lo Shu number p holds star (C + p − 5) mod 9. A person's natal year star therefore stands in the centre in the birth year and advances one palace per year.
+
+**Western astrology.** Tropical longitudes, Placidus ascendant and midheaven. A transit conjunction is a separation within the stated orb; hard aspects are conjunction, square and opposition. House position was taken from the diurnal arc as in the Gauquelin analysis (sectors 34–36 for the 1st house, 7–9 for the 10th).
 
 ### 3.3 Pre-registration
 
@@ -152,6 +156,38 @@ Event counts are those of the annual-pillar experiment; the luck-pillar experime
 
 None of the ten tests passed the threshold of 0.005. Prizes were least frequent in personal year 8, the year numerology associates with recognition. An exploratory scan of 219 categories by nine life path numbers (1,971 combinations) gave 5 values with |z| > 3 against 5.3 expected and 51 with |z| > 2 against 89.7 expected; the shortfall of moderate deviations was not explained. The largest value was |z| = 4.01, which has probability 0.113 of arising by chance among 1,971 tests.
 
+### 4.8 Nine Star Ki
+
+**Table 5. Nine Star Ki: share of events in years when the natal year star stands in the stated palace (52,928 people, threshold 0.01).**
+
+| Test | Events | Observed | Expected | p |
+|---|---|---|---|---|
+| Marriage, palace 4 or 7 | 4,336 | 0.2184 | 0.2141 | 0.1458 |
+| Death, palace 1 or 5 | 23,556 | 0.2215 | 0.2231 | 0.8131 |
+| Hardship, palace 1 or 5 | 6,073 | 0.2238 | 0.2284 | 0.8937 |
+| New job or rise in status, palace 3 or 6 | 1,685 | 0.2214 | 0.2290 | 0.8842 |
+| Prize, palace 9 | 1,498 | 0.1021 | 0.1062 | 0.7949 |
+
+None passed. Because the palace is determined almost entirely by age, the permutation control, which preserves age, tests only whether counting years by this method adds anything beyond age; it does not.
+
+### 4.9 Western astrology
+
+**Table 6. Western astrology (nine confirmatory tests, threshold 0.0056).**
+
+| Test | n | Observed | Expected | p |
+|---|---|---|---|---|
+| Marriage, transiting Jupiter within 8° of natal Venus or the descendant | 4,336 events | 0.0830 | 0.0866 | 0.8104 |
+| Death, transiting Saturn in hard aspect (5°) to natal Sun or Moon | 23,556 events | 0.2122 | 0.2096 | 0.1570 |
+| Hardship, same condition | 6,073 events | 0.2085 | 0.2098 | 0.5936 |
+| New job or rise in status, transiting Jupiter within 8° of natal midheaven or Sun | 1,685 events | 0.0944 | 0.0862 | 0.1290 |
+| Prize, same condition | 1,498 events | 0.0968 | 0.0865 | 0.0973 |
+| Athletes, Mars in the 1st or 10th house | 9,047 people | 0.1721 | 0.1723 | 0.5266 |
+| Military, Mars in the 1st or 10th house | 3,913 people | 0.1722 | 0.1738 | 0.6104 |
+| Politicians, Jupiter in the 1st or 10th house | 8,062 people | 0.1693 | 0.1681 | 0.3905 |
+| Scientists, Saturn in the 1st or 10th house | 2,921 people | 0.1630 | 0.1672 | 0.7401 |
+
+None passed. As a descriptive comparison, the share of Sun signs of the element conventionally linked to each group was compared with other people in the database born in the same 20-year intervals: athletes, fire, 0.2502 against 0.2506; military, fire, 0.2453 against 0.2458; actors, fire, 0.2533 against 0.2495; writers, air, 0.2539 against 0.2520; scientists, earth, 0.2544 against 0.2463 (largest z = 1.01). This comparison does not separate astrology from seasonality of births.
+
 ## 5. Deviations from protocol
 
 1. Experiment 8: the first run stopped with an error before printing any result, because some ADB event dates imply ages above 110 years. A rule discarding such events was added and recorded before results were obtained.
@@ -164,6 +200,7 @@ None of the ten tests passed the threshold of 0.005. Prizes were least frequent 
 - Only simple forms of the rules were tested. Planetary strength, yogas, aspects, counting from the Moon, the third level of periods and combinations of conditions were not.
 - For the Four Pillars, the strength of the day master, the useful element, hidden stems and the hour pillar were not used, and schools differ on when luck pillars begin. For numerology, name numbers and master numbers were not tested, and the personal year was counted from 1 January.
 - The Four Pillars tradition developed in East Asia; the subjects here are mostly European and American.
+- For Western astrology, progressions, solar returns, natal aspects, house rulers and transits of Uranus, Neptune and Pluto were not tested. For Nine Star Ki only the yearly star was tested, without the sex-dependent Chinese variant.
 - Subjects are well-known people, mostly European and American, born in the 19th and 20th centuries. Career events are concentrated among politicians and military officers.
 - ADB categories and events were assigned by its editors. Categories are broader than Gauquelin's criterion of eminence.
 - The held-out parts were reused for different hypotheses in later experiments; each reuse is stated in the corresponding protocol.
@@ -173,7 +210,7 @@ None of the ten tests passed the threshold of 0.005. Prizes were least frequent 
 
 ## 7. Conclusion
 
-Across seventeen pre-registered experiments on up to 60,101 timed births, no rule of Vedic astrology, no Gauquelin claim, no Four Pillars relation and no numerological rule predicted life events or occupation above chance at its pre-registered threshold. Samples were large enough to exclude effects of about one percentage point for death and two for marriage. The Gauquelin effect is present in his published series and absent in independent data of larger size. Four systems built on different calendars and different arithmetic gave the same result, which is the pattern expected if the birth moment carries no information about the events tested.
+Across nineteen pre-registered experiments on up to 60,101 timed births, no rule of Vedic or Western astrology, no Gauquelin claim, no Four Pillars relation, no Nine Star Ki palace and no numerological rule predicted life events or occupation above chance at its pre-registered threshold. Samples were large enough to exclude effects of about one percentage point for death and two for marriage. The Gauquelin effect is present in his published series and absent in independent data of larger size. Six systems built on different calendars and different arithmetic gave the same result, which is the pattern expected if the birth moment carries no information about the events tested.
 
 ## Data and code availability
 

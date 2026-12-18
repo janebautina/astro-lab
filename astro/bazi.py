@@ -66,3 +66,21 @@ def month_and_luck(jd_ut, year_stem, male):
     else:
         days = jd_ut - swe.solcross_ut((315 + 30 * m) % 360, jd_ut - 32, swe.FLG_MOSEPH)
     return index, (1 if forward else -1), days / 3 * 365.25
+
+
+def lichun_year(jd_ut):
+    """Номер года по личунь (год начинается при долготе Солнца 315 градусов)."""
+    return _Y0 - 1 + np.searchsorted(LICHUN, jd_ut, side="right")
+
+
+def nine_star(year):
+    """Звезда года в методе девяти дворцов: 2000 -> 9, 2024 -> 3; каждый год на единицу меньше."""
+    return (10 - year % 9) % 9 + 1
+
+
+def nine_palace(birth_year, event_year):
+    """Дворец (число Ло-шу 1..9), в котором звезда года рождения стоит в год события.
+
+    В год со звездой C в центре дворец p занимает звезда (C + p - 5) mod 9.
+    """
+    return (nine_star(birth_year) - nine_star(event_year) + 4) % 9 + 1

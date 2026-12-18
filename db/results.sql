@@ -118,3 +118,21 @@ insert into experiment_results values
 ('2026-12-18_numerology','P3','Нумерология: число жизненного пути 7 у учёных','new',2921,null,0.1099,0.1109,0.5799,0.005,false),
 ('2026-12-18_numerology','P4','Нумерология: число жизненного пути 8 у предпринимателей','new',4778,null,0.1116,0.1110,0.4603,0.005,false)
 on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_nine_palaces','K1','Девять дворцов: брак в год дворца 4 или 7','new',3729,4336,0.2184,0.2141,0.1458,0.01,false),
+('2026-12-18_nine_palaces','K2','Девять дворцов: смерть в год дворца 1 или 5','new',23556,23556,0.2215,0.2231,0.8131,0.01,false),
+('2026-12-18_nine_palaces','K3','Девять дворцов: тяжёлые события в год дворца 1 или 5','new',3993,6073,0.2238,0.2284,0.8937,0.01,false),
+('2026-12-18_nine_palaces','K4','Девять дворцов: работа и положение в год дворца 3 или 6','new',1334,1685,0.2214,0.2290,0.8842,0.01,false),
+('2026-12-18_nine_palaces','K5','Девять дворцов: премия в год дворца 9','new',1220,1498,0.1021,0.1062,0.7949,0.01,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_western','W1','Западная астрология: брак при транзите Юпитера у Венеры или десцендента','new',3729,4336,0.0830,0.0866,0.8104,0.0056,false),
+('2026-12-18_western','W2','Западная астрология: смерть при напряжённом аспекте Сатурна к Солнцу или Луне','new',23556,23556,0.2122,0.2096,0.1570,0.0056,false),
+('2026-12-18_western','W3','Западная астрология: тяжёлые события при напряжённом аспекте Сатурна к Солнцу или Луне','new',3993,6073,0.2085,0.2098,0.5936,0.0056,false),
+('2026-12-18_western','W4','Западная астрология: работа и положение при транзите Юпитера у MC или Солнца','new',1334,1685,0.0944,0.0862,0.1290,0.0056,false),
+('2026-12-18_western','W5','Западная астрология: премия при транзите Юпитера у MC или Солнца','new',1220,1498,0.0968,0.0865,0.0973,0.0056,false),
+('2026-12-18_western','H1','Западная астрология: Марс в доме 1 или 10 у спортсменов','new',9047,null,0.1721,0.1723,0.5266,0.0056,false),
+('2026-12-18_western','H2','Западная астрология: Марс в доме 1 или 10 у военных','new',3913,null,0.1722,0.1738,0.6104,0.0056,false),
+('2026-12-18_western','H3','Западная астрология: Юпитер в доме 1 или 10 у политиков','new',8062,null,0.1693,0.1681,0.3905,0.0056,false),
+('2026-12-18_western','H4','Западная астрология: Сатурн в доме 1 или 10 у учёных','new',2921,null,0.1630,0.1672,0.7401,0.0056,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
