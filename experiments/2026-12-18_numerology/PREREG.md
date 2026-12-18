@@ -23,7 +23,7 @@ Western ("Pythagorean") numerology. Its two main claims:
 |---|---|---|---|
 | N1 | Marriage | 2 or 6 | 2 is union, 6 is love, family |
 | N2 | Own death | 9 | 9 is completion |
-| N3 | Severe events during life | 9 | 9 is losses and partings |
+| N3 | Hardship events during life | 9 | 9 is losses and partings |
 | N4 | New job, rise in position | 1 or 8 | 1 is beginning, 8 is power and success |
 | N5 | Prize | 8 | 8 is recognition, award |
 | N6 | Birth of a child | 3 or 6 | 3 is fertility, 6 is family |

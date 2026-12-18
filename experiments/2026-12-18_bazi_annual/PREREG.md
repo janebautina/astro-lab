@@ -21,17 +21,17 @@ Four Pillars (BaZi) claims that the years in which the pillar of the year enters
 | Code | Event | Hit |
 |---|---|---|
 | Z1 | Marriage | The element of the year stem or the main element of the year branch coincides with the spouse star |
-| Z2 | Marriage | The year branch forms a combination (liu he) with the day branch |
+| Z2 | Marriage | The year branch forms a six-harmony combination (liu he) with the day branch |
 | Z3 | Marriage | The year branch clashes (chong) with the day branch |
-| Z4 | Severe events during life | The year branch clashes with the day branch |
+| Z4 | Hardship events during life | The year branch clashes with the day branch |
 | Z5 | Own death | The year branch clashes with the day branch |
-| Z6 | Severe events during life and own death, together | "Heaven controls, Earth clashes": the year stem equals the day stem plus 6, and the year branch clashes with the day branch |
+| Z6 | Hardship events during life and own death, together | "Heaven controls, Earth clashes": the year stem equals the day stem plus 6, and the year branch clashes with the day branch |
 
 Six tests, threshold with the Bonferroni correction p < 0.0083, p one-sided.
 
 ## Data and control
 
-Astro-Databank, the same 52,928 people and the same events as in experiment 14 (marriage: 3,729 people, 4,336 events; severe events: 3,993 people, 6,073 events; death: 23,556).
+Astro-Databank, the same 52,928 people and the same events as in experiment 14 (marriage: 3,729 people, 4,336 events; hardship events: 3,993 people, 6,073 events; death: 23,556).
 
 Control: a person's set of event ages is transferred to the chart of another person; the year of the event is then different, while the age is the same. 10,000 permutations, seed 20261218.
 

@@ -76,7 +76,7 @@ Gauquelin claimed that the link is visible only with natural births. The test wa
 - **Outside his sample there is no link.** For 7,591 independent athletes it is 0.1711 against 0.1745. With a standard deviation of 0.0042, Gauquelin's difference (+0.036) would have given a deviation of more than eight standard deviations.
 - **The explanations "the wrong people" and "the wrong births" do not rescue it.** For eminent athletes the difference is negative; for those born before 1950 it is +0.0037 with p = 0.3168.
 - **The probable cause is the selection of people into Gauquelin's sample.** Our data do not prove this by themselves: they show only that the link is present in his series and absent outside them. What exactly made his series different cannot be established from these data.
-- **Military men and Mars** are the only group with an excess in the expected direction (p = 0.0951; with the extended sectors 0.0221). The threshold was not passed.
+- **Military personnel and Mars** are the only group with an excess in the expected direction (p = 0.0951; with the extended sectors 0.0221). The threshold was not passed.
 
 ## Limitations
 

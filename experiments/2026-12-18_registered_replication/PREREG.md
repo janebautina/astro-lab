@@ -19,7 +19,7 @@ Only records on which these rules have never been computed: public people of Ast
 | R1 | Marriage | Personal year 2 or 6 |
 | R2 | Death | Personal year 9 |
 | R3 | Prize, award | Personal year 8 |
-| R4 | Death | The branch of the year opposes the branch of the birth day |
+| R4 | Death | The branch of the year clashes with the branch of the birth day |
 | R5 | Death | Transiting Saturn in conjunction, square or opposition to the natal Sun, orb 5° |
 
 Control: the set of event ages is transferred to another person from the same source, 10,000 permutations, seed 20270101. Threshold p < 0.01 (five tests), one-sided p.

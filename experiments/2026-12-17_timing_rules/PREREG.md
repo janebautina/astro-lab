@@ -70,5 +70,5 @@ Statistic: the proportion of events with a hit. The p-value is one-sided (the ru
 ## Limitations
 
 - The D10 and D7 lagna changes every few minutes of birth time; with an inaccurate time variants C3 and B3 lose their force.
-- Appointments are found mainly among politicians and military men.
+- Appointments are found mainly among politicians and military personnel.
 - A negative result is recorded in `RESULT.md` in the same way as a positive one.

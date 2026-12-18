@@ -6,7 +6,7 @@ Written on 18.12.2026, before the calculation. Up to this point only the number 
 
 ## Gauquelin's claim
 
-For eminent people of certain professions, "their" celestial body is found at the moment of birth right after rising or right after upper culmination more often than usual: Mars for athletes and military men, Jupiter for actors and politicians, Saturn for scientists, the Moon for writers.
+For eminent people of certain professions, "their" celestial body is found at the moment of birth right after rising or right after upper culmination more often than usual: Mars for athletes and military personnel, Jupiter for actors and politicians, Saturn for scientists, the Moon for writers.
 
 ## Sectors
 
@@ -18,7 +18,7 @@ Cross-check of the fast calculation against the Swiss Ephemeris function on 1,50
 
 **Independent sample (main).** Astro-Databank, public figures with a rating of AA or A (the conditions of experiment 12), except those who were collected by Gauquelin (collector field) and those who were found in the Gauquelin database. These people did not take part in Gauquelin's discovery.
 
-**Gauquelin's original data (for comparison).** The Gauquelin database, series A1 (athletes), A2 (scientists and physicians), A3 (military men), A5 (actors and politicians), A6 (writers), records with a chart.
+**Gauquelin's original data (for comparison).** The Gauquelin database, series A1 (athletes), A2 (scientists and physicians), A3 (military personnel), A5 (actors and politicians), A6 (writers), records with a chart.
 
 ## Tests on the independent sample
 

@@ -11,7 +11,7 @@ People of the Open Gauquelin Database (OGDB): 10,736. Permutations: 10,000. Thre
 |---|---|---|---|---|---|---|---|---|
 | G1 | death, Sade Sati | 9153 | 0.2489 | 0.2503 | −0.0014 | −0.0103 … +0.0075 | 0.6291 | not confirmed |
 | G2 | misfortune, Sade Sati | 1043 | 0.2454 | 0.2527 | −0.0072 | −0.0385 … +0.0241 | 0.6824 | not confirmed |
-| G3 | marriage, combination of the year and day branches | 1619 | 0.0852 | 0.0834 | +0.0018 | −0.0119 … +0.0156 | 0.4131 | not confirmed |
+| G3 | marriage, six-harmony combination of the year and day branches | 1619 | 0.0852 | 0.0834 | +0.0018 | −0.0119 … +0.0156 | 0.4131 | not confirmed |
 | G4 | misfortune, clash of branches | 1043 | 0.0901 | 0.0837 | +0.0065 | −0.0112 … +0.0241 | 0.2513 | not confirmed |
 | G5 | marriage, Jupiter at Venus or the descendant | 1619 | 0.0939 | 0.0867 | +0.0072 | −0.0068 … +0.0212 | 0.1672 | not confirmed |
 | G6 | misfortune, Saturn to the Sun or Moon | 1043 | 0.2186 | 0.2121 | +0.0065 | −0.0191 … +0.0321 | 0.3192 | not confirmed |

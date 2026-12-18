@@ -6,13 +6,13 @@ The calculation was carried out on 18.12.2026 according to `PREREG.md` without d
 
 ## Conclusion
 
-Neither of the two confirmatory tests passed the threshold p < 0.025. There are no more deaths in Sade Sati than at other times. There are slightly more adverse events during life (+0.0097), but this is within the range of chance.
+Neither of the two confirmatory tests passed the threshold p < 0.025. There are no more deaths in Sade Sati than at other times. There are slightly more hardship events during life (+0.0097), but this is within the range of chance.
 
 ## Sade Sati (Saturn in the 12th, 1st or 2nd sign from the Moon)
 
 | Event | People | Events | Observed proportion | Under permutations | Difference | Std. deviation | p |
 |---|---|---|---|---|---|---|---|
-| SS1. Adverse events during life, together | 3993 | 6073 | 0.2597 | 0.2500 | +0.0097 | 0.0073 | 0.0967 |
+| SS1. Hardship events during life, together | 3993 | 6073 | 0.2597 | 0.2500 | +0.0097 | 0.0073 | 0.0967 |
 | SS2. Own death | 23556 | 23556 | 0.2476 | 0.2497 | −0.0021 | 0.0028 | 0.7733 |
 | Death of a close relative | 1964 | 2607 | 0.2505 | 0.2494 | +0.0011 | 0.0087 | 0.4582 |
 | Health | 740 | 906 | 0.2594 | 0.2516 | +0.0077 | 0.0156 | 0.3211 |
@@ -27,7 +27,7 @@ The p value is one-sided: a proportion not smaller than the observed one.
 
 | Event | Observed proportion | Under permutations | p |
 |---|---|---|---|
-| Adverse events during life | 0.0830 | 0.0833 | 0.5283 |
+| Hardship events during life | 0.0830 | 0.0833 | 0.5283 |
 | Own death | 0.0815 | 0.0832 | 0.8277 |
 | Divorce | 0.1035 | 0.0838 | 0.0767 |
 | Marriage | 0.0821 | 0.0826 | 0.5596 |
@@ -37,7 +37,7 @@ The p value is one-sided: a proportion not smaller than the observed one.
 
 - **Death.** On 23,556 deaths the proportion is 0.2476 against an expected 0.2497. The standard deviation is 0.0028, that is, a difference of one percentage point would certainly have been visible. It is not there.
 - **Good events.** There are as many marriages in Sade Sati as at other times (0.2475 against 0.2478). There are slightly fewer prizes (0.2450 against 0.2525), but this is within the range of chance. Sade Sati did not prevent people from marrying and receiving awards.
-- **Adverse events.** All five kinds gave a difference in the direction of the tradition, but none goes beyond the range of chance. The overall difference of +0.0097 means: instead of 25 adverse events out of a hundred, about 26 fall on Sade Sati.
+- **Hardship events.** All five kinds gave a difference in the direction of the tradition, but none goes beyond the range of chance. The overall difference of +0.0097 means: instead of 25 hardship events out of a hundred, about 26 fall on Sade Sati.
 - **Divorce** stands out more than the others (0.2841 against 0.2516, p = 0.0598), but there are only 454 events, and this is one of eight descriptive numbers. It is a candidate for testing on other data, not a finding.
 
 ## What was not tested

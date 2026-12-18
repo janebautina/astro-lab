@@ -21,7 +21,7 @@ Western astrology: tropical zodiac, Placidus houses, transits to points of the b
 |---|---|---|
 | W1 | Marriage | Transiting Jupiter no farther than 8° from natal Venus or from the descendant |
 | W2 | Own death | Transiting Saturn in a hard aspect to the natal Sun or Moon, orb 5° |
-| W3 | Adverse events during life | Same |
+| W3 | Hardship events during life | Same |
 | W4 | New job, rise in status | Transiting Jupiter no farther than 8° from the natal MC or Sun |
 | W5 | Prize | Same |
 

@@ -35,7 +35,7 @@ If the owner meant a different method (qi men dun jia or zi wei dou shu), that w
 |---|---|---|
 | K1 | Marriage | 4 or 7 |
 | K2 | Own death | 1 or 5 |
-| K3 | Severe events during life | 1 or 5 |
+| K3 | Hardship events during life | 1 or 5 |
 | K4 | New job, rise in position | 3 or 6 |
 | K5 | Prize | 9 |
 

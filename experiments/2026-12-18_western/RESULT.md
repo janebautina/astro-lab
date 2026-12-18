@@ -14,7 +14,7 @@ None of the nine tests passed the threshold p < 0.0056. The smallest p is 0.0973
 |---|---|---|---|---|---|---|---|
 | W1. Marriage: Jupiter at Venus or the descendant | 3729 | 4336 | 0.0830 | 0.0866 | −0.0036 | 0.0042 | 0.8104 |
 | W2. Death: Saturn in a hard aspect to the Sun or Moon | 23556 | 23556 | 0.2122 | 0.2096 | +0.0027 | 0.0026 | 0.1570 |
-| W3. Adverse events: Saturn in a hard aspect to the Sun or Moon | 3993 | 6073 | 0.2085 | 0.2098 | −0.0014 | 0.0057 | 0.5936 |
+| W3. Hardship events: Saturn in a hard aspect to the Sun or Moon | 3993 | 6073 | 0.2085 | 0.2098 | −0.0014 | 0.0057 | 0.5936 |
 | W4. Job and status: Jupiter at the MC or the Sun | 1334 | 1685 | 0.0944 | 0.0862 | +0.0081 | 0.0069 | 0.1290 |
 | W5. Prize: Jupiter at the MC or the Sun | 1220 | 1498 | 0.0968 | 0.0865 | +0.0103 | 0.0075 | 0.0973 |
 

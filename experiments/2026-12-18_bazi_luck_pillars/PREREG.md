@@ -14,18 +14,18 @@ Luck pillars (da yun) are ten-year periods, the main method of prediction in Fou
 - Direction: a man born in a yang year and a woman born in a yin year go forward through the sexagenary cycle from the month pillar; otherwise backward.
 - Start of the first luck pillar: the number of days from birth to the next jie (when moving forward) or to the previous one (backward); three days count as one year. Each pillar lasts 10 years of 365.25 days.
 - Before the start of the first luck pillar, the month pillar is taken as the pillar in effect.
-- Day pillar, spouse star, combination, clash: as in experiment 15.
+- Day pillar, spouse star, six-harmony combination, clash: as in experiment 15.
 
 ## Tests
 
 | Code | Event | Hit |
 |---|---|---|
 | L1 | Marriage | The element of the stem or the main element of the branch of the luck pillar matches the spouse star |
-| L2 | Marriage | The branch of the luck pillar forms a combination with the day branch |
+| L2 | Marriage | The branch of the luck pillar forms a six-harmony combination with the day branch |
 | L3 | Marriage | The branch of the luck pillar clashes with the day branch |
-| L4 | Severe events during life | The branch of the luck pillar clashes with the day branch |
+| L4 | Hardship events during life | The branch of the luck pillar clashes with the day branch |
 | L5 | Own death | The branch of the luck pillar clashes with the day branch |
-| L6 | Severe events during life and own death, together | "Heaven suppresses, Earth clashes": the stem of the luck pillar equals the day stem plus 6, and the branch clashes with the day branch |
+| L6 | Hardship events during life and own death, together | "Heaven controls, Earth clashes": the stem of the luck pillar equals the day stem plus 6, and the branch clashes with the day branch |
 
 Six tests, Bonferroni-corrected threshold p < 0.0083, p one-sided.
 

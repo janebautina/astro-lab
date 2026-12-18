@@ -13,9 +13,9 @@ None of the six tests passed the threshold p < 0.0083. The smallest p equals 0.1
 | Test | People | Events | Observed proportion | Under permutations | Difference | Std. deviation | p |
 |---|---|---|---|---|---|---|---|
 | Z1. Marriage: spouse star in the year | 3729 | 4336 | 0.3526 | 0.3642 | −0.0116 | 0.0072 | 0.9494 |
-| Z2. Marriage: combination with the day branch | 3729 | 4336 | 0.0879 | 0.0834 | +0.0045 | 0.0042 | 0.1522 |
+| Z2. Marriage: six-harmony combination with the day branch | 3729 | 4336 | 0.0879 | 0.0834 | +0.0045 | 0.0042 | 0.1522 |
 | Z3. Marriage: clash with the day branch | 3729 | 4336 | 0.0846 | 0.0834 | +0.0012 | 0.0042 | 0.4000 |
-| Z4. Severe events: clash with the day branch | 3993 | 6073 | 0.0879 | 0.0833 | +0.0046 | 0.0040 | 0.1236 |
+| Z4. Hardship events: clash with the day branch | 3993 | 6073 | 0.0879 | 0.0833 | +0.0046 | 0.0040 | 0.1236 |
 | Z5. Death: clash with the day branch | 23556 | 23556 | 0.0810 | 0.0833 | −0.0023 | 0.0018 | 0.9007 |
 | Z6. Misfortunes and death: Heaven controls, Earth clashes | 25505 | 29579 | 0.0163 | 0.0166 | −0.0004 | 0.0008 | 0.6863 |
 
