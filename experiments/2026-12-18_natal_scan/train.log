@@ -1,0 +1,205 @@
+1 184 Diagnoses : Body Part Problems
+2 184 Diagnoses : Body Part Problems : Accident/Injury
+3 184 Diagnoses : Body Part Problems : Surgery
+4 184 Diagnoses : Major Diseases
+5 184 Diagnoses : Major Diseases : Cancer
+6 184 Diagnoses : Major Diseases : Heart disease/attack
+7 184 Diagnoses : Psychological
+8 184 Diagnoses : Psychological : Abuse Alcohol
+9 184 Diagnoses : Psychological : Abuse Drugs
+10 184 Family : Childhood
+11 184 Family : Childhood : Advantaged
+12 184 Family : Childhood : Family large
+13 184 Family : Childhood : Family noted
+14 184 Family : Childhood : Family traumatic event
+15 184 Family : Childhood : Order of birth
+16 184 Family : Childhood : Parents divorced
+17 184 Family : Childhood : Sibling circumstances
+18 184 Family : Parenting
+19 184 Family : Parenting : Kids - Noted
+20 184 Family : Parenting : Kids 1-3
+21 184 Family : Parenting : Kids more than 3
+22 184 Family : Parenting : Kids none
+23 184 Family : Relationship
+24 184 Family : Relationship : Marriage more than 15 Yrs
+25 184 Family : Relationship : Married late/never
+26 184 Family : Relationship : Mate - Noted
+27 184 Family : Relationship : Number of Divorces
+28 184 Family : Relationship : Number of Marriages
+29 184 Family : Relationship : Widowed
+30 184 Lifestyle : Financial
+31 184 Lifestyle : Financial : Gain - Financial success in field
+32 184 Lifestyle : Financial : Philanthropist
+33 184 Lifestyle : Financial : Wealthy
+34 184 Lifestyle : Home
+35 184 Lifestyle : Home : Expatriate
+36 184 Lifestyle : Social Life
+37 184 Lifestyle : Work
+38 184 Lifestyle : Work : Same Job more than 10 yrs
+39 184 Lifestyle : Work : Travel for work
+40 184 Lifestyle : Work : Work in team/ Tandem
+41 184 Notable : Awards
+42 184 Notable : Awards : Hall of Fame
+43 184 Notable : Awards : Medals
+44 184 Notable : Awards : Olympics
+45 184 Notable : Awards : Sports Championship
+46 184 Notable : Awards : Vocational award
+47 184 Notable : Book Collection
+48 184 Notable : Book Collection : American Book
+49 184 Notable : Book Collection : Culture Collection
+50 184 Notable : Book Collection : Occult/ Misc. Collection
+51 184 Notable : Book Collection : Profiles Of Women
+52 184 Notable : Extraordinary Talents
+53 184 Notable : Famous
+54 184 Notable : Famous : Criminal cases
+55 184 Notable : Famous : First in Field
+56 184 Notable : Famous : Founder/ originator
+57 184 Notable : Famous : Newsmaker
+58 184 Notable : Famous : Royal family
+59 184 Notable : Famous : Top 5% of Profession
+60 184 Passions : Criminal Perpetrator
+61 184 Passions : Criminal Perpetrator : Prison sentence
+62 184 Passions : Criminal Victim
+63 184 Passions : Criminal Victim : Homicide victim
+64 184 Passions : Sexuality
+65 184 Passions : Sexuality : Gay
+66 184 Personal : Birth
+67 184 Personal : Birth : Twin, triplet, etc.
+68 184 Personal : Death
+69 184 Personal : Death : Accidental
+70 184 Personal : Death : Illness/ Disease
+71 184 Personal : Death : Long life  more than 80 yrs
+72 184 Personal : Death : Short Life less than 29 Yrs
+73 184 Personal : Death : Suicide
+74 184 Personal : Misc.
+75 184 Personal : Misc. : Changed name
+76 184 Personal : Religion/Spirituality
+77 184 Personal : Religion/Spirituality : Western
+78 184 Traits : Body
+79 184 Traits : Body : Appearance gorgeous
+80 184 Traits : Body : Hair
+81 184 Traits : Body : Handedness
+82 184 Traits : Body : Race
+83 184 Traits : Body : Size
+84 184 Traits : Body : Weight
+85 184 Traits : Mind
+86 184 Traits : Mind : Education extensive
+87 184 Traits : Personality
+88 184 Vocation : Art
+89 184 Vocation : Art : Commercial artist
+90 184 Vocation : Art : Fine art artist
+91 184 Vocation : Art : Photography
+92 184 Vocation : Beauty
+93 184 Vocation : Beauty : Model
+94 184 Vocation : Building Trades
+95 184 Vocation : Building Trades : Architect/ Planner
+96 184 Vocation : Business
+97 184 Vocation : Business : Business owner
+98 184 Vocation : Business : Entrepreneur
+99 184 Vocation : Business : Top executive
+100 184 Vocation : Business/Marketing
+101 184 Vocation : Education
+102 184 Vocation : Education : Administrator
+103 184 Vocation : Education : Public speaker
+104 184 Vocation : Education : Researcher
+105 184 Vocation : Education : Teacher
+106 184 Vocation : Engineer
+107 184 Vocation : Entertain/Business
+108 184 Vocation : Entertain/Business : Director
+109 184 Vocation : Entertain/Business : Entertain Producer
+110 184 Vocation : Entertain/Music
+111 184 Vocation : Entertain/Music : Composer/ Arranger
+112 184 Vocation : Entertain/Music : Dancer/ Teacher
+113 184 Vocation : Entertain/Music : Group/ Duo
+114 184 Vocation : Entertain/Music : Instrumentalist
+115 184 Vocation : Entertain/Music : Jazz
+116 184 Vocation : Entertain/Music : Song writer
+117 184 Vocation : Entertain/Music : Vocalist/ Pop, Rock, etc.
+118 184 Vocation : Entertainment
+119 184 Vocation : Entertainment : Actor/ Actress
+120 184 Vocation : Entertainment : Child performer
+121 184 Vocation : Entertainment : Comedy
+122 184 Vocation : Entertainment : Internet personality
+123 184 Vocation : Entertainment : Live Stage
+124 184 Vocation : Entertainment : News journalist/ Anchor
+125 184 Vocation : Entertainment : Radio/ D.J./ Announcer
+126 184 Vocation : Entertainment : TV host/ Personality
+127 184 Vocation : Entertainment : TV series/ Soap star
+128 184 Vocation : Entertainment : Voice-Over
+129 184 Vocation : Food and Beverage
+130 184 Vocation : Healing Fields
+131 184 Vocation : Humanities+Social Sciences
+132 184 Vocation : Humanities+Social Sciences : Historian
+133 184 Vocation : Law
+134 184 Vocation : Law : Attorney
+135 184 Vocation : Law : Jurist
+136 184 Vocation : Medical
+137 184 Vocation : Medical : Physician
+138 184 Vocation : Military
+139 184 Vocation : Military : Combat
+140 184 Vocation : Military : Honors
+141 184 Vocation : Military : Military career
+142 184 Vocation : Military : Military service
+143 184 Vocation : Misc.
+144 184 Vocation : Occult Fields
+145 184 Vocation : Occult Fields : Astrologer
+146 184 Vocation : Politics
+147 184 Vocation : Politics : Activist/ political
+148 184 Vocation : Politics : Activist/ social
+149 184 Vocation : Politics : Diplomat
+150 184 Vocation : Politics : Government employee
+151 184 Vocation : Politics : Party Affiliation
+152 184 Vocation : Politics : Public office
+153 184 Vocation : Religion
+154 184 Vocation : Religion : Ecclesiastics/ western
+155 184 Vocation : Science
+156 184 Vocation : Science : Biology
+157 184 Vocation : Science : Chemistry
+158 184 Vocation : Science : Mathematics/ Statistics
+159 184 Vocation : Science : Physics
+160 184 Vocation : Sports
+161 184 Vocation : Sports : Baseball
+162 184 Vocation : Sports : Basketball
+163 184 Vocation : Sports : Football
+164 184 Vocation : Sports : Race Bikes
+165 184 Vocation : Sports : Race Horses
+166 184 Vocation : Sports : Soccer (Eur.Football)
+167 184 Vocation : Sports : Track and Field
+168 184 Vocation : Sports Business
+169 184 Vocation : Sports Business : Coach/ Manager/ Owner
+170 184 Vocation : Travel
+171 184 Vocation : Writers
+172 184 Vocation : Writers : Astrology
+173 184 Vocation : Writers : Autobiographer
+174 184 Vocation : Writers : Biographer
+175 184 Vocation : Writers : Columnist/ journalist
+176 184 Vocation : Writers : Critic
+177 184 Vocation : Writers : Fiction
+178 184 Vocation : Writers : Other Writers
+179 184 Vocation : Writers : Playwright/ script
+180 184 Vocation : Writers : Poet
+181 184 Vocation : Writers : Publisher/ Editor
+182 184 Vocation : Writers : Religion/ Philosophy
+183 184 Vocation : Writers : Textbook/ Non-fiction
+184 184 Vocation : Writers : Translator
+проверок 22080; |z| > 2: 949; |z| > 3: 67; |z| > 4: 2; наибольшее 5.09
+Vocation : Sports : Basketball | Сатурн в доме 6 | 304 | 48 | 24.3 | +5.09
+Vocation : Politics : Public office | лагна в знаке 10 | 2645 | 216 | 167.1 | +4.07
+Personal : Misc. | Меркурий в доме 11 | 413 | 59 | 39.4 | +3.89
+Personal : Misc. : Changed name | Меркурий в доме 11 | 403 | 59 | 39.1 | +3.86
+Family : Relationship : Number of Marriages | Сатурн в доме 1 | 2832 | 290 | 239.1 | +3.66
+Vocation : Sports : Soccer (Eur.Football) | Меркурий в доме 7 | 1114 | 114 | 86.0 | +3.60
+Vocation : Entertain/Music | Юпитер в доме 4 | 5512 | 533 | 460.5 | +3.51
+Notable : Book Collection : Profiles Of Women | Юпитер в доме 4 | 781 | 91 | 66.1 | +3.49
+Vocation : Writers : Textbook/ Non-fiction | Марс в доме 10 | 2561 | 169 | 217.2 | -3.47
+Vocation : Writers | Меркурий в доме 10 | 9352 | 842 | 763.3 | +3.45
+Vocation : Entertainment : Child performer | Луна в доме 7 | 558 | 69 | 48.3 | +3.40
+Vocation : Engineer | Марс в доме 8 | 573 | 67 | 45.8 | +3.40
+Vocation : Military : Combat | Юпитер в доме 1 | 420 | 56 | 36.2 | +3.39
+Lifestyle : Financial : Philanthropist | Луна в доме 11 | 419 | 17 | 36.2 | -3.39
+Vocation : Entertainment : TV series/ Soap star | лагна в знаке 4 | 1495 | 191 | 153.3 | +3.39
+Notable : Awards : Olympics | Венера в доме 6 | 835 | 91 | 66.9 | +3.39
+Vocation : Writers : Columnist/ journalist | Меркурий в доме 10 | 1766 | 170 | 137.7 | +3.32
+Vocation : Politics : Activist/ social | лагна в знаке 7 | 666 | 45 | 71.3 | -3.32
+Vocation : Entertain/Music : Group/ Duo | лагна в знаке 11 | 1137 | 86 | 60.7 | +3.27
+Family : Relationship | Сатурн в доме 1 | 5931 | 568 | 498.9 | +3.26

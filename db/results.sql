@@ -1,0 +1,85 @@
+-- Результаты опытов: по ним помощник решает, какими правилами можно пользоваться.
+create table if not exists experiment_results (
+  experiment  text not null,          -- папка в experiments/
+  variant     text not null,          -- код варианта правила
+  rule        text not null,
+  sample      text not null check (sample in ('train', 'holdout', 'new')),
+  people      integer,
+  events      integer,
+  observed    double precision,       -- наблюдаемая доля событий с попаданием
+  expected    double precision,       -- доля при перемешанных картах
+  p_value     double precision,
+  threshold   double precision,       -- порог для подтверждающей проверки; null = проверка не подтверждающая
+  confirmed   boolean,                -- null = проверка не подтверждающая
+  primary key (experiment, variant, sample)
+);
+alter table experiment_results enable row level security;
+
+insert into experiment_results values
+('2026-12-17_maraka_death','V1','Смерть: управитель антардаши является маракой','train',6360,6360,0.3536,0.3567,0.7094,null,null),
+('2026-12-17_maraka_death','V2','Смерть: управитель махадаши является маракой','train',6360,6360,0.3701,0.3610,0.0366,null,null),
+('2026-12-17_maraka_death','V3','Смерть: оба управителя являются мараками','train',6360,6360,0.1506,0.1480,0.2693,null,null),
+('2026-12-17_maraka_death','V2','Смерть: управитель махадаши является маракой','holdout',2793,2793,0.3709,0.3669,0.3116,0.05,false),
+('2026-12-17_timing_rules','C1-MD','Назначение: управитель MD управляет 10-м домом или стоит в нём','train',2012,10356,0.1967,0.1887,0.1420,null,null),
+('2026-12-17_timing_rules','C1-AD','Назначение: управитель AD управляет 10-м домом или стоит в нём','train',2012,10356,0.1987,0.1921,0.0926,null,null),
+('2026-12-17_timing_rules','C2','Назначение: двойной транзит Юпитера и Сатурна на 10-й дом','train',2012,10356,0.3074,0.3139,0.8892,null,null),
+('2026-12-17_timing_rules','C3-MD','Назначение: управитель MD управляет 10-м знаком D10 (время рождения слишком неточно, см. опыт 7)','train',2012,10356,0.1110,0.1220,0.9614,null,null),
+('2026-12-17_timing_rules','C3-AD','Назначение: управитель AD управляет 10-м знаком D10 (время рождения слишком неточно, см. опыт 7)','train',2012,10356,0.1202,0.1224,0.7263,null,null),
+('2026-12-17_timing_rules','M1-MD','Брак: управитель MD управляет 7-м домом или стоит в нём','train',887,1118,0.1905,0.1920,0.5723,null,null),
+('2026-12-17_timing_rules','M1-AD','Брак: управитель AD управляет 7-м домом или стоит в нём','train',887,1118,0.2004,0.1971,0.4009,null,null),
+('2026-12-17_timing_rules','M2','Брак: двойной транзит на 7-й дом','train',887,1118,0.3059,0.3179,0.8112,null,null),
+('2026-12-17_timing_rules','M3','Брак: Юпитер в знаке управителя 7-го дома или в тригоне к нему','train',887,1118,0.2308,0.2485,0.9236,null,null),
+('2026-12-17_timing_rules','B1-MD','Ребёнок: управитель MD управляет 5-м домом, стоит в нём или это Юпитер','train',985,1479,0.3137,0.3220,0.7726,null,null),
+('2026-12-17_timing_rules','B1-AD','Ребёнок: управитель AD управляет 5-м домом, стоит в нём или это Юпитер','train',985,1479,0.2982,0.2904,0.2539,null,null),
+('2026-12-17_timing_rules','B2','Ребёнок: двойной транзит на 5-й дом','train',985,1479,0.2819,0.3131,0.9966,null,null),
+('2026-12-17_timing_rules','B3-MD','Ребёнок: управитель MD управляет лагной D7 или 5-м знаком от неё (время рождения слишком неточно, см. опыт 7)','train',985,1479,0.2306,0.2255,0.3273,null,null),
+('2026-12-17_timing_rules','B3-AD','Ребёнок: управитель AD управляет лагной D7 или 5-м знаком от неё (время рождения слишком неточно, см. опыт 7)','train',985,1479,0.2508,0.2460,0.3369,null,null),
+('2026-12-17_timing_rules','C1-AD','Назначение: управитель AD управляет 10-м домом или стоит в нём','holdout',875,4517,0.1999,0.2015,0.5893,0.0167,false),
+('2026-12-17_timing_rules','M1-AD','Брак: управитель AD управляет 7-м домом или стоит в нём','holdout',407,501,0.2036,0.1890,0.2096,0.0167,false),
+('2026-12-17_timing_rules','B1-AD','Ребёнок: управитель AD управляет 5-м домом, стоит в нём или это Юпитер','holdout',452,704,0.2798,0.2800,0.5131,0.0167,false),
+('2026-12-17_pattern_scan','misfortune-AD-in-11','Несчастье: управитель AD стоит в 11-м доме','holdout',209,312,0.0641,0.0749,0.7812,0.01,false),
+('2026-12-17_pattern_scan','appointment-Jupiter-lagna-1','Назначение: Юпитер транзитом в знаке лагны','holdout',875,4517,0.0928,0.0851,0.0440,0.01,false),
+('2026-12-17_pattern_scan','misfortune-AD-in-1','Несчастье: управитель AD стоит в 1-м доме (ожидалось меньше)','holdout',209,312,0.0801,0.0821,0.5007,0.01,false),
+('2026-12-17_pattern_scan','award-Saturn-lagna-4','Награда: Сатурн транзитом в 4-м доме (ожидалось меньше)','holdout',626,1457,0.0762,0.0852,0.1574,0.01,false),
+('2026-12-17_pattern_scan','award-Saturn-lagna-5','Награда: Сатурн транзитом в 5-м доме (ожидалось меньше)','holdout',626,1457,0.0796,0.0853,0.2691,0.01,false),
+('2026-12-17_jupiter_lagna_replication','appointment-Jupiter-lagna-1','Назначение: Юпитер транзитом в знаке лагны','new',403,1709,0.0866,0.0844,0.3879,0.05,false)
+on conflict (experiment, variant, sample) do update set rule=excluded.rule, people=excluded.people, events=excluded.events,
+  observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed;
+insert into experiment_results values
+('2026-12-18_adb_replication','D-AD','Смерть: управитель антардаши является маракой','train',16542,16542,0.3570,0.3590,0.7097,null,null),
+('2026-12-18_adb_replication','D-MD','Смерть: управитель махадаши является маракой','train',16542,16542,0.3553,0.3629,0.9868,null,null),
+('2026-12-18_adb_replication','D-BOTH','Смерть: оба управителя являются мараками','train',16542,16542,0.1456,0.1498,0.9422,null,null),
+('2026-12-18_adb_replication','M1-MD','Брак: управитель MD управляет 7-м домом или стоит в нём','train',2609,3056,0.2009,0.1935,0.0980,null,null),
+('2026-12-18_adb_replication','M1-AD','Брак: управитель AD управляет 7-м домом или стоит в нём','train',2609,3056,0.1999,0.1940,0.2082,null,null),
+('2026-12-18_adb_replication','M2','Брак: двойной транзит на 7-й дом','train',2609,3056,0.3105,0.3165,0.7754,null,null),
+('2026-12-18_adb_replication','M3','Брак: Юпитер в знаке управителя 7-го дома или в тригоне к нему','train',2609,3056,0.2471,0.2484,0.5713,null,null),
+('2026-12-18_adb_replication','D-AD','Смерть: управитель антардаши является маракой','holdout',7014,7014,0.3564,0.3551,0.4115,0.025,false),
+('2026-12-18_adb_replication','M1-MD','Брак: управитель MD управляет 7-м домом или стоит в нём','holdout',1120,1280,0.2125,0.1982,0.0586,0.025,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_precise_time_vargas','N-MD','Брак: управитель MD управляет лагной D9 или 7-м знаком от неё (время до минуты)','new',800,914,0.2440,0.2223,0.0343,0.0083,false),
+('2026-12-18_precise_time_vargas','N-AD','Брак: управитель AD управляет лагной D9 или 7-м знаком от неё (время до минуты)','new',800,914,0.2407,0.2450,0.6301,0.0083,false),
+('2026-12-18_precise_time_vargas','S-MD','Ребёнок: управитель MD управляет лагной D7 или 5-м знаком от неё (время до минуты)','new',407,649,0.2327,0.2233,0.2880,0.0083,false),
+('2026-12-18_precise_time_vargas','S-AD','Ребёнок: управитель AD управляет лагной D7 или 5-м знаком от неё (время до минуты)','new',407,649,0.2357,0.2457,0.7447,0.0083,false),
+('2026-12-18_precise_time_vargas','T-MD','Работа: управитель MD управляет 10-м знаком от лагны D10 (время до минуты)','new',272,354,0.1384,0.1145,0.1129,0.0083,false),
+('2026-12-18_precise_time_vargas','T-AD','Работа: управитель AD управляет 10-м знаком от лагны D10 (время до минуты)','new',272,354,0.1130,0.1222,0.7255,0.0083,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_venus_marriage','VEN-normal','Брак в махадашу или антардашу Венеры, Венера не поражена','new',2224,2589,0.2858,0.2823,0.3462,0.05,false),
+('2026-12-18_venus_marriage','VEN-afflicted','Брак в махадашу или антардашу Венеры, Венера поражена (для сравнения)','new',1505,1747,0.2885,0.2816,0.2529,null,null)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_marriage_mahadasha_final','M1-MD','Брак: управитель MD управляет 7-м домом или стоит в нём (новые люди)','new',728,899,0.2136,0.2042,0.2049,0.05,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_natal_scan','top20','Перебор 184 групп x 120 признаков карты: двадцать сильнейших связей на отложенной части, наименьшее p','holdout',17722,null,null,null,0.2130,0.0025,false)
+on conflict (experiment, variant, sample) do update set p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people;
+insert into experiment_results values
+('2026-12-18_gauquelin_sectors','G1','Марс в ключевых секторах Гоклена у спортсменов (независимые люди)','new',7591,null,0.1711,0.1745,0.7871,0.0083,false),
+('2026-12-18_gauquelin_sectors','G2','Марс в ключевых секторах у военных (независимые люди)','new',3101,null,0.1835,0.1745,0.0951,0.0083,false),
+('2026-12-18_gauquelin_sectors','G3','Юпитер в ключевых секторах у актёров (независимые люди)','new',7550,null,0.1617,0.1670,0.8924,0.0083,false),
+('2026-12-18_gauquelin_sectors','G4','Юпитер в ключевых секторах у политиков (независимые люди)','new',7194,null,0.1640,0.1669,0.7500,0.0083,false),
+('2026-12-18_gauquelin_sectors','G5','Сатурн в ключевых секторах у учёных (независимые люди)','new',1611,null,0.1670,0.1667,0.4903,0.0083,false),
+('2026-12-18_gauquelin_sectors','G6','Луна в ключевых секторах у писателей (независимые люди)','new',11225,null,0.1618,0.1671,0.9367,0.0083,false),
+('2026-12-18_gauquelin_sectors','A1-original','Марс в ключевых секторах у спортсменов: исходная серия A1 Гоклена (для сравнения, не подтверждающая)','train',2087,null,0.2070,0.1713,0.0001,null,null)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people;

@@ -1,0 +1,182 @@
+[
+ {
+  "group": "Vocation : Sports : Basketball",
+  "k": 89,
+  "feature": "Сатурн в доме 6",
+  "people": 304,
+  "observed": 48,
+  "expected": 24.344,
+  "z": 5.090707471739647
+ },
+ {
+  "group": "Vocation : Politics : Public office",
+  "k": 9,
+  "feature": "лагна в знаке 10",
+  "people": 2645,
+  "observed": 216,
+  "expected": 167.146,
+  "z": 4.069179414293267
+ },
+ {
+  "group": "Personal : Misc.",
+  "k": 58,
+  "feature": "Меркурий в доме 11",
+  "people": 413,
+  "observed": 59,
+  "expected": 39.376,
+  "z": 3.889287713919451
+ },
+ {
+  "group": "Personal : Misc. : Changed name",
+  "k": 58,
+  "feature": "Меркурий в доме 11",
+  "people": 403,
+  "observed": 59,
+  "expected": 39.086,
+  "z": 3.856044855814443
+ },
+ {
+  "group": "Family : Relationship : Number of Marriages",
+  "k": 84,
+  "feature": "Сатурн в доме 1",
+  "people": 2832,
+  "observed": 290,
+  "expected": 239.068,
+  "z": 3.660296970020808
+ },
+ {
+  "group": "Vocation : Sports : Soccer (Eur.Football)",
+  "k": 54,
+  "feature": "Меркурий в доме 7",
+  "people": 1114,
+  "observed": 114,
+  "expected": 86.022,
+  "z": 3.595160610071467
+ },
+ {
+  "group": "Vocation : Entertain/Music",
+  "k": 63,
+  "feature": "Юпитер в доме 4",
+  "people": 5512,
+  "observed": 533,
+  "expected": 460.518,
+  "z": 3.509566739368322
+ },
+ {
+  "group": "Notable : Book Collection : Profiles Of Women",
+  "k": 63,
+  "feature": "Юпитер в доме 4",
+  "people": 781,
+  "observed": 91,
+  "expected": 66.074,
+  "z": 3.485130596095244
+ },
+ {
+  "group": "Vocation : Writers : Textbook/ Non-fiction",
+  "k": 45,
+  "feature": "Марс в доме 10",
+  "people": 2561,
+  "observed": 169,
+  "expected": 217.192,
+  "z": -3.472580265039729
+ },
+ {
+  "group": "Vocation : Writers",
+  "k": 57,
+  "feature": "Меркурий в доме 10",
+  "people": 9352,
+  "observed": 842,
+  "expected": 763.346,
+  "z": 3.4460587266466685
+ },
+ {
+  "group": "Vocation : Entertainment : Child performer",
+  "k": 30,
+  "feature": "Луна в доме 7",
+  "people": 558,
+  "observed": 69,
+  "expected": 48.288,
+  "z": 3.400758011414761
+ },
+ {
+  "group": "Vocation : Engineer",
+  "k": 43,
+  "feature": "Марс в доме 8",
+  "people": 573,
+  "observed": 67,
+  "expected": 45.778,
+  "z": 3.397860012187892
+ },
+ {
+  "group": "Vocation : Military : Combat",
+  "k": 60,
+  "feature": "Юпитер в доме 1",
+  "people": 420,
+  "observed": 56,
+  "expected": 36.24,
+  "z": 3.3944875781370105
+ },
+ {
+  "group": "Lifestyle : Financial : Philanthropist",
+  "k": 34,
+  "feature": "Луна в доме 11",
+  "people": 419,
+  "observed": 17,
+  "expected": 36.214,
+  "z": -3.392761908586933
+ },
+ {
+  "group": "Vocation : Entertainment : TV series/ Soap star",
+  "k": 3,
+  "feature": "лагна в знаке 4",
+  "people": 1495,
+  "observed": 191,
+  "expected": 153.304,
+  "z": 3.38991182826492
+ },
+ {
+  "group": "Notable : Awards : Olympics",
+  "k": 77,
+  "feature": "Венера в доме 6",
+  "people": 835,
+  "observed": 91,
+  "expected": 66.884,
+  "z": 3.387875886465584
+ },
+ {
+  "group": "Vocation : Writers : Columnist/ journalist",
+  "k": 57,
+  "feature": "Меркурий в доме 10",
+  "people": 1766,
+  "observed": 170,
+  "expected": 137.732,
+  "z": 3.321128245886271
+ },
+ {
+  "group": "Vocation : Politics : Activist/ social",
+  "k": 6,
+  "feature": "лагна в знаке 7",
+  "people": 666,
+  "observed": 45,
+  "expected": 71.318,
+  "z": -3.3196347733852485
+ },
+ {
+  "group": "Vocation : Entertain/Music : Group/ Duo",
+  "k": 10,
+  "feature": "лагна в знаке 11",
+  "people": 1137,
+  "observed": 86,
+  "expected": 60.744,
+  "z": 3.265479339163891
+ },
+ {
+  "group": "Family : Relationship",
+  "k": 84,
+  "feature": "Сатурн в доме 1",
+  "people": 5931,
+  "observed": 568,
+  "expected": 498.866,
+  "z": 3.264525939411966
+ }
+]
