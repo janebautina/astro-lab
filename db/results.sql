@@ -83,3 +83,10 @@ insert into experiment_results values
 ('2026-12-18_gauquelin_sectors','G6','Луна в ключевых секторах у писателей (независимые люди)','new',11225,null,0.1618,0.1671,0.9367,0.0083,false),
 ('2026-12-18_gauquelin_sectors','A1-original','Марс в ключевых секторах у спортсменов: исходная серия A1 Гоклена (для сравнения, не подтверждающая)','train',2087,null,0.2070,0.1713,0.0001,null,null)
 on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people;
+insert into experiment_results values
+('2026-12-18_sade_sati','SS1','Сади-сати: тяжёлые события при жизни (смерть близкого, здоровье, преступление, развод, потеря денег)','new',3993,6073,0.2597,0.2500,0.0967,0.025,false),
+('2026-12-18_sade_sati','SS2','Сади-сати: собственная смерть','new',23556,23556,0.2476,0.2497,0.7733,0.025,false),
+('2026-12-18_sade_sati','divorce','Сади-сати: развод (описательно)','new',385,454,0.2841,0.2516,0.0598,null,null),
+('2026-12-18_sade_sati','marriage','Сади-сати: брак (описательно, для сравнения)','new',3729,4336,0.2475,0.2478,0.5307,null,null),
+('2026-12-18_sade_sati','prize','Сади-сати: премия (описательно, для сравнения)','new',1220,1498,0.2450,0.2525,0.7485,null,null)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;

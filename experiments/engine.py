@@ -56,7 +56,17 @@ ADB_OWN_DEATH = re.compile(r"Death(,| by)|Other Death")
 ADB_EVENTS = {"marriage": lambda code: code == "Relationship : Marriage",
               "death": lambda code: bool(ADB_OWN_DEATH.match(code)),
               "child": lambda code: code == "Family : Change in family responsibilities",
-              "job": lambda code: code in ("Work : New Job", "Work : Gain social status")}
+              "job": lambda code: code in ("Work : New Job", "Work : Gain social status"),
+              "kin_death": lambda code: code.startswith(("Death of Mate", "Death of Father", "Death of Mother",
+                                                         "Death of Child", "Death of Sibling")),
+              "health": lambda code: code.startswith(("Health", "Mental Health")),
+              "crime": lambda code: code.startswith("Crime"),
+              "divorce": lambda code: code.startswith("Relationship : Divorce"),
+              "money_loss": lambda code: code == "Financial : Lose significant money",
+              "prize": lambda code: code == "Work : Prize"}
+_HARD = ("kin_death", "health", "crime", "divorce", "money_loss")
+ADB_EVENTS["life_hardship"] = lambda code: any(ADB_EVENTS[k](code) for k in _HARD)
+ADB_EVENTS["hardship"] = lambda code: bool(ADB_OWN_DEATH.match(code)) or any(ADB_EVENTS[k](code) for k in _HARD)
 
 
 def _adb_coord(text):
