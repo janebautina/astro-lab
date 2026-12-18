@@ -111,6 +111,7 @@ def load_adb(part):
                 ids.append(key)
                 rows.append({"jd_ut": jd, "lagna": {"lon": asc}, "grahas": grahas,
                              "sex": (pub.find("gender").get("csex") or "").upper(),
+                             "geo_lon": lon,
                              "venus_retro": swe.calc_ut(jd, swe.VENUS, _FLAGS | swe.FLG_SPEED)[0][3] < 0})
                 for x in e.findall("research_data/events/event"):
                     d = x.find("event_data/sbdate")
@@ -166,6 +167,7 @@ class Data:
         self.lagna_lon = lagna_lon
         self.lon = lon
         self.sex = np.array([c.get("sex", "") for c in rows])
+        self.geo_lon = np.array([c.get("geo_lon", np.nan) for c in rows])
         self.venus_retro = np.array([bool(c.get("venus_retro", False)) for c in rows])
         self.lagna = (lagna_lon // 30).astype(int)
         self.sign = (lon // 30).astype(int)                                  # знак каждой грахи

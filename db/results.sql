@@ -90,3 +90,11 @@ insert into experiment_results values
 ('2026-12-18_sade_sati','marriage','Сади-сати: брак (описательно, для сравнения)','new',3729,4336,0.2475,0.2478,0.5307,null,null),
 ('2026-12-18_sade_sati','prize','Сади-сати: премия (описательно, для сравнения)','new',1220,1498,0.2450,0.2525,0.7485,null,null)
 on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
+insert into experiment_results values
+('2026-12-18_bazi_annual','Z1','Ба-цзы: брак в год звезды супруга','new',3729,4336,0.3526,0.3642,0.9494,0.0083,false),
+('2026-12-18_bazi_annual','Z2','Ба-цзы: брак в год слияния с ветвью дня','new',3729,4336,0.0879,0.0834,0.1522,0.0083,false),
+('2026-12-18_bazi_annual','Z3','Ба-цзы: брак в год противостояния ветви дня','new',3729,4336,0.0846,0.0834,0.4000,0.0083,false),
+('2026-12-18_bazi_annual','Z4','Ба-цзы: тяжёлые события в год противостояния ветви дня','new',3993,6073,0.0879,0.0833,0.1236,0.0083,false),
+('2026-12-18_bazi_annual','Z5','Ба-цзы: смерть в год противостояния ветви дня','new',23556,23556,0.0810,0.0833,0.9007,0.0083,false),
+('2026-12-18_bazi_annual','Z6','Ба-цзы: беды и смерть в год «небо подавляет, земля противостоит»','new',25505,29579,0.0163,0.0166,0.6863,0.0083,false)
+on conflict (experiment, variant, sample) do update set observed=excluded.observed, expected=excluded.expected, p_value=excluded.p_value, threshold=excluded.threshold, confirmed=excluded.confirmed, people=excluded.people, events=excluded.events;
