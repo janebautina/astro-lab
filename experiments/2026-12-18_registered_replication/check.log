@@ -1,0 +1,7 @@
+CODE CHECK on already analysed people: people with events 25809 (ADB 25809, OGDB 0)
+test | people | events | observed | expected | difference | sd | 95% interval | p (one-sided)
+R1 marriage, personal year 2 or 6 | 3712 | 4319 | 0.2320 | 0.2223 | +0.0097 | 0.0065 | -0.0029 to +0.0224 | 0.0650
+R2 death, personal year 9 | 23437 | 23437 | 0.1129 | 0.1111 | +0.0018 | 0.0021 | -0.0023 to +0.0060 | 0.1929
+R3 prize or award, personal year 8 | 1220 | 1498 | 0.0895 | 0.1115 | -0.0220 | 0.0092 | -0.0400 to -0.0041 | 0.9930
+R4 death, year branch clashes with day branch | 23437 | 23437 | 0.0801 | 0.0833 | -0.0032 | 0.0019 | -0.0069 to +0.0005 | 0.9578
+R5 death, Saturn in hard aspect to natal Sun | 23437 | 23437 | 0.1115 | 0.1111 | +0.0004 | 0.0021 | -0.0038 to +0.0045 | 0.4367
