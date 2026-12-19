@@ -40,6 +40,25 @@ a slightly larger sample that overlaps with ADB, not the registered test.
 7. Run an experiment: `python experiments/<folder>/run.py`. Registered scripts refuse to run without the file `REGISTERED`
    in their folder; their SHA-256 checksums are given in the registrations and must match before a run.
 
+## Steps for a reader with their own Astro-Databank licence
+
+ADB records cannot be passed on, so a checker of the ADB-based results must buy a licence from Astrodienst AG in
+their own name and download the XML export themselves. Then:
+
+1. Do steps 1-3 and 6 above (OGDB, its Wikidata matches, OGDB charts, Wikidata samples). For the Wikipedia events
+   (step 5) the author can give the extracted events file directly, so that the paid extraction need not be repeated.
+2. Put the export at `data/raw/adb/unz/adb_export_261214_0930.xml` (the path is fixed in `experiments/engine.py` and the
+   scripts; a symbolic link to the checker's own file with that name is enough). The code is not changed for this, so
+   the SHA-256 checksums of the registered scripts stay valid.
+3. Match ADB and OGDB people: `python scripts/match_adb_ogdb.py data/raw/adb/unz/adb_export_261214_0930.xml`
+   (writes `data/interim/adb_ogdb.csv`; on the author's export this gives a file identical to the one used).
+4. Descriptive counts: `python scripts/describe_data.py`, compared with `paper/data_description.log`.
+5. Run each experiment: `python experiments/<folder>/run.py`, compared with its `run.log`.
+
+The study used the export of 14 December 2026. A later export contains new and corrected records and lacks deleted
+ones, so counts and results may differ slightly; differences in the third decimal place of shares are expected.
+The scripts that load data into the project's Supabase database (`load_*.py`, `compute_charts_adb.py`) are not needed.
+
 ## Files kept for checking
 
 Each experiment folder holds the protocol (`PREREG.md` or `REGISTRATION.md`), the script, the full output (`run.log`)

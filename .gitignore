@@ -6,3 +6,4 @@ __pycache__/
 supabase/.temp/
 .DS_Store
 paper/build/
+paper/submission/STATISTICIAN_REPLY.md
