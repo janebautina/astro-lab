@@ -44,3 +44,21 @@ a slightly larger sample that overlaps with ADB, not the registered test.
 
 Each experiment folder holds the protocol (`PREREG.md` or `REGISTRATION.md`), the script, the full output (`run.log`)
 and a summary (`RESULT.md`). The logs are the primary record; numbers in the paper are copied from them.
+
+## CODECHECK (draft, not submitted)
+
+A community CODECHECK (https://codecheck.org.uk) is free and done by volunteers. It requires a preprint on a curated
+server, a public repository with the code, a README with run instructions, `codecheck.yml` and a LICENSE file, and
+public input data. Licensed data are not accepted for a community check.
+
+Only experiment 22 (osf.io/8bwyt) qualifies: it uses OGDB, Wikidata and Wikipedia only. Experiments 21, 23 and 24 need the
+Astro-Databank export (as data or for exclusions) and cannot be checked this way. `codecheck.yml` in the repository root lists
+the output and the input checksums.
+
+Open questions before a request can be made:
+1. The Open Gauquelin Database states no licence for its CSV file; its site lists GPL, FDL and CC BY-SA 4.0 without saying
+   which applies. Files derived from it (charts, Wikidata matches) should be deposited only after the maintainer confirms.
+   Otherwise the codechecker downloads the CSV and regenerates the derived files; a newer OGDB version may give other counts.
+2. Licence for the code (to be chosen by the author).
+3. The preprint and the public repository must exist first.
+4. The request is a GitHub issue on https://github.com/codecheckers/register, opened from the author's account.

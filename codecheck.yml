@@ -1,0 +1,26 @@
+# DRAFT for a community CODECHECK (https://codecheck.org.uk). Not submitted.
+# Scope: only the registered experiment on open data (experiment 22, osf.io/8bwyt).
+# Experiments that use Astro-Databank cannot be checked: the licence forbids sharing those records.
+version: https://codecheck.org.uk/spec/config/1.0/
+
+paper:
+  title: "No evidence that birth-moment rules predict life events: pre-specified permutation tests of Vedic and Western astrology, Gauquelin sectors, the Chinese Four Pillars and numerology"
+  authors:
+    - name: Evgeniya Bautina
+      ORCID: 0009-0004-3897-2259
+  reference: "[preprint DOI to be added]"
+
+manifest:
+  - file: experiments/2026-12-18_registered_grid_ogdb/run.log
+    comment: >
+      Table 8 of the manuscript. Produced by
+      python experiments/2026-12-18_registered_grid_ogdb/run.py
+      (SHA-256 274e60c6f141f109cd759ae551578bee73a74c93a6aae75e697c840821f1f975, registered at osf.io/8bwyt).
+
+# Inputs and their SHA-256 checksums (versions used for the manuscript):
+#   data/raw/ogdb/ogdb-time.csv          3bf5925ff83dd0d4b95ddb0bcbee6d3823fe2df216f4a5b4c72fb6aff163181a  (Open Gauquelin Database; download from https://opengauquelin.org/downloads, file dated 2023-08-20)
+#   data/interim/ogdb_wikidata.csv       b2646c01fcc34172091eed320612a0873c90e9128f1a168d9d92ab0e6a23a59a  (OGDB to Wikidata matches; scripts/match_ogdb_wikidata.py)
+#   data/interim/events.csv              305b79310ba4f022b31b3052385c74314f3d8511be2946b9ef7bd9603c23857b  (Wikidata events, CC0; scripts/fetch_events.py)
+#   data/interim/extracted/msgbatch_01CreoGqKbT1Gja4KHyBVFgB.jsonl
+#                                        917957bdc2c9c2f54d2008938ab5e9f47754d2341618f6dd710d825fa1aa0d88  (events extracted from Wikipedia by a language model)
+#   data/interim/charts.jsonl            generated from ogdb-time.csv by scripts/compute_charts.py
