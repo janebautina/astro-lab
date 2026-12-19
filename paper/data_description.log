@@ -1,0 +1,55 @@
+# scripts/describe_data.py run 2026-12-19T00:43:22
+# inputs: data/raw/ogdb/ogdb-time.csv, data/interim/ogdb_wikidata.csv, data/raw/adb/unz/adb_export_261214_0930.xml, data/interim/adb_ogdb.csv, data/interim/charts.jsonl, data/interim/events.csv, data/interim/extracted/msgbatch_01CreoGqKbT1Gja4KHyBVFgB.jsonl, data/raw/wikipedia/*.txt, data/interim/review_sample.csv
+# columns: label | recomputed value | paper value | verdict [| note]; INFO = no paper value
+2.1 OGDB records (rows of ogdb-time.csv) | 24,539 | 24,539 | MATCH
+2.1 OGDB distinct OGID | 24,539 | - | INFO
+2.1 OGDB birth years min-max (DATE, else DATE-UT) | 1572-1963 | 1572-1959 | DIFFERENT
+2.1 OGDB records born after 1959 | 4 | - | INFO
+2.1 OGDB records with no time in DATE nor DATE-UT | 3 | - | INFO
+2.1 OGDB records with a unique Wikidata match (one candidate, QID not shared; load_supabase.py/engine.py) | 12,820 | 12,820 | MATCH
+2.1 (variant) OGDB records with exactly one Wikidata candidate, QID possibly shared | 12,860 | - | INFO
+2.2 OGDB people in experiment 7 (series number, unique Wikidata match, chart) | 10,736 | - | INFO
+2.2 OGDB people with civil (local) time | 7,639 | 7,639 | MATCH | no condition on dated events in experiment 7; paper says 'and dated events'
+2.2 OGDB civil times exactly on the hour | 68.1% | 68.1% | MATCH
+2.3 Wikidata events of uniquely linked OGDB people (load_supabase.py rule) | 39,402 | 39,402 | MATCH
+2.3 ... with day precision | 26,329 | 26,329 | MATCH
+2.3 (variant) all rows of events.csv / with day precision | 39,556 / 26,414 | - | INFO
+2.3 Wikipedia events in the main extraction batch | 51,213 | 51,213 | MATCH
+2.3 Wikipedia events after load_extracted.py dedup, people uniquely linked (engine.py rule) | 51,020 | 51,020 | MATCH
+2.3 Wikipedia events after dedup, all people in the batch | 51,213 | - | INFO
+2.3 quotation found in the person's articles: refs removed, whitespace collapsed, case ignored | 51,163 of 51,213 | 51,163 of 51,213 | MATCH | definition chosen after trying the two below; the original check is not on disk
+2.3 (variant) same, case-sensitive | 51,160 of 51,213 | - | INFO
+2.3 (variant) exact substring of the raw article file | 49,896 of 51,213 | - | INFO
+2.3 pilot sample rows in review_sample.csv / rows with a verdict filled in | 100 / 0 | 100 / 100 | DIFFERENT | 97 correct, 3 doubtful, 0 wrong is not recorded in this file
+6 Wikipedia events with category 'money', uniquely linked people | 145 | 95 | DIFFERENT
+6 (variant) ... same, year not taken from context | 139 | - | INFO
+6 (variant) Wikipedia events of kind 'financial', uniquely linked people | 138 | - | INFO
+6 (variant) category 'money', all people in the batch | 145 | - | INFO
+6 (variant) category 'money', people of the OGDB experiments (series number, chart) | 115 | - | INFO
+6 (variant) category 'money', uniquely linked people in the training part (70%) | 94 | - | INFO
+2.1 ADB entries | 82,738 | 82,738 | MATCH
+2.1 ADB public figures | 73,034 | 73,034 | MATCH
+2.1 ADB public figures with a valid birth date <= 2026 (load_adb.py) | 73,032 | - | INFO
+2.1 ADB public figures rated AA or A | 61,554 | 61,554 | MATCH
+2.1 ADB-OGDB pairs (adb_ogdb.csv) | 7,719 | 7,719 | MATCH
+2.1 pairs where both give a local time | 6,208 | 6,208 | MATCH
+2.1 pairs whose local time agrees to the minute | 5,923 | 5,923 | MATCH
+2.1 ADB AA/A with time, coords, |lat|<66, 1600-2026 (engine.load_adb, both parts) | 60,394 | 60,101 | DIFFERENT | 60,101 is the natal sample of natal_scan/natal.py (|lat|<60, Gregorian date), already in birth_month_control/run.log; the paper's '<66 deg, 1600-2026' describes the timing sample
+2.1 ... of them not in OGDB | 52,928 | 52,928 | MATCH
+2.2 ADB AA/A public figures with a recorded hh:mm time | 61,526 | - | INFO
+2.2 ADB AA/A times exactly on the hour | 36.2% | 36.2% | MATCH
+2.2 ADB AA/A times not a multiple of 5 minutes | 17.3% | 17.3% | MATCH
+2.2 (variant) on the hour, experiments' sample not in OGDB | 32.7% | - | INFO
+2.2 (variant) not multiple of 5, experiments' sample not in OGDB | 18.9% | - | INFO
+2.3 ADB events (load_adb.py rules) | 104,079 | 104,079 | MATCH
+2.3 ADB events with day precision | 64,333 | 64,333 | MATCH
+3.1 ADB records checked: first 20,000 in file order with time, coords, single published signs | 20,000 | 20,000 | MATCH
+3.1 ... Sun sign agrees (first 20,000) | 20,000 | 20,000 | MATCH
+3.1 ... ascendant sign agrees (first 20,000) | 20,000 | 20,000 | MATCH
+3.1 (all eligible public figures) checked / Sun agrees / asc agrees | 68,684 / 68,683 / 68,684 | - | INFO
+3.1 public figures with time+coords skipped (cusp 'x/y' or missing published sign) | 1,191 | - | INFO
+6 (variant) ADB 'Financial' events of public figures (load_adb category money), day precision | 172 | - | INFO
+6 (variant) ADB 'Financial' events of public figures (load_adb category money), month precision | 127 | - | INFO
+6 (variant) ADB 'Financial' events of public figures (load_adb category money), year precision | 404 | - | INFO
+6 (variant) ... same, AA/A only, day precision | 139 | - | INFO
+6 (variant) ADB 'Financial : Lose significant money', day, experiments' sample not in OGDB (engine money_loss) | 25 | - | INFO

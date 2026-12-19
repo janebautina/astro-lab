@@ -32,19 +32,19 @@ Three gaps motivate this study. First, the timing rules of Vedic astrology (Jyot
 
 ### 2.1 Birth records
 
-**Open Gauquelin Database (OGDB).** 24,539 records with a birth time, born 1572–1959, mostly in France, Italy, Germany, Belgium and the United States (Graff, n.d.). The site describes its data as open under a Creative Commons licence; the licence of the CSV export is not stated separately. Records were matched to Wikidata by birth date and name; 12,820 received a unique match. The error rate of this matching was not measured.
+**Open Gauquelin Database (OGDB).** 24,539 records with a birth time, born 1572–1963, mostly in France, Italy, Germany, Belgium and the United States (Graff, n.d.). The site describes its data as open under a Creative Commons licence; the licence of the CSV export is not stated separately. Records were matched to Wikidata by birth date and name; 12,820 received a unique match. The error rate of this matching was not measured.
 
 **Astro-Databank (ADB).** Export of 14 December 2026, used under a paid research licence from Astrodienst AG: 82,738 entries, of which 73,034 are public figures and 61,554 of those carry a Rodden rating of AA (birth record) or A (from the person or family). Entries for private individuals were not used. 7,719 people were identified as present in both sources by birth date and name; for 6,208 pairs both sources give a local time, and it agrees to the minute in 5,923.
 
-After the requirements of each analysis (valid coordinates, latitude below 66°, birth between 1600 and 2026), natal analyses used 60,101 ADB people and timing analyses used the 52,928 of them not found in OGDB.
+After the requirements of each analysis, natal analyses used 60,101 ADB people (valid coordinates, latitude below 60°, birth between 1601 and 2025) and timing analyses used 52,928 people not found in OGDB (valid coordinates, latitude below 66°, birth between 1600 and 2026).
 
 ### 2.2 Precision of birth times
 
-Among 7,639 OGDB people with a recorded civil time and dated events, 68.1% of times fall exactly on the hour (1.7% would be expected for exact recording). In the ADB AA/A sample the figure is 36.2%, and 17.3% of times are not multiples of five minutes. Under a rounding-only model for OGDB, the ascendant sign is wrong in 10.2% of charts, the D10 ascendant in 63.2% and the D7 ascendant in 55.7%, while the Moon sign is wrong in 0.3% and the lord of the major period in 0.9%. Rules that depend on divisional ascendants were therefore treated as untestable on OGDB and were tested separately on ADB records with minute-level times. Rules that depend on the ascendant sign are attenuated by roughly one tenth in OGDB.
+Among 7,639 OGDB people with a recorded civil time, a unique Wikidata match and a computed chart, 68.1% of times fall exactly on the hour (1.7% would be expected for exact recording). Among the 61,526 ADB public figures rated AA or A with a time to the minute the figure is 36.2%, and 17.3% of times are not multiples of five minutes. Under a rounding-only model for OGDB, the ascendant sign is wrong in 10.2% of charts, the D10 ascendant in 63.2% and the D7 ascendant in 55.7%, while the Moon sign is wrong in 0.3% and the lord of the major period in 0.9%. Rules that depend on divisional ascendants were therefore treated as untestable on OGDB and were tested separately on ADB records with minute-level times. Rules that depend on the ascendant sign are attenuated by roughly one tenth in OGDB.
 
 ### 2.3 Life events
 
-**OGDB people.** Dated events came from Wikidata (39,402 events, 26,329 with day precision) and from Wikipedia articles (51,020 events). The Wikipedia events were extracted by a large language model (Claude Opus 5.5, Anthropic, model identifier claude-opus-5-5, through the Message Batches API), which returned for each event a date, a category and a supporting quotation. The quotation was found verbatim in the article text for 51,163 of 51,213 extracted events. On a pilot sample of 100 events, each event was compared with its source paragraph by the AI assistant used in this project (see the statement on AI use): 97 were judged correct, 3 doubtful and none wrong. This check was not repeated by a human reader and was not repeated on the full extraction.
+**OGDB people.** Dated events came from Wikidata (39,402 events, 26,329 with day precision) and from Wikipedia articles (51,020 events). The Wikipedia events were extracted by a large language model (Claude Opus 5.5, Anthropic, model identifier claude-opus-5-5, through the Message Batches API), which returned for each event a date, a category and a supporting quotation. The quotation was found in the article text, after removal of reference markers and ignoring differences in spacing and letter case, for 51,163 of 51,213 extracted events (49,896 as an exact string). On a pilot sample of 100 events, each event was compared with its source paragraph by the AI assistant used in this project (see the statement on AI use): 97 were judged correct, 3 doubtful and none wrong. The individual verdicts of this pilot were not saved and cannot be re-examined. This check was not repeated by a human reader and was not repeated on the full extraction.
 
 **ADB people.** 104,079 events entered by ADB editors, 64,333 with day precision.
 
@@ -54,7 +54,7 @@ Only day-precision events after birth were used. ADB events at ages above 110 ye
 
 ### 3.1 Computation of charts
 
-Positions were computed with the Swiss Ephemeris (pyswisseph 2.10.3.2, built-in Moshier ephemeris) in Python 3.11 with NumPy 2.4. Vedic charts used the Lahiri ayanamsa, the true lunar node and whole-sign houses; Vimshottari periods were computed from the Moon's longitude with a 365.25-day year. For 20,000 ADB records the tropical Sun sign and ascendant sign computed here agreed with those published by the source in all cases.
+Positions were computed with the Swiss Ephemeris (pyswisseph 2.10.3.2, built-in Moshier ephemeris) in Python 3.11 with NumPy 2.4. Vedic charts used the Lahiri ayanamsa, the true lunar node and whole-sign houses; Vimshottari periods were computed from the Moon's longitude with a 365.25-day year. For the first 20,000 eligible ADB records the tropical Sun sign and ascendant sign computed here agreed with those published by the source in all cases; on all 68,684 public figures with a single published sign, the ascendant agreed in every case and the Sun sign in all but one.
 
 ### 3.2 Definitions for the other systems
 
@@ -329,7 +329,7 @@ Across the thirty-three registered tests, one passed its threshold and failed to
 - **Reuse of data.** The same people and events were tested against many rules, and held-out parts were reused in later experiments.
 - **Independence of the Gauquelin comparison.** The independent sample may still contain records gathered by collectors who followed Gauquelin's method.
 - **Measurement error.** OGDB birth times are mostly rounded to the hour; the reliability of OGDB times was assumed from the description of the collection and not verified; the Wikidata matching error rate is unknown.
-- **Events not covered.** Money-related events were too few to test (95 day-dated events).
+- **Events not covered.** Money-related events were not tested; each source had fewer than 200 day-dated events of this kind.
 
 ## 7. Conclusion
 
@@ -359,13 +359,13 @@ Thirty-three tests were preregistered on OSF before computation and run on peopl
 
 ## References
 
-- Benski, C., et al. (1996). *The "Mars Effect": A French Test of Over 1,000 Sports Champions*. With a commentary by J. W. Nienhuys. Amherst, NY: Prometheus Books.
+- Benski, C., Caudron, D., Galifret, Y., Krivine, J.-P., Pecker, J.-C., Rouzé, M., and Schatzman, E. (1996). *The "Mars Effect": A French Test of Over 1,000 Sports Champions*. With a commentary by J. W. Nienhuys. Amherst, NY: Prometheus Books.
 - Carlson, S. (1985). A double-blind test of astrology. *Nature*, 318(6045), 419–425. https://doi.org/10.1038/318419a0
 - Dean, G., and Kelly, I. W. (2003). Is astrology relevant to consciousness and psi? *Journal of Consciousness Studies*, 10(6–7), 175–198.
 - Dean, G., Mather, A., Nias, D., and Smit, R. (2022). *Understanding Astrology: A Critical Review of a Thousand Empirical Studies 1900–2020*. Amsterdam: AinO Publications.
 - Ertel, S., and Irving, K. (1996). *The Tenacious Mars Effect*. London: Urania Trust.
 - Gauquelin, M. (1955). *L'influence des astres: étude critique et expérimentale*. Paris: Éditions du Dauphin.
-- Graff, T. (n.d.). Open Gauquelin Database. https://opengauquelin.org
+- Graff, T. (n.d.). Open Gauquelin Database. Timed-data CSV export dated 20 August 2023. https://opengauquelin.org (accessed December 2026)
 - Hartmann, P., Reuter, M., and Nyborg, H. (2006). The relationship between date of birth and individual differences in personality and general intelligence: A large-scale study. *Personality and Individual Differences*, 40(7), 1349–1362. https://doi.org/10.1016/j.paid.2005.11.017
 - Helgertz, J., and Scott, K. (2020). The validity of astrological predictions on marriage and divorce: a longitudinal analysis of Swedish register data. *Genus*, 76, 34. https://doi.org/10.1186/s41118-020-00103-5
 - Kurtz, P., Nienhuys, J. W., and Sandhu, R. (1997). Is the "Mars effect" genuine? *Journal of Scientific Exploration*, 11(1), 19–39.
@@ -375,4 +375,4 @@ Thirty-three tests were preregistered on OSF before computation and run on peopl
 - Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences*, 115(11), 2600–2606. https://doi.org/10.1073/pnas.1708274114
 - Phipson, B., and Smyth, G. K. (2010). Permutation P-values should never be zero: calculating exact P-values when permutations are randomly drawn. *Statistical Applications in Genetics and Molecular Biology*, 9(1), Article 39. https://doi.org/10.2202/1544-6115.1585
 
-*Reference details were checked against online bibliographic records on 18 December 2026. Not verified: the full list of co-authors of Benski et al., the initials of the authors of Hartmann et al. and Dean et al., and the publication year and preferred citation of the Open Gauquelin Database. The cited works were not read in full; statements about them rest on abstracts and secondary descriptions and must be checked against the originals before submission.*
+*Reference details were checked against Crossref and online bibliographic records on 18–19 December 2026. The author list of Benski et al. follows the Open Gauquelin documentation of the CFEPP test; the page range of Nienhuys (1997) follows secondary citations. The preferred citation of the Open Gauquelin Database has been requested from its maintainer. The cited works were not read in full; statements about them rest on abstracts and secondary descriptions and must be checked against the originals before submission.*

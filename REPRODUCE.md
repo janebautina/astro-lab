@@ -45,6 +45,10 @@ a slightly larger sample that overlaps with ADB, not the registered test.
 Each experiment folder holds the protocol (`PREREG.md` or `REGISTRATION.md`), the script, the full output (`run.log`)
 and a summary (`RESULT.md`). The logs are the primary record; numbers in the paper are copied from them.
 
+Descriptive counts of the data (Sections 2 and 3.1 of the paper) are recomputed by `scripts/describe_data.py` into
+`paper/data_description.log`; it reads only local files and prints aggregate counts only. The paper is built into
+PDF and DOCX by `python paper/build.py` (needs pandoc and Google Chrome).
+
 ## CODECHECK (draft, not submitted)
 
 A community CODECHECK (https://codecheck.org.uk) is free and done by volunteers. It requires a preprint on a curated
