@@ -2,7 +2,7 @@
 
 **Evgeniya Bautina**
 
-Independent researcher. ORCID: 0009-0004-3897-2259. Correspondence: *[to be added by the author]*
+Independent researcher. ORCID: 0009-0004-3897-2259. Correspondence: support@aleshaai.com
 
 *Manuscript draft, 18 December 2026.*
 
@@ -14,7 +14,7 @@ Independent researcher. ORCID: 0009-0004-3897-2259. Correspondence: *[to be adde
 
 **Methods.** Four studies were preregistered on OSF before computation and run on people never analysed before: Wikidata people with dated deaths, marriages, births of children or awards (up to 1,854,883 per test), people of the Open Gauquelin Database (OGDB) and 5,058 further Astro-Databank (ADB) records. They were preceded by eighteen experiments whose protocols were written before computation but not publicly registered, on 24,539 OGDB births and 61,554 ADB public figures with birth times rated AA or A. Timing rules were tested by reassigning event ages to other people's birth data, natal rules by exchanging birth dates within an occupational group.
 
-**Results.** Of thirty-three preregistered tests, one passed its threshold: awards in numerological personal year 8 (12.4% against 11.1%, p = 0.0045). It did not replicate on 456,977 award years of Wikidata people (11.09% against 11.11%, p = 0.69). A final registered study tested twelve earlier rules that need only a birth date, in numerology, the Four Pillars, Nine Star Ki, Sade Sati and Western transits; none passed (smallest p = 0.053), and in the four death tests, with 1.7 to 1.9 million events each, the intervals exclude differences above 0.07 percentage points. In the unregistered experiments none of 58 confirmatory tests passed. Gauquelin's Mars effect appeared in his own series (20.7% against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). Planted effects of about one percentage point for death were detected by the same procedure.
+**Results.** Of thirty-three preregistered tests, one passed its threshold: awards in numerological personal year 8 (12.4% against 11.1%, p = 0.0045). It did not replicate on 456,977 award years of Wikidata people (11.09% against 11.11%, p = 0.69). A final registered study tested twelve earlier rules that need only a birth date, in numerology, the Four Pillars, Nine Star Ki, Sade Sati and Western transits; none passed (smallest p = 0.053), and in four of the five death tests, with 1.7 to 1.9 million events, the intervals exclude excesses above 0.07 percentage points. In the unregistered experiments none of 58 confirmatory tests passed. Gauquelin's Mars effect appeared in his own series (20.7% against 17.1% expected, n = 2,087) and was absent in 7,591 independent athletes (17.1% against 17.5%). Planted effects of about one percentage point for death were detected by the same procedure.
 
 **Conclusions.** The simple, widely taught forms of these rules did not predict events or occupations above chance. Compound rules and most rules that need an exact birth time were tested only without public registration.
 
@@ -70,7 +70,7 @@ Positions were computed with the Swiss Ephemeris (pyswisseph 2.10.3.2, built-in 
 
 ### 3.3 Pre-specification
 
-For each experiment a protocol was written before any outcome was computed. It fixed the rule, the hit criterion, the sample, the number of permutations, the random seed, the multiple-testing correction and the threshold. Only counts of people and events were inspected beforehand.
+For each experiment a protocol was written before any outcome was computed. It fixed the rule, the hit criterion, the sample, the number of permutations, the random seed, the multiple-testing correction and the threshold. Only counts of people and events were inspected beforehand. The eighteen protocols cover experiments 1 to 20: experiments 2 to 4 share one protocol, and experiment 20 is the positive control of Section 4.10.
 
 These protocols were not deposited in a public registry and carry no independent time stamp: in the project's version history each protocol was committed together with its result. The claim that they preceded the computation therefore rests on the author's account. Furthermore, the protocols of later experiments were written with knowledge of earlier results on the same people. We accordingly describe the tests as pre-specified and do not claim preregistration in the sense of Nosek, Ebersole, DeHaven and Mellor (2018).
 
@@ -92,7 +92,7 @@ Four follow-up studies (experiments 21 to 24, Section 4.12) were preregistered o
 
 Where a variant was chosen from several, 30% of people were set aside by a hash of the record key; variants were compared on the remaining 70% and only the chosen variant was tested once on the held-out part. This applies to experiments 1–5, 8 and 12. Experiments 6 and 11 used people on whom the rule had not been computed before. Experiments 9, 10 and 13–19 tested hypotheses fixed in advance on the whole ADB sample, which includes people who had served as holdout earlier; no untouched holdout was available for them.
 
-Thresholds were Bonferroni-corrected within each experiment, not across the paper. The sum of the thresholds of the 58 confirmatory tests is 0.65, which is the number of tests expected to pass if every null hypothesis were true. The same events were tested against several rules (for example, the 4,336 ADB marriages against about fifteen), so the tests are not independent.
+Thresholds were Bonferroni-corrected within each experiment, not across the paper. The sum of the thresholds of the 58 confirmatory tests is 0.65, which is the number of tests expected to pass if every null hypothesis were true. The 58 include the single test of experiment 10, which its protocol declared exploratory (deviation 2); without it the sum is 0.60 and no conclusion changes. The same events were tested against several rules (for example, the same 4,336 ADB marriages were used in experiments 15 and 16), so the tests are not independent.
 
 ### 3.6 Validation of the method
 
@@ -171,7 +171,7 @@ The last result shows that the excess is visible in ADB's own records and catego
 | Death, branch clashes with the day branch | 23,556 | 0.0810 | 0.0833 | 0.9007 | 0.0847 | 0.0834 | 0.2308 |
 | Hardship or death, stem and branch both clash | 29,579 | 0.0163 | 0.0166 | 0.6863 | 0.0175 | 0.0164 | 0.1124 |
 
-Event counts are those of the annual-pillar experiment (52,928 people). The luck-pillar experiment used the 52,808 people with recorded sex: the same 4,336 marriages, and 3, 5 and 12 fewer events in the last three rows. In the annual-pillar experiment the 120 people without a recorded male sex were assigned the women's spouse star. None of the twelve tests passed.
+Event counts are those of the annual-pillar experiment (52,928 people). The luck-pillar experiment used the 52,808 people with recorded sex: the same 4,336 marriages, and 3, 5 and 12 fewer events in the last three rows. In the annual-pillar experiment the women and the 120 people without a recorded sex were assigned the women's spouse star. None of the twelve tests passed.
 
 ### 4.7 Numerology
 
@@ -190,7 +190,7 @@ Event counts are those of the annual-pillar experiment (52,928 people). The luck
 | Scientists with life path 7 | 2,921 people | 0.1099 | 0.1109 | 0.5799 |
 | Business people with life path 8 | 4,778 people | 0.1116 | 0.1110 | 0.4603 |
 
-Timing tests used the 52,635 of 52,928 people for whom a birth date was available in the natal data set. None of the ten tests passed. The largest deviation in the whole study in either direction is the deficit of prizes in personal year 8 (z = −2.52; the opposite one-sided p would be 0.0033), which is contrary to the numerological claim and unremarkable among 58 tests.
+Timing tests used the 52,635 of 52,928 people for whom a birth date was available in the natal data set. None of the ten tests passed. The largest deviation among the 58 confirmatory tests in either direction is the deficit of prizes in personal year 8 (z = −2.52; the opposite one-sided p would be 0.0033), which is contrary to the numerological claim and unremarkable among 58 tests.
 
 An exploratory scan of 219 categories by nine life path numbers (1,971 cells) gave 5 values with |z| > 3 and 51 with |z| > 2. The number of categories differs from the 184 stated in the protocol (Section 5). To calibrate, the scan was repeated on 20 artificial data sets in which day and month of birth were shuffled among all people born in the same decade: these gave 71 to 125 cells with |z| > 2 (mean 94.8) and 1 to 13 with |z| > 3 (mean 6.2). The real data therefore show fewer moderate deviations than data with no association; we have no explanation for this shortfall. The largest real value, |z| = 4.01, has probability 0.113 of arising among 1,971 independent tests.
 
@@ -216,7 +216,7 @@ We also examined Nine Star Ki, in which a person's natal year star moves through
 
 None passed. As a descriptive comparison, the share of Sun signs of the element conventionally linked to each group was compared with other people in the database born in the same 20-year intervals: athletes, fire, 0.2502 against 0.2506; military, fire, 0.2453 against 0.2458; actors, fire, 0.2533 against 0.2495; writers, air, 0.2539 against 0.2520; scientists, earth, 0.2544 against 0.2463 (largest z = 1.01). This comparison does not separate astrology from seasonality of births.
 
-### 4.10 Attempted positive control: relative age effect
+### 4.10 Attempted positive control: relative age effect (experiment 20)
 
 The relative age effect is an excess of births shortly after the youth cut-off date among selected athletes (Musch and Grondin, 2001). We tested for an excess of January–March births among professional players of sports with a 1 January cut-off, against people outside the sports category born in the same decades (threshold 0.025). Soccer players born from 1960 (n = 778) gave 0.2416 against 0.2424 (p = 0.5338); ice hockey players born from 1960 (n = 175) gave 0.2971 against 0.2449 (p = 0.0609). The control was not confirmed.
 
@@ -259,7 +259,7 @@ After the eighteen experiments were complete, four follow-up studies were regist
 | R4 | Death, year branch clashes with day branch | 13,676 | 0.0852 | 0.0834 | +0.0018 | −0.0029 to +0.0065 | 0.2342 |
 | R5 | Death, Saturn in hard aspect to natal Sun | 13,676 | 0.1099 | 0.1111 | −0.0012 | −0.0066 to +0.0041 | 0.6720 |
 
-The earlier test of the same rule (Table 4) had given a difference in the opposite direction, 0.0895 against 0.1115 (p = 0.9930, 1,498 events). The inverse-variance pooled difference of the two samples, specified in the registration as a secondary analysis, was +0.0053 (standard deviation 0.0043, z = +1.24). The pooled differences for the other repeated rules were +0.0007 (marriage), +0.0019 (death in personal year 9) and −0.0013 (branch clash). In the new sample the observed share for awards was 0.1197 in ADB (309 events) and 0.1241 in OGDB (4,772 events). The two samples contradict each other, so the rule was tested once more on a third sample (experiment 23).
+The earlier test of the same rule (Table 4) had given a difference in the opposite direction, 0.0897 against 0.1111 (p = 0.9967, 1,494 events); the rerun of that test with the registered script gave 0.0895 against 0.1115 (p = 0.9930, 1,498 events). The inverse-variance pooled difference of the rerun and the new sample, specified in the registration as a secondary analysis, was +0.0053 (standard error 0.0043, z = +1.24). The pooled differences for the other repeated rules were +0.0007 (marriage), +0.0019 (death in personal year 9) and −0.0013 (branch clash). In the new sample the observed share for awards was 0.1197 in ADB (309 events) and 0.1241 in OGDB (4,772 events). The two samples contradict each other, so the rule was tested once more on a third sample (experiment 23).
 
 **Experiment 22 (registration osf.io/8bwyt).** Fifteen rules were tested on 10,736 OGDB people: Sade Sati, Four Pillars year-branch relations, Western transits, numerological personal years, and life path numbers by occupation. The threshold was 0.0033. None was confirmed; the smallest p-value was 0.1488 (Table 8). The tests of marriage and misfortune rest on about a thousand events each and exclude only differences of several percentage points.
 
@@ -285,7 +285,7 @@ The earlier test of the same rule (Table 4) had given a difference in the opposi
 
 **Experiment 23 (registration osf.io/2gjfq).** The award rule was tested on Wikidata: all people born 1800–2005 with a day-precise birth date and at least one award carrying a date, excluding people matched to OGDB by identifier and people sharing a birth date and a family name with any ADB or OGDB record. Events were distinct calendar years with an award. This left 255,896 people and 456,977 events. The registration fixed the interpretation in advance: the earlier result would count as replicated only if p < 0.01 and the difference reached +0.0033, the lower limit of the interval in experiment 21. The observed share was 0.1109 against 0.1111 expected (difference −0.0002, 95% interval −0.0011 to +0.0006, p = 0.6870). With reassignment restricted to 20-year birth cohorts the result was the same (p = 0.6886). The result of experiment 21 was therefore not replicated and is attributed to chance.
 
-**Experiment 24 (registration osf.io/mnqpv).** The earlier rules for death, marriage, birth of a child and awards that can be computed from the birth date alone were tested on Wikidata people born 1800–2005 with a day-precise birth date, with the same exclusions of ADB and OGDB people as in experiment 23 and, in addition, people born on 1 January. Twelve rules from numerology, the Four Pillars, Nine Star Ki, Jyotish and Western astrology were applied to deaths, marriages, births of children and awards; natal positions were taken for 12:00 UT, and Sade Sati was tested only on people whose Moon sign is the same throughout the birth date in every time zone. The threshold was 0.05/12 = 0.00417, and the registration fixed in advance that a result passing it would count as support only if the observed share was at least 1.02 times the expected share. None of the twelve rules passed the threshold; the smallest p-value was 0.0531 (Table 9). Reassignment within 20-year birth cohorts gave the same conclusion for every rule. For deaths, with 1.7 to 1.9 million events per test, the intervals exclude differences larger than about 0.07 percentage points. For the clash of branches at death the interval lay just below zero (−0.0008 to −0.0000), a difference in the direction opposite to the rule.
+**Experiment 24 (registration osf.io/mnqpv).** The earlier rules for death, marriage, birth of a child and awards that can be computed from the birth date alone were tested on Wikidata people born 1800–2005 with a day-precise birth date, with the same exclusions of ADB and OGDB people as in experiment 23 and, in addition, people born on 1 January. Twelve rules from numerology, the Four Pillars, Nine Star Ki, Jyotish and Western astrology were applied to deaths, marriages, births of children and awards; natal positions were taken for 12:00 UT, and Sade Sati was tested only on people whose Moon sign is the same throughout the birth date in every time zone. The threshold was 0.05/12 = 0.00417, and the registration fixed in advance that a result passing it would count as support only if the observed share was at least 1.02 times the expected share. None of the twelve rules passed the threshold; the smallest p-value was 0.0531 (Table 9). Reassignment within 20-year birth cohorts gave the same conclusion for every rule. For the four death tests with 1.7 to 1.9 million events each, the intervals exclude excesses larger than about 0.07 percentage points. For the clash of branches at death the interval lay just below zero (−0.0008 to −0.0000), a difference in the direction opposite to the rule.
 
 **Table 9. Experiment 24: preregistered tests of twelve date-only rules on Wikidata people (10,000 permutations, threshold 0.00417).**
 

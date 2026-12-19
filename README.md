@@ -74,7 +74,7 @@ Where a translation and its original differ, the Russian original prevails.
 
 - Code: MIT licence (see `LICENSE`). The licence covers code only, not data.
 - Open Gauquelin Database: the site calls the data open and lists GPL, FDL and CC BY-SA 4.0, but no page says which
-  licence covers the CSV export; the question to the maintainer is not yet sent. No OGDB file is in this repository.
+  licence covers the CSV export; the maintainer was asked on 19 Dec 2026; no reply yet. No OGDB file is in this repository.
 - Wikidata: CC0. Wikipedia: text used only to extract dated events.
 - Astro-Databank export: licensed; the data are confidential and are not in this repository.
   Only aggregate statistics are reported.

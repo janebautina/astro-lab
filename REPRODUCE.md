@@ -60,7 +60,7 @@ Open questions before a request can be made:
    under "a Creative Commons license" and points to /about, which lists GPL, FDL and CC BY-SA 4.0 for "the content of this
    site and related software". The g5 repository's GPL v3 covers source code only. Some source files were included with
    their authors' permission. Files derived from OGDB (charts, Wikidata matches) should be deposited only after the
-   maintainer confirms; a draft letter is in `paper/submission/OGDB_LETTER.md`. Otherwise the codechecker downloads the CSV
+   maintainer confirms; the letter sent on 19 Dec 2026 is in `paper/submission/OGDB_LETTER.md`. Otherwise the codechecker downloads the CSV
    and regenerates the derived files; a newer OGDB version may give other counts.
 2. Licence for the code: MIT (`LICENSE`), chosen 19 Dec 2026.
 3. The preprint and the public repository must exist first.
