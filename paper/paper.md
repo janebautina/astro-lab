@@ -32,7 +32,7 @@ Three gaps motivate this study. First, the timing rules of Vedic astrology (Jyot
 
 ### 2.1 Birth records
 
-**Open Gauquelin Database (OGDB).** 24,539 records with a birth time, born 1572–1959, mostly in France, Italy, Germany, Belgium and the United States (Graff, n.d.). The database is openly licensed. Records were matched to Wikidata by birth date and name; 12,820 received a unique match. The error rate of this matching was not measured.
+**Open Gauquelin Database (OGDB).** 24,539 records with a birth time, born 1572–1959, mostly in France, Italy, Germany, Belgium and the United States (Graff, n.d.). The site describes its data as open under a Creative Commons licence; the licence of the CSV export is not stated separately. Records were matched to Wikidata by birth date and name; 12,820 received a unique match. The error rate of this matching was not measured.
 
 **Astro-Databank (ADB).** Export of 14 December 2026, used under a paid research licence from Astrodienst AG: 82,738 entries, of which 73,034 are public figures and 61,554 of those carry a Rodden rating of AA (birth record) or A (from the person or family). Entries for private individuals were not used. 7,719 people were identified as present in both sources by birth date and name; for 6,208 pairs both sources give a local time, and it agrees to the minute in 5,923.
 

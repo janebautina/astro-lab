@@ -56,9 +56,12 @@ Astro-Databank export (as data or for exclusions) and cannot be checked this way
 the output and the input checksums.
 
 Open questions before a request can be made:
-1. The Open Gauquelin Database states no licence for its CSV file; its site lists GPL, FDL and CC BY-SA 4.0 without saying
-   which applies. Files derived from it (charts, Wikidata matches) should be deposited only after the maintainer confirms.
-   Otherwise the codechecker downloads the CSV and regenerates the derived files; a newer OGDB version may give other counts.
-2. Licence for the code (to be chosen by the author).
+1. The Open Gauquelin Database states no licence for its CSV file (checked 19 Dec 2026). The home page says the data are
+   under "a Creative Commons license" and points to /about, which lists GPL, FDL and CC BY-SA 4.0 for "the content of this
+   site and related software". The g5 repository's GPL v3 covers source code only. Some source files were included with
+   their authors' permission. Files derived from OGDB (charts, Wikidata matches) should be deposited only after the
+   maintainer confirms; a draft letter is in `paper/submission/OGDB_LETTER.md`. Otherwise the codechecker downloads the CSV
+   and regenerates the derived files; a newer OGDB version may give other counts.
+2. Licence for the code: MIT (`LICENSE`), chosen 19 Dec 2026.
 3. The preprint and the public repository must exist first.
 4. The request is a GitHub issue on https://github.com/codecheckers/register, opened from the author's account.
