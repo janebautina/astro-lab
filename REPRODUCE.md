@@ -59,6 +59,36 @@ The study used the export of 14 December 2026. A later export contains new and c
 ones, so counts and results may differ slightly; differences in the third decimal place of shares are expected.
 The scripts that load data into the project's Supabase database (`load_*.py`, `compute_charts_adb.py`) are not needed.
 
+## Experiment numbers and folders
+
+The numbers are those used in the paper; each folder's protocol gives its number in its first line.
+
+| Experiment | Folder in `experiments/` |
+|---|---|
+| 1 | `2026-12-17_maraka_death` |
+| 2-4 | `2026-12-17_timing_rules` |
+| 5 | `2026-12-17_pattern_scan` |
+| 6 | `2026-12-17_jupiter_lagna_replication` |
+| 7 | `2026-12-17_birth_time_check` |
+| 8 | `2026-12-18_adb_replication` |
+| 9 | `2026-12-18_precise_time_vargas` |
+| 10 | `2026-12-18_venus_marriage` |
+| 11 | `2026-12-18_marriage_mahadasha_final` |
+| 12 | `2026-12-18_natal_scan` |
+| 13 | `2026-12-18_gauquelin_sectors` |
+| 14 | `2026-12-18_sade_sati` |
+| 15 | `2026-12-18_bazi_annual` |
+| 16 | `2026-12-18_bazi_luck_pillars` |
+| 17 | `2026-12-18_numerology` |
+| 18 | `2026-12-18_nine_palaces` |
+| 19 | `2026-12-18_western` |
+| 20 (positive control) | `2026-12-18_birth_month_control` |
+| 21 (osf.io/v4q32) | `2026-12-18_registered_replication` |
+| 22 (osf.io/8bwyt) | `2026-12-18_registered_grid_ogdb` |
+| 23 (osf.io/2gjfq) | `2026-12-18_registered_award_year8` |
+| 24 (osf.io/mnqpv) | `2026-12-18_registered_wikidata_dates` |
+| Sensitivity and robustness (Section 4.11) | `2026-12-18_sensitivity` |
+
 ## Files kept for checking
 
 Each experiment folder holds the protocol (`PREREG.md` or `REGISTRATION.md`), the script, the full output (`run.log`)
