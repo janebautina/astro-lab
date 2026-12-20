@@ -10,7 +10,7 @@ Field names follow the OSF Preprints form; check them against the live form when
 - [ ] Acknowledgement of the statistician added, if he agrees to be named.
 - [ ] `python paper/build.py` run; whole PDF checked page by page.
 - [ ] Commit pushed to GitHub; the commit hash noted below.
-- [ ] Reply from the OGDB maintainer read; licence sentences in the paper and README updated if needed.
+- [x] Reply from the OGDB maintainer read (20 Dec 2026); licence sentences in the paper and README updated.
 
 ## Form fields
 

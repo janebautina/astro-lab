@@ -2,7 +2,7 @@
 
 **Evgeniya Bautina**
 
-Independent researcher. ORCID: 0009-0004-3897-2259. Correspondence: support@aleshaai.com
+PhD student, LIGS University; employed at Alesha AI. ORCID: 0009-0004-3897-2259. Correspondence: support@aleshaai.com
 
 *Manuscript draft, 18 December 2026.*
 
@@ -32,7 +32,7 @@ Three gaps motivate this study. First, the timing rules of Vedic astrology (Jyot
 
 ### 2.1 Birth records
 
-**Open Gauquelin Database (OGDB).** 24,539 records with a birth time, born 1572–1963, mostly in France, Italy, Germany, Belgium and the United States (Graff, n.d.). The site describes its data as open under a Creative Commons licence; the licence of the CSV export is not stated separately. Records were matched to Wikidata by birth date and name; 12,820 received a unique match. The error rate of this matching was not measured.
+**Open Gauquelin Database (OGDB).** 24,539 records with a birth time, born 1572–1963, mostly in France, Italy, Germany, Belgium and the United States (Graff, n.d.). Its maintainer states that, to the extent he is entitled to license them, the downloadable files are under the GPL, FDL and CC BY-SA 4.0 licences, and that some historical sources of the database have no clear licence (T. Graff, personal communication, 20 December 2026). Records were matched to Wikidata by birth date and name; 12,820 received a unique match. The error rate of this matching was not measured.
 
 **Astro-Databank (ADB).** Export of 14 December 2026, used under a paid research licence from Astrodienst AG: 82,738 entries, of which 73,034 are public figures and 61,554 of those carry a Rodden rating of AA (birth record) or A (from the person or family). Entries for private individuals were not used. 7,719 people were identified as present in both sources by birth date and name; for 6,208 pairs both sources give a local time, and it agrees to the minute in 5,923.
 
@@ -345,9 +345,9 @@ Thirty-three tests were preregistered on OSF before computation and run on peopl
 
 **Funding.** The work was funded by the author. No external funding was received.
 
-**Competing interests.** The author declares no competing interests. The author has no financial or professional relationship with any provider of astrological services, with Astrodienst AG (beyond the purchase of the data licence at the standard price), or with the developers of the AI systems used (beyond ordinary paid subscriptions).
+**Competing interests.** The author declares no competing interests. The author is employed by Alesha AI, an AI hosting company that had no role in this study. The author has no financial or professional relationship with any provider of astrological services, with Astrodienst AG (beyond the purchase of the data licence at the standard price), or with the developers of the AI systems used (beyond ordinary paid subscriptions).
 
-**Data and code availability.** Protocols, code, logs and result files for every experiment are kept in the project repository; a public archive with a persistent identifier will be provided before publication. OGDB, Wikidata and Wikipedia data are openly licensed. The Astro-Databank export was used under a research licence from Astrodienst AG (licence item SADBY1), which requires the data to be kept confidential and forbids redistribution; individual records are therefore not published. The licence permits research use that reports anonymized statistics.
+**Data and code availability.** Protocols, code, logs and result files for every experiment are kept in the project repository; a public archive with a persistent identifier will be provided before publication. Wikidata is released under CC0 and Wikipedia text under CC BY-SA 4.0; the OGDB files are distributed by their maintainer under open licences to the extent he can grant them (Section 2.1), and the OGDB export itself is not redistributed: readers download it from its site, identified by its SHA-256 checksum. The Astro-Databank export was used under a research licence from Astrodienst AG (licence item SADBY1), which requires the data to be kept confidential and forbids redistribution; individual records are therefore not published. The licence permits research use that reports anonymized statistics.
 
 ## Figures and supplementary material
 
@@ -365,7 +365,7 @@ Thirty-three tests were preregistered on OSF before computation and run on peopl
 - Dean, G., Mather, A., Nias, D., and Smit, R. (2022). *Understanding Astrology: A Critical Review of a Thousand Empirical Studies 1900–2020*. Amsterdam: AinO Publications.
 - Ertel, S., and Irving, K. (1996). *The Tenacious Mars Effect*. London: Urania Trust.
 - Gauquelin, M. (1955). *L'influence des astres: étude critique et expérimentale*. Paris: Éditions du Dauphin.
-- Graff, T. (n.d.). Open Gauquelin Database. Timed-data CSV export dated 20 August 2023. https://opengauquelin.org (accessed December 2026)
+- Graff, T. (n.d.). Open Gauquelin Database. Data downloaded from https://opengauquelin.org and generated by https://github.com/tig12/g5. Timed-data CSV export dated 20 August 2023 (accessed December 2026).
 - Hartmann, P., Reuter, M., and Nyborg, H. (2006). The relationship between date of birth and individual differences in personality and general intelligence: A large-scale study. *Personality and Individual Differences*, 40(7), 1349–1362. https://doi.org/10.1016/j.paid.2005.11.017
 - Helgertz, J., and Scott, K. (2020). The validity of astrological predictions on marriage and divorce: a longitudinal analysis of Swedish register data. *Genus*, 76, 34. https://doi.org/10.1186/s41118-020-00103-5
 - Kurtz, P., Nienhuys, J. W., and Sandhu, R. (1997). Is the "Mars effect" genuine? *Journal of Scientific Exploration*, 11(1), 19–39.

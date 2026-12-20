@@ -1,5 +1,8 @@
 # Letters to journals (drafts, not sent)
 
+Affiliation from 20 Dec 2026: PhD student, LIGS University. Letters 2 and 3 were sent on 18 Dec 2026 with the earlier
+wording "Independent researcher"; they are kept as sent.
+
 Fill in the fields in [brackets]. Numbers are those of `paper/paper.md` as of 18 December 2026; re-check them after any revision.
 
 ## 1. Cover letter (any journal)
@@ -15,9 +18,9 @@ I believe the manuscript suits [journal] because [it reports a large, preregiste
 Points the editor should know in advance:
 
 1. Use of AI. The analysis code, the protocols and the first draft of the text were produced with generative AI systems at my direction; models and versions are named in the manuscript. [I have rewritten the text myself.] The AI is not an author, and I take full responsibility for the content. [The code and manuscript were independently reviewed by a statistician, Dr ..., who is acknowledged.]
-2. Data. One database (Astro-Databank, Astrodienst AG) was used under a paid research licence that forbids redistribution; only aggregate statistics are reported, and readers can obtain the same export from the provider. All other data are open, and all code, logs and result files are available at [repository DOI].
+2. Data. One database (Astro-Databank, Astrodienst AG) was used under a paid research licence that forbids redistribution; only aggregate statistics are reported, and readers can obtain the same export from the provider. The other data are open (Wikidata, Wikipedia, and the Open Gauquelin Database, which is linked rather than copied because some of its historical sources have no clear licence), and all code, logs and result files are available at [repository DOI].
 3. Preregistration. The eighteen earlier experiments had written protocols that were not publicly registered; the four later studies were registered on OSF before computation. The manuscript states this distinction and lists all deviations.
-4. I am an independent researcher without institutional affiliation or external funding and have no competing interests.
+4. I am a PhD student at LIGS University. The study received no external funding. I am employed by Alesha AI, an AI hosting company that had no role in the study, and have no competing interests.
 
 The manuscript has not been published and is not under consideration elsewhere. [A preprint is available at ...]
 
@@ -70,7 +73,7 @@ Independent researcher
 
 ## 4. Fee waiver request (Royal Society Open Science, PLOS ONE, Collabra)
 
-I am an independent researcher with no institutional affiliation, no grant and no employer support for this work. The study was paid for personally, including the data licence and an independent statistical review. I therefore ask for a [full / partial] waiver of the article processing charge. I can provide any confirmation you require.
+I am a PhD student at LIGS University; this work received no grant and no support from the university or from my employer. The study was paid for personally, including the data licence and an independent statistical review. I therefore ask for a [full / partial] waiver of the article processing charge. I can provide any confirmation you require.
 
 ## 5. Cover note to an editor about a preprint (Journal of Parapsychology)
 

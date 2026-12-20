@@ -1,4 +1,4 @@
-# Letter to the Open Gauquelin Database maintainer (sent 19 Dec 2026 to the address on opengauquelin.org/about; awaiting reply)
+# Letter to the Open Gauquelin Database maintainer (sent 19 Dec 2026 to the address on opengauquelin.org/about; answered 20 Dec 2026, see README.md and REPRODUCE.md)
 
 Contact route: the "contact me" link on https://opengauquelin.org/downloads leads to https://opengauquelin.org/about,
 where the address is shown. To be sent by the author from her own mail, after her approval.
