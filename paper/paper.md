@@ -2,7 +2,7 @@
 
 **Evgeniya Bautina**
 
-PhD student, LIGS University; employed at Alesha AI. ORCID: 0009-0004-3897-2259. Correspondence: support@aleshaai.com
+PhD student, LIGS University; founder of Alesha AI. ORCID: 0009-0004-3897-2259. Correspondence: support@aleshaai.com
 
 *Manuscript draft, 18 December 2026.*
 
@@ -345,7 +345,7 @@ Thirty-three tests were preregistered on OSF before computation and run on peopl
 
 **Funding.** The work was funded by the author. No external funding was received.
 
-**Competing interests.** The author declares no competing interests. The author is employed by Alesha AI, an AI hosting company that had no role in this study. The author has no financial or professional relationship with any provider of astrological services, with Astrodienst AG (beyond the purchase of the data licence at the standard price), or with the developers of the AI systems used (beyond ordinary paid subscriptions).
+**Competing interests.** The author is the founder of Alesha AI, a company that develops an AI co-host for live streams; the company had no role in this study and has no interest in its results. The author has no financial or professional relationship with any provider of astrological services, with Astrodienst AG (beyond the purchase of the data licence at the standard price), or with the developers of the AI systems used (beyond ordinary paid subscriptions).
 
 **Data and code availability.** Protocols, code, logs and result files for every experiment are kept in the project repository; a public archive with a persistent identifier will be provided before publication. Wikidata is released under CC0 and Wikipedia text under CC BY-SA 4.0; the OGDB files are distributed by their maintainer under open licences to the extent he can grant them (Section 2.1), and the OGDB export itself is not redistributed: readers download it from its site, identified by its SHA-256 checksum. The Astro-Databank export was used under a research licence from Astrodienst AG (licence item SADBY1), which requires the data to be kept confidential and forbids redistribution; individual records are therefore not published. The licence permits research use that reports anonymized statistics.
 
