@@ -13,6 +13,8 @@ I submit the manuscript "No evidence that birth-moment rules predict life events
 
 The study tests widely taught forecasting rules of five traditions against dated life events, each by a permutation test in which birth data are reassigned between people. Four studies with thirty-three tests were preregistered on OSF before computation (osf.io/v4q32, osf.io/8bwyt, osf.io/2gjfq, osf.io/mnqpv) and run on people never analysed before, up to 1.9 million Wikidata biographies per test. One test passed its threshold and failed to replicate on 456,977 events; the other thirty-two did not pass. Eighteen earlier experiments on two biographical databases (24,539 and 61,554 people with recorded birth times), with written but unregistered protocols, gave the same picture: none of 58 confirmatory tests passed, and Gauquelin's "Mars effect" appeared in his own series but not in 7,591 independent athletes. The same procedure detected planted effects of about one percentage point.
 
+What is new compared with earlier tests: the life events come from sources independent of the birth-data collection; the control shuffles birth charts between people while each event keeps its date and age, which complements the one large earlier test of timing rules (a self-published within-person study on Astro-Databank); Gauquelin's claims are tested on people he did not collect, and his excess is traced to his own subjects in the same database; and Vedic, Western, Four Pillars and numerological rules are tested with one method on the same people.
+
 I believe the manuscript suits [journal] because [it reports a large, preregistered null result and a failed replication / the journal has published tests of astrological claims, e.g. ...].
 
 Points the editor should know in advance:
