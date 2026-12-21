@@ -88,6 +88,7 @@ The numbers are those used in the paper; each folder's protocol gives its number
 | 23 (osf.io/2gjfq) | `2026-12-18_registered_award_year8` |
 | 24 (osf.io/mnqpv) | `2026-12-18_registered_wikidata_dates` |
 | Sensitivity and robustness (Section 4.11) | `2026-12-18_sensitivity` |
+| Post-hoc check of the award data of experiment 21 (Section 4.12) | `2026-12-20_r3_award_diagnostics` |
 
 ## Files kept for checking
 
